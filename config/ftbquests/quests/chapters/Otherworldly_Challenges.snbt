@@ -41,7 +41,7 @@
 		{
 			height: 4.0d
 			id: "3E03F476B188FEFD"
-			image: "alexscavesup:item/caramel"
+			image: "alexscaves:item/caramel"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 4.0d
@@ -51,7 +51,7 @@
 		{
 			height: 2.0d
 			id: "75E28CEF636E205A"
-			image: "alexscavesup:item/darkened_apple"
+			image: "alexscaves:item/darkened_apple"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.0d
@@ -61,7 +61,7 @@
 		{
 			height: 2.0d
 			id: "7273F812260ABCD8"
-			image: "alexscavesup:textures/mob_effect/darkness_incarnate.png"
+			image: "alexscaves:textures/mob_effect/darkness_incarnate.png"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.0d
@@ -71,7 +71,7 @@
 		{
 			height: 3.0d
 			id: "3D00E46D5345AE12"
-			image: "alexscavesup:item/pure_darkness"
+			image: "alexscaves:item/pure_darkness"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -81,7 +81,7 @@
 		{
 			height: 3.0d
 			id: "5C67F94C88B0B9A2"
-			image: "alexscavesup:item/cloak_of_darkness"
+			image: "alexscaves:item/cloak_of_darkness"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -133,7 +133,7 @@
 		{
 			height: 1.0d
 			id: "1C331EE8FBEF1BCE"
-			image: "alexscavesup:item/cave_book"
+			image: "alexscaves:item/cave_book"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 1.0d
@@ -153,7 +153,7 @@
 		{
 			height: 3.0d
 			id: "3C38016C71F39204"
-			image: "alexscavesup:textures/misc/advancement/icon/magnetic_caves.png"
+			image: "alexscaves:textures/misc/advancement/icon/magnetic_caves.png"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -163,7 +163,7 @@
 		{
 			height: 3.0d
 			id: "5EA76E8725675531"
-			image: "alexscavesup:item/tesla_bulb"
+			image: "alexscaves:item/tesla_bulb"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -183,7 +183,7 @@
 		{
 			height: 2.0d
 			id: "5ABA28D9BD3473FF"
-			image: "alexscavesup:item/uranium"
+			image: "alexscaves:item/uranium"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.0d
@@ -204,7 +204,7 @@
 		{
 			height: 2.0d
 			id: "7ABDF04F0BBB5097"
-			image: "alexscavesup:item/fissile_core"
+			image: "alexscaves:item/fissile_core"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.0d
@@ -255,7 +255,7 @@
 		{
 			height: 2.0d
 			id: "5054B5D12DE4CE29"
-			image: "alexscavesup:item/tectonic_shard"
+			image: "alexscaves:item/tectonic_shard"
 			order: 1
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
@@ -266,7 +266,7 @@
 		{
 			height: 3.0d
 			id: "17EC593A8B1D73B4"
-			image: "alexscavesup:item/extinction_spear"
+			image: "alexscaves:item/extinction_spear"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -276,7 +276,7 @@
 		{
 			height: 3.0d
 			id: "1BBD343EF8D3D68D"
-			image: "alexscavesup:block/amber_monolith_center"
+			image: "alexscaves:block/amber_monolith_center"
 			order: -1
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
@@ -287,7 +287,7 @@
 		{
 			height: 3.0d
 			id: "43E7DDB1F8942AC7"
-			image: "alexscavesup:item/magic_conch"
+			image: "alexscaves:item/magic_conch"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -297,7 +297,7 @@
 		{
 			height: 3.0d
 			id: "6EAD6BF853AE939E"
-			image: "alexscavesup:item/immortal_embryo"
+			image: "alexscaves:item/immortal_embryo"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 3.0d
@@ -314,6 +314,26 @@
 			width: 4.0d
 			x: 2.0d
 			y: -6.5d
+		}
+		{
+			height: 4.0d
+			id: "63C7C8524B67C19E"
+			image: "casualnessdelight:item/bowl_of_sweet_rice"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.0d
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			height: 4.0d
+			id: "4A8275F86BC4F4E0"
+			image: "iceandfire:textures/particle/serpent_bubble.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.0d
+			x: 1.5d
+			y: -3.0d
 		}
 	]
 	order_index: 3
@@ -333,6 +353,14 @@
 				{
 					id: "681A11C211D0C1CC"
 					item: {
+						components: {
+							"netmusic:song_info": {
+								artists: ["The Journeymen"]
+								name: "500 Miles"
+								time_second: 193
+								url: "https://music.163.com/song/media/outer/url?id=537690736.mp3"
+							}
+						}
 						count: 1
 						id: "netmusic:music_cd"
 					}
@@ -381,6 +409,7 @@
 			tasks: [{
 				id: "2EAC482611B3A8B5"
 				item: { components: { "gateways:gateway": "createdelightcore:ice_dragon" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 2.0d
@@ -403,6 +432,7 @@
 			tasks: [{
 				id: "60FB93D4DAC247C3"
 				item: { components: { "gateways:gateway": "createdelightcore:lightning_dragon" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 6.5d
@@ -425,6 +455,7 @@
 			tasks: [{
 				id: "16977036C1FF4EF0"
 				item: { components: { "gateways:gateway": "createdelightcore:fire_dragon_eyes" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -2.0d
@@ -512,6 +543,9 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
+			icon: {
+				id: "alexsmobs:void_worm_eye"
+			}
 			id: "1DD9F7C0F4BD2170"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -553,7 +587,7 @@
 					id: "31A1DAD1423A6D1E"
 					item: {
 						count: 1
-						id: "youkaishomecoming:sakura_honey_tea"
+						id: "cosmopolitan:autumn_tea"
 					}
 					type: "item"
 				}
@@ -579,7 +613,7 @@
 		{
 			dependencies: ["5981A5D70F26A7A5"]
 			icon: {
-				id: "alexscavesup:cave_codex"
+				id: "alexscaves:cave_codex"
 			}
 			id: "1DAA7B2A273EF5C1"
 			quest_enhance_disable_scroll_paging: false
@@ -588,7 +622,7 @@
 					id: "4C478C584B27E071"
 					item: {
 						count: 1
-						id: "alexscavesup:sundae"
+						id: "alexscaves:sundae"
 					}
 					type: "item"
 				}
@@ -596,7 +630,7 @@
 					id: "3D8F16BCD5E3A23E"
 					item: {
 						count: 1
-						id: "alexscavesup:biome_treat"
+						id: "alexscaves:biome_treat"
 					}
 					type: "item"
 				}
@@ -604,9 +638,9 @@
 			shape: "square"
 			tasks: [
 				{
-					biome: "alexscavesup:candy_cavity"
+					biome: "alexscaves:candy_cavity"
 					icon: {
-						id: "alexscavesup:cave_codex"
+						id: "alexscaves:cave_codex"
 					}
 					id: "2380BF20AE8DF17E"
 					type: "biome"
@@ -614,7 +648,7 @@
 				{
 					count: 5L
 					id: "41B7966934ED9368"
-					item: { count: 1, id: "alexscavesup:radiant_essence" }
+					item: { count: 1, id: "alexscaves:radiant_essence" }
 					type: "item"
 				}
 			]
@@ -631,7 +665,7 @@
 					id: "7D886BF3A3A345EA"
 					item: {
 						count: 1
-						id: "alexscavesup:sundae"
+						id: "alexscaves:sundae"
 					}
 					random_bonus: 8
 					type: "item"
@@ -641,7 +675,7 @@
 					id: "3DD3748BE34B3AFB"
 					item: {
 						count: 1
-						id: "alexscavesup:biome_treat"
+						id: "alexscaves:biome_treat"
 					}
 					type: "item"
 				}
@@ -661,6 +695,7 @@
 			tasks: [{
 				id: "7336BD406157D807"
 				item: { components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 9.0d
@@ -669,7 +704,7 @@
 		{
 			dependencies: ["5981A5D70F26A7A5"]
 			icon: {
-				id: "alexscavesup:cave_codex"
+				id: "alexscaves:cave_codex"
 			}
 			id: "45A66CCB979164B1"
 			quest_enhance_disable_scroll_paging: false
@@ -678,16 +713,16 @@
 				id: "118C8842E5DEB92A"
 				item: {
 					count: 1
-					id: "alexscavesup:darkened_apple"
+					id: "alexscaves:darkened_apple"
 				}
 				type: "item"
 			}]
 			shape: "square"
 			tasks: [
 				{
-					biome: "alexscavesup:forlorn_hollows"
+					biome: "alexscaves:forlorn_hollows"
 					icon: {
-						id: "alexscavesup:cave_codex"
+						id: "alexscaves:cave_codex"
 					}
 					id: "5161BDBACBFA856B"
 					type: "biome"
@@ -700,7 +735,7 @@
 				{
 					count: 4L
 					id: "6D4E19B4873616F2"
-					item: { count: 1, id: "alexscavesup:pure_darkness" }
+					item: { count: 1, id: "alexscaves:pure_darkness" }
 					type: "item"
 				}
 			]
@@ -717,7 +752,7 @@
 					id: "3D105D857FEFFFD6"
 					item: {
 						count: 1
-						id: "alexscavesup:pure_darkness"
+						id: "alexscaves:pure_darkness"
 					}
 					type: "item"
 				}
@@ -744,6 +779,9 @@
 					count: 4
 					id: "721154A9BC3E556C"
 					item: {
+						components: {
+							"minecraft:custom_name": "\"喝点吧，对眼睛好\""
+						}
 						count: 1
 						id: "fruitsdelight:blueberry_custard"
 					}
@@ -754,7 +792,7 @@
 					id: "29DA18B41746EC41"
 					item: {
 						count: 1
-						id: "alexscavesup:darkened_apple"
+						id: "alexscaves:darkened_apple"
 					}
 					random_bonus: 3
 					type: "item"
@@ -764,6 +802,7 @@
 			tasks: [{
 				id: "60CDE55C025C902B"
 				item: { components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 2.0d
@@ -890,6 +929,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7553BF614CAA063B"
+					table_id: 1777851550221538351L
 					type: "choice"
 				}
 			]
@@ -976,7 +1016,7 @@
 				"604734C6B3F31B97"
 			]
 			icon: {
-				id: "alexscavesup:sugar_staff"
+				id: "alexscaves:sugar_staff"
 			}
 			id: "1E127C39C88ABD39"
 			quest_enhance_disable_scroll_paging: false
@@ -994,25 +1034,25 @@
 				{
 					consume_items: true
 					id: "46ED3C7D63B70493"
-					item: { count: 1, id: "alexscavesup:sack_of_sating" }
+					item: { count: 1, id: "alexscaves:sack_of_sating" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "064038D10E1DE668"
-					item: { count: 1, id: "alexscavesup:frostmint_spear" }
+					item: { count: 1, id: "alexscaves:frostmint_spear" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "25A5975A6339F7B6"
-					item: { count: 1, id: "alexscavesup:shot_gum" }
+					item: { count: 1, id: "alexscaves:shot_gum" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "39698AD196FB994B"
-					item: { count: 1, id: "alexscavesup:sugar_staff" }
+					item: { count: 1, id: "alexscaves:sugar_staff" }
 					type: "item"
 				}
 			]
@@ -1047,19 +1087,19 @@
 				{
 					consume_items: true
 					id: "17F349317166C2A1"
-					item: { count: 1, id: "alexsmobsup:soul_heart" }
+					item: { count: 1, id: "alexsmobs:soul_heart" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "0FA3ADFAA1610A1A"
-					item: { count: 1, id: "alexscavesup:immortal_embryo" }
+					item: { count: 1, id: "alexscaves:immortal_embryo" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "613AF56A73DBE820"
-					item: { count: 1, id: "alexscavesup:pure_darkness" }
+					item: { count: 1, id: "alexscaves:pure_darkness" }
 					type: "item"
 				}
 				{
@@ -1087,7 +1127,7 @@
 				"58C8AFFF5BDFF59C"
 			]
 			icon: {
-				id: "alexscavesup:desolate_dagger"
+				id: "alexscaves:desolate_dagger"
 			}
 			id: "65FA9F30F478E1D4"
 			quest_enhance_disable_scroll_paging: false
@@ -1105,25 +1145,25 @@
 				{
 					consume_items: true
 					id: "151C650FADCA2D22"
-					item: { count: 1, id: "alexscavesup:hood_of_darkness" }
+					item: { count: 1, id: "alexscaves:hood_of_darkness" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "752F82596F8868E7"
-					item: { count: 1, id: "alexscavesup:cloak_of_darkness" }
+					item: { count: 1, id: "alexscaves:cloak_of_darkness" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "3FAF364AAD2ADC67"
-					item: { count: 1, id: "alexscavesup:desolate_dagger" }
+					item: { count: 1, id: "alexscaves:desolate_dagger" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "30C581E85E7C9631"
-					item: { count: 1, id: "alexscavesup:dreadbow" }
+					item: { count: 1, id: "alexscaves:dreadbow" }
 					type: "item"
 				}
 			]
@@ -1204,7 +1244,7 @@
 		{
 			dependencies: ["5981A5D70F26A7A5"]
 			icon: {
-				id: "alexscavesup:cave_codex"
+				id: "alexscaves:cave_codex"
 			}
 			id: "5E6A8FA25EB811DB"
 			quest_enhance_disable_scroll_paging: false
@@ -1220,9 +1260,9 @@
 			shape: "square"
 			tasks: [
 				{
-					biome: "alexscavesup:magnetic_caves"
+					biome: "alexscaves:magnetic_caves"
 					icon: {
-						id: "alexscavesup:cave_codex"
+						id: "alexscaves:cave_codex"
 					}
 					id: "2DA4E5DF82D7D1CD"
 					type: "biome"
@@ -1230,13 +1270,13 @@
 				{
 					count: 4L
 					id: "085E243DAAF5E0E0"
-					item: { count: 1, id: "alexscavesup:scarlet_neodymium_ingot" }
+					item: { count: 1, id: "alexscaves:scarlet_neodymium_ingot" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "78A0AFD08A0791ED"
-					item: { count: 1, id: "alexscavesup:azure_neodymium_ingot" }
+					item: { count: 1, id: "alexscaves:azure_neodymium_ingot" }
 					type: "item"
 				}
 			]
@@ -1259,7 +1299,7 @@
 					id: "5A8B0E12F30E17C7"
 					item: {
 						count: 1
-						id: "alexscavesup:block_of_scarlet_neodymium"
+						id: "alexscaves:block_of_scarlet_neodymium"
 					}
 					random_bonus: 6
 					type: "item"
@@ -1269,7 +1309,7 @@
 					id: "23F9C023514AF1B0"
 					item: {
 						count: 1
-						id: "alexscavesup:block_of_azure_neodymium"
+						id: "alexscaves:block_of_azure_neodymium"
 					}
 					random_bonus: 6
 					type: "item"
@@ -1291,6 +1331,7 @@
 				consume_items: false
 				id: "21EACBFF38A847EE"
 				item: { components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -5.0d
@@ -1303,7 +1344,7 @@
 				"40C3CA64ACD3B189"
 			]
 			icon: {
-				id: "alexscavesup:notor_gizmo"
+				id: "alexscaves:notor_gizmo"
 			}
 			id: "077FD8737EF5ABE0"
 			quest_enhance_disable_scroll_paging: false
@@ -1322,32 +1363,32 @@
 					consume_items: true
 					count: 4L
 					id: "74B9DDC9FD3102A0"
-					item: { count: 1, id: "alexscavesup:telecore" }
+					item: { count: 1, id: "alexscaves:telecore" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 4L
 					id: "73848E0E1A766D3D"
-					item: { count: 1, id: "alexscavesup:heart_of_iron" }
+					item: { count: 1, id: "alexscaves:heart_of_iron" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "18B2E149A57B79BC"
-					item: { count: 1, id: "alexscavesup:holocoder" }
+					item: { count: 1, id: "alexscaves:holocoder" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "75DAB22D9978D981"
-					item: { count: 1, id: "alexscavesup:resistor_shield" }
+					item: { count: 1, id: "alexscaves:resistor_shield" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "078F013F2EE2A00D"
-					item: { count: 1, id: "alexscavesup:galena_gauntlet" }
+					item: { count: 1, id: "alexscaves:galena_gauntlet" }
 					type: "item"
 				}
 			]
@@ -1357,7 +1398,7 @@
 		{
 			dependencies: ["5981A5D70F26A7A5"]
 			icon: {
-				id: "alexscavesup:cave_codex"
+				id: "alexscaves:cave_codex"
 			}
 			id: "1FB6A60AE6645FA6"
 			quest_enhance_disable_scroll_paging: false
@@ -1366,7 +1407,7 @@
 					id: "234867201E8D27CC"
 					item: {
 						count: 1
-						id: "alexscavesup:green_soylent"
+						id: "alexscaves:green_soylent"
 					}
 					type: "item"
 				}
@@ -1382,7 +1423,7 @@
 					id: "1FAD01A2EDF06968"
 					item: {
 						count: 1
-						id: "alexscavesup:spelunkie"
+						id: "alexscaves:spelunkie"
 					}
 					type: "item"
 				}
@@ -1390,9 +1431,9 @@
 			shape: "square"
 			tasks: [
 				{
-					biome: "alexscavesup:toxic_caves"
+					biome: "alexscaves:toxic_caves"
 					icon: {
-						id: "alexscavesup:cave_codex"
+						id: "alexscaves:cave_codex"
 					}
 					id: "00AA9F7F0ACB9C4A"
 					type: "biome"
@@ -1400,12 +1441,12 @@
 				{
 					count: 2L
 					id: "6C84EB5BDF2109A7"
-					item: { count: 1, id: "alexscavesup:fissile_core" }
+					item: { count: 1, id: "alexscaves:fissile_core" }
 					type: "item"
 				}
 				{
 					id: "0DEF21AB1C0A68EC"
-					item: { count: 1, id: "alexscavesup:nuclear_bomb" }
+					item: { count: 1, id: "alexscaves:nuclear_bomb" }
 					type: "item"
 				}
 			]
@@ -1422,7 +1463,7 @@
 					id: "132250D8A3401126"
 					item: {
 						count: 1
-						id: "alexscavesup:block_of_uranium"
+						id: "alexscaves:block_of_uranium"
 					}
 					random_bonus: 2
 					type: "item"
@@ -1442,7 +1483,7 @@
 					id: "2B4CA1E564926664"
 					item: {
 						count: 1
-						id: "alexscavesup:hazmat_mask"
+						id: "alexscaves:hazmat_mask"
 					}
 					type: "item"
 				}
@@ -1450,7 +1491,7 @@
 					id: "0659D035ED427C24"
 					item: {
 						count: 1
-						id: "alexscavesup:hazmat_chestplate"
+						id: "alexscaves:hazmat_chestplate"
 					}
 					type: "item"
 				}
@@ -1458,7 +1499,7 @@
 					id: "788C5A8B4DD66079"
 					item: {
 						count: 1
-						id: "alexscavesup:hazmat_leggings"
+						id: "alexscaves:hazmat_leggings"
 					}
 					type: "item"
 				}
@@ -1466,7 +1507,7 @@
 					id: "368B5E88B4566401"
 					item: {
 						count: 1
-						id: "alexscavesup:hazmat_boots"
+						id: "alexscaves:hazmat_boots"
 					}
 					type: "item"
 				}
@@ -1475,6 +1516,7 @@
 			tasks: [{
 				id: "7A6448D7184201F1"
 				item: { components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -4.0d
@@ -1487,7 +1529,7 @@
 				"5CA16011218562F8"
 			]
 			icon: {
-				id: "alexscavesup:nuclear_bomb"
+				id: "alexscaves:nuclear_bomb"
 			}
 			id: "5876369997D4C0FD"
 			quest_enhance_disable_scroll_paging: false
@@ -1505,25 +1547,25 @@
 				{
 					consume_items: true
 					id: "17BCE5EAFEEB7B67"
-					item: { count: 1, id: "alexscavesup:nuclear_bomb" }
+					item: { count: 1, id: "alexscaves:nuclear_bomb" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "69B438660920BCB2"
-					item: { count: 1, id: "alexscavesup:tremorzilla_egg" }
+					item: { count: 1, id: "alexscaves:tremorzilla_egg" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "79AEC64522FC1637"
-					item: { count: 1, id: "alexscavesup:raygun" }
+					item: { count: 1, id: "alexscaves:raygun" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "236E30913793136D"
-					item: { count: 1, id: "alexscavesup:music_disc_fusion" }
+					item: { count: 1, id: "alexscaves:music_disc_fusion" }
 					type: "item"
 				}
 			]
@@ -1533,7 +1575,7 @@
 		{
 			dependencies: ["06B035939A77A146"]
 			icon: {
-				id: "alexscavesup:cave_codex"
+				id: "alexscaves:cave_codex"
 			}
 			id: "17D22A4364052C8A"
 			quest_enhance_disable_scroll_paging: false
@@ -1553,7 +1595,7 @@
 					id: "6E1F4610F19E44E0"
 					item: {
 						count: 1
-						id: "alexscavesup:cooked_trilocaris_tail"
+						id: "alexscaves:cooked_trilocaris_tail"
 					}
 					random_bonus: 4
 					type: "item"
@@ -1563,7 +1605,7 @@
 					id: "23D46346F8ACF2C7"
 					item: {
 						count: 1
-						id: "alexscavesup:pine_nuts"
+						id: "alexscaves:pine_nuts"
 					}
 					random_bonus: 8
 					type: "item"
@@ -1573,7 +1615,7 @@
 					id: "66487197BBD7E043"
 					item: {
 						count: 1
-						id: "alexscavesup:dinosaur_nugget"
+						id: "alexscaves:dinosaur_nugget"
 					}
 					random_bonus: 4
 					type: "item"
@@ -1583,7 +1625,7 @@
 					id: "48A75023AFB0A436"
 					item: {
 						count: 1
-						id: "alexscavesup:serene_salad"
+						id: "alexscaves:serene_salad"
 					}
 					random_bonus: 4
 					type: "item"
@@ -1603,7 +1645,7 @@
 					id: "16C472C62972115D"
 					item: {
 						count: 1
-						id: "alexscavesup:cooked_trilocaris_tail"
+						id: "alexscaves:cooked_trilocaris_tail"
 					}
 					random_bonus: 4
 					type: "item"
@@ -1612,9 +1654,9 @@
 			shape: "square"
 			tasks: [
 				{
-					biome: "alexscavesup:primordial_caves"
+					biome: "alexscaves:primordial_caves"
 					icon: {
-						id: "alexscavesup:cave_codex"
+						id: "alexscaves:cave_codex"
 					}
 					id: "2A5CE9AFDE3E8441"
 					type: "biome"
@@ -1622,13 +1664,13 @@
 				{
 					count: 4L
 					id: "0A5B8B94DBD9B66A"
-					item: { count: 1, id: "alexscavesup:amber_curiosity" }
+					item: { count: 1, id: "alexscaves:amber_curiosity" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "2D6F675384E4F9B5"
-					item: { count: 1, id: "alexscavesup:tectonic_shard" }
+					item: { count: 1, id: "alexscaves:tectonic_shard" }
 					type: "item"
 				}
 			]
@@ -1672,7 +1714,7 @@
 					id: "45E0A2454AD4F062"
 					item: {
 						count: 1
-						id: "alexscavesup:cooked_dinosaur_chop"
+						id: "alexscaves:cooked_dinosaur_chop"
 					}
 					random_bonus: 1
 					type: "item"
@@ -1682,7 +1724,7 @@
 					id: "04D79017F048C141"
 					item: {
 						count: 1
-						id: "alexscavesup:amber"
+						id: "alexscaves:amber"
 					}
 					random_bonus: 8
 					type: "item"
@@ -1692,7 +1734,7 @@
 					id: "4A8D5FFCBF726C96"
 					item: {
 						count: 1
-						id: "alexscavesup:ambersol"
+						id: "alexscaves:ambersol"
 					}
 					random_bonus: 8
 					type: "item"
@@ -1702,7 +1744,7 @@
 					id: "01C0F2791FD3B7BC"
 					item: {
 						count: 1
-						id: "alexscavesup:amber_monolith"
+						id: "alexscaves:amber_monolith"
 					}
 					type: "item"
 				}
@@ -1711,6 +1753,7 @@
 			tasks: [{
 				id: "79452B5D33977452"
 				item: { components: { "gateways:gateway": "createdelightcore:the_ancient_end" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 8.0d
@@ -1723,7 +1766,7 @@
 				"26026BB720BEE529"
 			]
 			icon: {
-				id: "alexscavesup:extinction_spear"
+				id: "alexscaves:extinction_spear"
 			}
 			id: "25F1D62F49948829"
 			quest_enhance_disable_scroll_paging: false
@@ -1741,67 +1784,67 @@
 				{
 					consume_items: true
 					id: "25A304741C8BFE03"
-					item: { count: 1, id: "alexscavesup:extinction_spear" }
+					item: { count: 1, id: "alexscaves:extinction_spear" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "7821A42CB76008FA"
-					item: { count: 1, id: "alexscavesup:limestone_spear" }
+					item: { count: 1, id: "alexscaves:limestone_spear" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "1F5E45860CDA4D0B"
-					item: { count: 1, id: "alexscavesup:primordial_pants" }
+					item: { count: 1, id: "alexscaves:primordial_pants" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "6692EBC033C19D81"
-					item: { count: 1, id: "alexscavesup:primordial_tunic" }
+					item: { count: 1, id: "alexscaves:primordial_tunic" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "359B20307FFBA5D5"
-					item: { count: 1, id: "alexscavesup:primordial_helmet" }
+					item: { count: 1, id: "alexscaves:primordial_helmet" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "4DCD39636DAE0A6B"
-					item: { count: 1, id: "alexscavesup:relicheirus_egg" }
+					item: { count: 1, id: "alexscaves:relicheirus_egg" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "666890C00697F119"
-					item: { count: 1, id: "alexscavesup:atlatitan_egg" }
+					item: { count: 1, id: "alexscaves:atlatitan_egg" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "4DC94799BDF6D90E"
-					item: { count: 1, id: "alexscavesup:tremorsaurus_egg" }
+					item: { count: 1, id: "alexscaves:tremorsaurus_egg" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "3FCE9706C64767EC"
-					item: { count: 1, id: "alexscavesup:grottoceratops_egg" }
+					item: { count: 1, id: "alexscaves:grottoceratops_egg" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "0E0942E9489604BB"
-					item: { count: 1, id: "alexscavesup:vallumraptor_egg" }
+					item: { count: 1, id: "alexscaves:vallumraptor_egg" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "658A51F0EEF6C23B"
-					item: { count: 1, id: "alexscavesup:subterranodon_egg" }
+					item: { count: 1, id: "alexscaves:subterranodon_egg" }
 					type: "item"
 				}
 			]
@@ -1811,7 +1854,7 @@
 		{
 			dependencies: ["5981A5D70F26A7A5"]
 			icon: {
-				id: "alexscavesup:cave_codex"
+				id: "alexscaves:cave_codex"
 			}
 			id: "44FE97D55D97EB03"
 			quest_enhance_disable_scroll_paging: false
@@ -1827,31 +1870,31 @@
 			shape: "square"
 			tasks: [
 				{
-					biome: "alexscavesup:abyssal_chasm"
+					biome: "alexscaves:abyssal_chasm"
 					icon: {
-						id: "alexscavesup:cave_codex"
+						id: "alexscaves:cave_codex"
 					}
 					id: "24ACB36C44E61249"
 					type: "biome"
 				}
 				{
 					id: "42D7F8C29A26AA19"
-					item: { count: 1, id: "alexscavesup:immortal_embryo" }
+					item: { count: 1, id: "alexscaves:immortal_embryo" }
 					type: "item"
 				}
 				{
 					id: "718D42B8AECF772F"
-					item: { count: 1, id: "alexscavesup:magic_conch" }
+					item: { count: 1, id: "alexscaves:magic_conch" }
 					type: "item"
 				}
 				{
 					id: "036DDEEF6B999A97"
-					item: { count: 1, id: "alexscavesup:ortholance" }
+					item: { count: 1, id: "alexscaves:ortholance" }
 					type: "item"
 				}
 				{
 					id: "4DEB74D113CDE327"
-					item: { count: 1, id: "alexscavesup:sea_staff" }
+					item: { count: 1, id: "alexscaves:sea_staff" }
 					type: "item"
 				}
 			]
@@ -1874,26 +1917,6 @@
 					type: "item"
 				}
 				{
-					count: 2
-					id: "68DE038038463156"
-					item: {
-						count: 1
-						id: "oceanic_delight:paella_plate"
-					}
-					random_bonus: 2
-					type: "item"
-				}
-				{
-					count: 2
-					id: "450D2592C9AC3605"
-					item: {
-						count: 1
-						id: "oceanic_delight:ancient_fish_eggs"
-					}
-					random_bonus: 2
-					type: "item"
-				}
-				{
 					id: "1D2BEC1228E9AED6"
 					item: {
 						components: {
@@ -1909,6 +1932,7 @@
 			tasks: [{
 				id: "435DA7E238B5E388"
 				item: { components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 2.0d
@@ -1920,7 +1944,7 @@
 				"771EC4A267899414"
 			]
 			icon: {
-				id: "alexscavesup:magic_conch"
+				id: "alexscaves:magic_conch"
 			}
 			id: "149A332CEBB63F49"
 			quest_enhance_disable_scroll_paging: false
@@ -1937,32 +1961,32 @@
 				{
 					consume_items: true
 					id: "5EA70192466F2E58"
-					item: { count: 1, id: "alexscavesup:ink_bomb" }
+					item: { count: 1, id: "alexscaves:ink_bomb" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "2AE96234D1E4026C"
-					item: { count: 1, id: "alexscavesup:glow_ink_bomb" }
+					item: { count: 1, id: "alexscaves:glow_ink_bomb" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "6643DB1A980D0465"
-					item: { count: 1, id: "alexscavesup:magic_conch" }
+					item: { count: 1, id: "alexscaves:magic_conch" }
 					only_from_crafting: false
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "76DB463543E92D26"
-					item: { count: 1, id: "alexscavesup:sea_staff" }
+					item: { count: 1, id: "alexscaves:sea_staff" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "49EF0F4B12AD2987"
-					item: { count: 1, id: "alexscavesup:ortholance" }
+					item: { count: 1, id: "alexscaves:ortholance" }
 					type: "item"
 				}
 				{
@@ -1980,7 +2004,7 @@
 				{
 					consume_items: true
 					id: "61B8C5253EE85DAE"
-					item: { count: 1, id: "alexscavesup:submarine" }
+					item: { count: 1, id: "alexscaves:submarine" }
 					type: "item"
 				}
 			]
@@ -1990,6 +2014,9 @@
 		{
 			can_repeat: true
 			dependencies: ["4245E55901A10324"]
+			icon: {
+				id: "createdelightcore:pale_steel_needle"
+			}
 			id: "20439C425BDC1CB3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2005,7 +2032,7 @@
 			tasks: [
 				{
 					id: "66C1CDB3BC7294EA"
-					item: { count: 1, id: "alexsmobsup:centipede_leggings" }
+					item: { count: 1, id: "alexsmobs:centipede_leggings" }
 					type: "item"
 				}
 				{
@@ -2017,13 +2044,13 @@
 				{
 					consume_items: true
 					id: "3D11A86A14DC6C49"
-					item: { count: 1, id: "alexsmobsup:hemolymph_blaster" }
+					item: { count: 1, id: "alexsmobs:hemolymph_blaster" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "05CA54052737A37A"
-					item: { count: 1, id: "tetra:pale_steel_needle" }
+					item: { count: 1, id: "createdelightcore:pale_steel_needle" }
 					type: "item"
 				}
 				{
@@ -2040,6 +2067,9 @@
 			dependencies: ["5981A5D70F26A7A5"]
 			hide_until_deps_complete: true
 			hide_until_deps_visible: true
+			icon: {
+				id: "alexscaves:hazmat_warning_block"
+			}
 			id: "107ADEA0CB866FDC"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -2262,6 +2292,9 @@
 		{
 			can_repeat: true
 			dependencies: ["4245E55901A10324"]
+			icon: {
+				id: "cataclysm:remnant_skull"
+			}
 			id: "3E15DC3E59373E46"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2368,7 +2401,7 @@
 				{
 					consume_items: true
 					id: "40DD035B47AFB560"
-					item: { count: 1, id: "cataclysm:laser_gatling" }
+					item: { components: { "cataclysm:laser_gatling": 0b }, count: 1, id: "cataclysm:laser_gatling" }
 					type: "item"
 				}
 				{

@@ -571,6 +571,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 381
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -598,6 +600,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 431
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -626,6 +630,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 431
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -655,6 +661,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 403
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -684,6 +692,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 403
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -713,6 +723,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 403
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -740,6 +752,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 546
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -768,6 +782,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 546
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -796,6 +812,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 411
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -824,6 +842,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 405
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -852,6 +872,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 766
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -880,6 +902,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 600
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -908,6 +932,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 405
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -936,6 +962,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/oak"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 400
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -964,6 +992,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 403
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -990,6 +1020,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 381
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -1017,6 +1049,8 @@
 						"modular_mmt_bow/straight_stave_material": "straight_stave/stick"
 						"modular_mmt_bow/string": "modular_mmt_bow/basic_string"
 					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 381
 				}
 				id: "more_mod_tetra:modular_mmt_bow"
 			}
@@ -1664,7 +1698,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 657
+					"minecraft:max_damage": 1047
 				}
 				id: "tetra:modular_shield"
 			}
@@ -1694,7 +1728,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 657
+					"minecraft:max_damage": 1047
 				}
 				id: "tetra:modular_shield"
 			}
@@ -1725,7 +1759,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 657
+					"minecraft:max_damage": 1047
 				}
 				id: "tetra:modular_shield"
 			}
@@ -1757,7 +1791,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 652
+					"minecraft:max_damage": 1042
 				}
 				id: "tetra:modular_shield"
 			}
@@ -1787,7 +1821,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 619
+					"minecraft:max_damage": 1009
 				}
 				id: "tetra:modular_shield"
 			}
@@ -1818,7 +1852,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 619
+					"minecraft:max_damage": 1009
 				}
 				id: "tetra:modular_shield"
 			}
@@ -1850,7 +1884,7 @@
 						"shield/tower_material": "tower/knightmetal"
 					}
 					"minecraft:damage": 0
-					"minecraft:max_damage": 578
+					"minecraft:max_damage": 968
 				}
 				id: "tetra:modular_shield"
 			}

@@ -65,6 +65,9 @@
 		}
 		{
 			dependencies: ["3BBBADC1B0766B77"]
+			icon: {
+				id: "minecraft:diamond_ore"
+			}
 			id: "00AF35D832509CB8"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"

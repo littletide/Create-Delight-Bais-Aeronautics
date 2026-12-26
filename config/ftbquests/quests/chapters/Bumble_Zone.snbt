@@ -226,7 +226,6 @@
 		}
 		{
 			dependencies: ["588F6A55189D0FA8"]
-			icon: "the_bumblezone:essence_raging"
 			id: "3C2F7E48D064D706"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -478,7 +477,6 @@
 		}
 		{
 			dependencies: ["588F6A55189D0FA8"]
-			icon: "the_bumblezone:flower_headwear"
 			id: "6B51D7ED18958653"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

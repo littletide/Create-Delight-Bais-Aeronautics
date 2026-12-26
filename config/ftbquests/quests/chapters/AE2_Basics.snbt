@@ -88,6 +88,36 @@
 			x: 17.0d
 			y: -1.0999999999999996d
 		}
+		{
+			height: 0.25d
+			id: "491583471A47336C"
+			image: "jei:textures/gui/sprites/recipe_arrow_filled.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 0.5d
+			x: 13.25d
+			y: -1.0999999999999996d
+		}
+		{
+			height: 0.25d
+			id: "434192E8F499D3E0"
+			image: "jei:textures/gui/sprites/recipe_arrow_filled.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 0.5d
+			x: 14.75d
+			y: -1.0999999999999996d
+		}
+		{
+			height: 0.25d
+			id: "3479E1A88992728F"
+			image: "jei:textures/gui/sprites/recipe_arrow_filled.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 0.5d
+			x: 16.25d
+			y: -1.0999999999999996d
+		}
 	]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
@@ -596,7 +626,6 @@
 		}
 		{
 			dependencies: ["6894705A95F46440"]
-			icon: "ae2:white_glass_cable"
 			id: "489072B7A17F349C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -609,7 +638,6 @@
 		}
 		{
 			dependencies: ["489072B7A17F349C"]
-			icon: "ae2:white_covered_cable"
 			id: "38D93D6E4F62BE49"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -622,7 +650,6 @@
 		}
 		{
 			dependencies: ["38D93D6E4F62BE49"]
-			icon: "ae2:white_smart_dense_cable"
 			id: "54ED0E26FB0C2F3F"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -655,7 +682,6 @@
 		}
 		{
 			dependencies: ["38D93D6E4F62BE49"]
-			icon: "ae2:white_smart_cable"
 			id: "56FD042D461B7B75"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"

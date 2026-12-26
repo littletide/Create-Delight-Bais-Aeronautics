@@ -82,10 +82,7 @@
 			y: 0.5d
 		}
 		{
-			dependencies: [
-				"104D8D8F7FCD9F7B"
-				"7040D43A097446A3"
-			]
+			dependencies: ["7040D43A097446A3"]
 			id: "65BD316C9DFA1C01"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -224,10 +221,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"104D8D8F7FCD9F7B"
-				"7040D43A097446A3"
-			]
+			dependencies: ["7040D43A097446A3"]
 			id: "3EF1135B405EBC4E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

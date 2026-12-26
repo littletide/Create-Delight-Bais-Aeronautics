@@ -792,6 +792,36 @@
 			y: -19.3d
 		}
 		{
+			dependencies: ["635CA8FDE6B93F99"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "97c4c2ba-e6ba-59f0-99b6-a98cf14f50dd"
+					}
+					"minecraft:max_damage": 635
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "3497789F58E04545"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "107D34198AE588CA"
+				type: "checkmark"
+			}]
+			x: -7.42d
+			y: -21.4d
+		}
+		{
 			dependencies: ["2EA468C04A5F96E2"]
 			icon: {
 				components: {
@@ -1416,8 +1446,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "5bb857dc-cf6d-5d5b-bd08-c523bad238d9"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1442,8 +1472,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "6858627c-9e07-5020-a6f0-be75a327c4b4"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1470,7 +1500,6 @@
 						id: "55ee7d5b-c0ab-5548-844a-efbcbc54f48a"
 						"mmt_ring/base_ring": "mmt_ring/base_ring/guard_ring"
 						"mmt_ring/base_ring/guard_ring_material": "guard_ring/bone"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1498,7 +1527,6 @@
 						id: "42c389ab-0e60-51fe-aea3-bb3fa0a1cc18"
 						"mmt_ring/base_ring": "mmt_ring/base_ring/guard_ring"
 						"mmt_ring/base_ring/guard_ring_material": "guard_ring/bone"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1526,7 +1554,6 @@
 						id: "f881c586-e50d-5980-8307-a4c4758c61c0"
 						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
 						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/bone"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1554,7 +1581,6 @@
 						id: "d1945966-0c34-5ca4-907b-3a761f2ba159"
 						"mmt_ring/base_ring": "mmt_ring/base_ring/jank_ring"
 						"mmt_ring/base_ring/jank_ring_material": "jank_ring/bone"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1579,8 +1605,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "4c946e54-f021-591e-a1ee-26d834a9a0b5"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/cooldown_gem"
 						"mmt_ring/inlay/cooldown_gem_material": "cooldown_gem/amethyst"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
@@ -1607,8 +1633,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "248b3bf6-fc47-54f1-9107-ad6ce9792913"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/cooldown_gem"
 						"mmt_ring/inlay/cooldown_gem_material": "cooldown_gem/amethyst"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
@@ -1635,8 +1661,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "20245eb8-230a-5482-abf1-21f7e16c938d"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/tracking"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1662,8 +1688,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "7e0ba2c4-a781-5f58-a1f9-909c2cb5567c"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/cast_time_gem"
 						"mmt_ring/inlay/cast_time_gem_material": "cast_time_gem/amethyst"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
@@ -1690,8 +1716,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "285ec6db-ffa9-50e3-808e-8c9d9a52d86a"
-						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
-						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/iron"
 						"mmt_ring/inlay": "mmt_ring/inlay/gem"
 						"mmt_ring/inlay/gem_material": "gem/amethyst"
 					}
@@ -1716,8 +1742,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "82db62c3-256e-552a-a275-4ee29fab573c"
-						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/starter_bracelet"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/critical_strike_bracelet"
+						"mmt_bracelet/base_bracelet/critical_strike_bracelet_material": "critical_strike_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1744,7 +1770,6 @@
 						id: "453cd2e9-51f2-5302-b6cc-dae684f6ad09"
 						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/protect_bracelet"
 						"mmt_bracelet/base_bracelet/protect_bracelet_material": "protect_bracelet/bone"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1772,7 +1797,6 @@
 						id: "a4d83e08-b150-5c4f-b702-63105133faf4"
 						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/protect_bracelet"
 						"mmt_bracelet/base_bracelet/protect_bracelet_material": "protect_bracelet/bone"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1800,7 +1824,6 @@
 						id: "1ebe801d-8e4f-54c6-ad4e-bd5e7e20aec8"
 						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/critical_strike_bracelet"
 						"mmt_bracelet/base_bracelet/critical_strike_bracelet_material": "critical_strike_bracelet/bone"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1828,7 +1851,6 @@
 						id: "9d27a134-6011-5c1e-a8c5-6dbc6de7c850"
 						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/cyclone_bracelet"
 						"mmt_bracelet/base_bracelet/cyclone_bracelet_material": "cyclone_bracelet/bone"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1853,8 +1875,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "c5299768-9ce9-5c8a-aff7-c51edff9f9a2"
-						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/starter_bracelet"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/critical_strike_bracelet"
+						"mmt_bracelet/base_bracelet/critical_strike_bracelet_material": "critical_strike_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1880,8 +1902,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "3d48b679-6685-5fed-94a7-ec454f0a25c9"
-						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/starter_bracelet"
-						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/critical_strike_bracelet"
+						"mmt_bracelet/base_bracelet/critical_strike_bracelet_material": "critical_strike_bracelet/iron"
 						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
 						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
 					}
@@ -1908,8 +1930,8 @@
 						id: "92b1e7d7-6309-51be-b96b-5ba0bfef1b54"
 						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
-						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -1934,8 +1956,8 @@
 						id: "c34f42fe-5f0d-5007-8cf3-a7c459bb9863"
 						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
-						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -1961,8 +1983,8 @@
 						id: "3ce373b9-f66c-5423-8f3e-1ba130ced3f5"
 						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
-						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -1989,8 +2011,8 @@
 						"mmt_necklace/chain": "mmt_necklace/chain/thick_chain"
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/chain/thick_chain_material": "thick_chain/iron"
-						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2017,8 +2039,8 @@
 						"mmt_necklace/chain": "mmt_necklace/chain/thin_chain"
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/chain/thin_chain_material": "thin_chain/iron"
-						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2045,7 +2067,6 @@
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
 						"mmt_necklace/pendant/cross_material": "cross/iron"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2073,7 +2094,6 @@
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
 						"mmt_necklace/pendant/cross_material": "cross/iron"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2101,7 +2121,6 @@
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/pendant": "mmt_necklace/pendant/shield"
 						"mmt_necklace/pendant/shield_material": "shield/stone"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2129,7 +2148,6 @@
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/pendant": "mmt_necklace/pendant/arcane"
 						"mmt_necklace/pendant/arcane_material": "arcane/amethyst"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2157,7 +2175,6 @@
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/pendant": "mmt_necklace/pendant/fang"
 						"mmt_necklace/pendant/fang_material": "fang/bone"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2185,7 +2202,6 @@
 						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
 						"mmt_necklace/pendant": "mmt_necklace/pendant/heart"
 						"mmt_necklace/pendant/heart_material": "heart/bone"
-						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_necklace"
@@ -2208,8 +2224,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "b1b4fa34-9ee0-5fd3-aa7a-ff0916a36e92"
-						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/goety_glove"
+						"mmt_glove/base_glove/goety_glove_material": "goety_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
 					}
@@ -2236,7 +2252,6 @@
 						id: "e10c6b49-62d6-5524-b1e6-bc6c086ecc66"
 						"mmt_glove/base_glove": "mmt_glove/base_glove/hard_glove"
 						"mmt_glove/base_glove/hard_glove_material": "hard_glove/bone"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
 					}
@@ -2264,7 +2279,6 @@
 						id: "53fc4255-db90-551d-981c-4ecb036e6ca6"
 						"mmt_glove/base_glove": "mmt_glove/base_glove/hard_glove"
 						"mmt_glove/base_glove/hard_glove_material": "hard_glove/bone"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
 					}
@@ -2292,7 +2306,6 @@
 						id: "a1d610fc-a86f-5926-aa1d-c26cd0f653a9"
 						"mmt_glove/base_glove": "mmt_glove/base_glove/soft_glove"
 						"mmt_glove/base_glove/soft_glove_material": "soft_glove/bone"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
 					}
@@ -2317,8 +2330,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "d507467a-373a-59cc-81b4-44c210a0a0bd"
-						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/goety_glove"
+						"mmt_glove/base_glove/goety_glove_material": "goety_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/bone"
 					}
@@ -2344,8 +2357,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "6fa8f0df-cb29-57d8-8b63-fd5e8660d9bd"
-						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/goety_glove"
+						"mmt_glove/base_glove/goety_glove_material": "goety_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/bone"
 					}
@@ -2371,8 +2384,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "1ac9bd01-9ca3-57d9-a290-f434dfd32890"
-						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/goety_glove"
+						"mmt_glove/base_glove/goety_glove_material": "goety_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/heavy_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
 						"mmt_glove/wristband/heavy_wristband_material": "heavy_wristband/bone"
@@ -2399,8 +2412,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "f5570ca5-3022-5839-a9d1-dfd85ee3a2e1"
-						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
-						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/goety_glove"
+						"mmt_glove/base_glove/goety_glove_material": "goety_glove/leather"
 						"mmt_glove/wristband": "mmt_glove/wristband/swift_wristband"
 						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
 						"mmt_glove/wristband/swift_wristband_material": "swift_wristband/bone"
@@ -2428,8 +2441,8 @@
 						id: "762cdb50-0c5b-5f6e-bad0-492c7e0aa053"
 						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
-						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2455,8 +2468,8 @@
 						"mmt_shoes/sole": "mmt_shoes/sole/platform_shoes"
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/sole/platform_shoes_material": "platform_shoes/bone"
-						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2483,8 +2496,8 @@
 						"mmt_shoes/sole": "mmt_shoes/sole/platform_shoes"
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/sole/platform_shoes_material": "platform_shoes/bone"
-						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2510,8 +2523,8 @@
 						id: "af43dc22-37b2-5de1-bfff-2744df0d78aa"
 						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/bone"
-						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2538,8 +2551,8 @@
 						"mmt_shoes/sole": "mmt_shoes/sole/spiked_shoes"
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/sole/spiked_shoes_material": "spiked_shoes/bone"
-						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2566,8 +2579,8 @@
 						"mmt_shoes/sole": "mmt_shoes/sole/block_sole"
 						"mmt_shoes/sole/block_sole_material": "block_sole/acacia_planks"
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
-						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2594,7 +2607,6 @@
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/upper": "mmt_shoes/upper/short_boots"
 						"mmt_shoes/upper/short_boots_material": "short_boots/leather"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2622,7 +2634,6 @@
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/upper": "mmt_shoes/upper/short_boots"
 						"mmt_shoes/upper/short_boots_material": "short_boots/leather"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2650,7 +2661,6 @@
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/upper": "mmt_shoes/upper/sports_shoes"
 						"mmt_shoes/upper/sports_shoes_material": "sports_shoes/leather"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2678,7 +2688,6 @@
 						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
 						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
 						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
-						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_shoes"
@@ -2701,8 +2710,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "816af386-dbee-5f29-8a41-f5969e7210d5"
-						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/starter_base"
-						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
+						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/iron"
 						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
 						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
 					}
@@ -2729,7 +2738,6 @@
 						id: "6572f41a-e5ac-5552-8434-701326353ed5"
 						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
 						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/bone"
-						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
 						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
 						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
 					}
@@ -2757,7 +2765,6 @@
 						id: "ea09197a-afcb-5a07-b61a-e794f209698e"
 						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
 						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/bone"
-						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
 						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
 						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
 					}
@@ -2785,7 +2792,6 @@
 						id: "cdc7a4a5-10b0-56c7-a961-3d5cc2d2ecd3"
 						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/soft_base"
 						"mmt_heart_protecting_mirror/base/soft_base_material": "soft_base/bone"
-						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
 						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
 						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
 					}
@@ -2810,8 +2816,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "29a67c97-eed6-571b-b668-eda70bef7242"
-						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/starter_base"
-						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
+						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/iron"
 						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
 						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/oak"
 					}
@@ -2837,8 +2843,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "bb8e2c31-5bdc-5eb1-aece-96e44894769c"
-						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/starter_base"
-						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
+						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/iron"
 						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
 						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/oak"
 					}
@@ -3136,8 +3142,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "c1519faa-e3ed-5141-939d-2fa47a559dbf"
-						"mmt_crown/crown_ring": "mmt_crown/crown_ring/starter_crown"
-						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/goety_crown"
+						"mmt_crown/crown_ring/goety_crown_material": "goety_crown/iron"
 						"mmt_crown/top": "mmt_crown/top/gem"
 						"mmt_crown/top/gem_material": "gem/amethyst"
 					}
@@ -3164,7 +3170,6 @@
 						id: "10efd289-c0a6-5ab1-adc9-0d29c7275895"
 						"mmt_crown/crown_ring": "mmt_crown/crown_ring/king_crown"
 						"mmt_crown/crown_ring/king_crown_material": "king_crown/bone"
-						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
 						"mmt_crown/top": "mmt_crown/top/gem"
 						"mmt_crown/top/gem_material": "gem/amethyst"
 					}
@@ -3192,7 +3197,6 @@
 						id: "f9eeb88f-9cbe-5176-8884-3175cd9775b0"
 						"mmt_crown/crown_ring": "mmt_crown/crown_ring/king_crown"
 						"mmt_crown/crown_ring/king_crown_material": "king_crown/bone"
-						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
 						"mmt_crown/top": "mmt_crown/top/gem"
 						"mmt_crown/top/gem_material": "gem/amethyst"
 					}
@@ -3219,7 +3223,6 @@
 						Damage: 0
 						id: "e69be522-af53-543c-8b4b-639c13086dfc"
 						"mmt_crown/crown_ring": "mmt_crown/crown_ring/wizard_crown"
-						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
 						"mmt_crown/crown_ring/wizard_crown_material": "wizard_crown/bone"
 						"mmt_crown/top": "mmt_crown/top/gem"
 						"mmt_crown/top/gem_material": "gem/amethyst"
@@ -3245,8 +3248,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "2970c346-9b5f-55b2-92c0-7668379516a7"
-						"mmt_crown/crown_ring": "mmt_crown/crown_ring/starter_crown"
-						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/goety_crown"
+						"mmt_crown/crown_ring/goety_crown_material": "goety_crown/iron"
 						"mmt_crown/top": "mmt_crown/top/gem"
 						"mmt_crown/top/gem_material": "gem/amethyst"
 					}
@@ -3272,8 +3275,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "900c2721-92fa-5a14-84c9-7bd5a70bb4e9"
-						"mmt_crown/crown_ring": "mmt_crown/crown_ring/starter_crown"
-						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/goety_crown"
+						"mmt_crown/crown_ring/goety_crown_material": "goety_crown/iron"
 						"mmt_crown/top": "mmt_crown/top/gem"
 						"mmt_crown/top/gem_material": "gem/amethyst"
 					}
@@ -3300,8 +3303,8 @@
 						id: "07e80482-17eb-5207-a811-622da3e62420"
 						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
 						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/emerald"
-						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/starter_shell"
-						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
+						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_totem_of_undying"
@@ -3326,8 +3329,8 @@
 						id: "d25d5b7d-6f92-5f37-89cb-1b03469ba643"
 						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
 						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/amethyst"
-						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/starter_shell"
-						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
+						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_totem_of_undying"
@@ -3353,8 +3356,8 @@
 						id: "68482382-b26b-5610-b521-145eb7a5a658"
 						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
 						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/amethyst"
-						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/starter_shell"
-						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
+						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_totem_of_undying"
@@ -3381,7 +3384,6 @@
 						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/emerald"
 						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
 						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
-						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_totem_of_undying"
@@ -3409,7 +3411,6 @@
 						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/emerald"
 						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
 						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
-						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_totem_of_undying"
@@ -3621,8 +3622,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "fc928c64-a0b7-5ac6-ae02-3ec7da62bfae"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3647,8 +3648,8 @@
 						id: "a785a583-2a22-566c-a2ac-2a15aea3fb0b"
 						"mmt_white_container/cyan": "mmt_white_container/cyan/rainbow_of_cyan"
 						"mmt_white_container/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3674,8 +3675,8 @@
 						id: "14e77819-caf8-53ef-8d37-2d0f8a0b495c"
 						"mmt_white_container/cyan": "mmt_white_container/cyan/rainbow_of_cyan"
 						"mmt_white_container/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3701,8 +3702,8 @@
 						id: "66b0821f-cb12-5ce2-94d7-0b21eaef0ccc"
 						"mmt_white_container/blue": "mmt_white_container/blue/rainbow_of_blue"
 						"mmt_white_container/blue/rainbow_of_blue_material": "rainbow_of_blue/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3728,8 +3729,8 @@
 						id: "73381d43-0022-5375-9808-590b18b760e6"
 						"mmt_white_container/orange": "mmt_white_container/orange/rainbow_of_orange"
 						"mmt_white_container/orange/rainbow_of_orange_material": "rainbow_of_orange/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3755,8 +3756,8 @@
 						id: "f8068ab4-1de3-55d0-a950-41eebc86d0ad"
 						"mmt_white_container/green": "mmt_white_container/green/rainbow_of_green"
 						"mmt_white_container/green/rainbow_of_green_material": "rainbow_of_green/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3782,8 +3783,8 @@
 						id: "0a34ad94-c427-53fe-b2f5-3e5ce66a5c5e"
 						"mmt_white_container/red": "mmt_white_container/red/rainbow_of_red"
 						"mmt_white_container/red/rainbow_of_red_material": "rainbow_of_red/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3807,8 +3808,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "0b505402-ad17-5752-b3c5-bb6e7a3aeeb1"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 						"mmt_white_container/yellow": "mmt_white_container/yellow/rainbow_of_yellow"
 						"mmt_white_container/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/speed"
 					}
@@ -3836,8 +3837,8 @@
 						id: "20bf886d-31e6-5d85-ba32-92235ebcdd44"
 						"mmt_white_container/purple": "mmt_white_container/purple/rainbow_of_purple"
 						"mmt_white_container/purple/rainbow_of_purple_material": "rainbow_of_purple/speed"
-						"mmt_white_container/white": "mmt_white_container/white/starter_core"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3862,7 +3863,6 @@
 						id: "5cca3049-5049-559a-8044-bf2f45735bb5"
 						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
 						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3888,7 +3888,6 @@
 						id: "4bec4821-2c02-5d64-9938-52a9f3b1d84a"
 						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
 						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
-						"mmt_white_container/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_container"
@@ -3911,8 +3910,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "fed235b8-d614-5e7b-a170-eaaa27235eb5"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -3937,8 +3936,8 @@
 						id: "5ead55a9-8139-5871-9ece-9071bc648848"
 						"mmt_white_scabbard/cyan": "mmt_white_scabbard/cyan/rainbow_of_cyan"
 						"mmt_white_scabbard/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -3964,8 +3963,8 @@
 						id: "62c6f6a6-1b8e-53fc-b461-6fdfa90266e7"
 						"mmt_white_scabbard/cyan": "mmt_white_scabbard/cyan/rainbow_of_cyan"
 						"mmt_white_scabbard/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -3991,8 +3990,8 @@
 						id: "099202b6-239b-5c28-91d5-d79c65a639d3"
 						"mmt_white_scabbard/blue": "mmt_white_scabbard/blue/rainbow_of_blue"
 						"mmt_white_scabbard/blue/rainbow_of_blue_material": "rainbow_of_blue/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4018,8 +4017,8 @@
 						id: "3afd8f24-d11b-5afc-96bf-f4ee273b603d"
 						"mmt_white_scabbard/orange": "mmt_white_scabbard/orange/rainbow_of_orange"
 						"mmt_white_scabbard/orange/rainbow_of_orange_material": "rainbow_of_orange/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4045,8 +4044,8 @@
 						id: "74a87ab9-5b75-5a9b-a2a7-1d4b81b104c4"
 						"mmt_white_scabbard/green": "mmt_white_scabbard/green/rainbow_of_green"
 						"mmt_white_scabbard/green/rainbow_of_green_material": "rainbow_of_green/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4072,8 +4071,8 @@
 						id: "f6bb6555-4765-514e-a7b7-0f0c7361d2df"
 						"mmt_white_scabbard/red": "mmt_white_scabbard/red/rainbow_of_red"
 						"mmt_white_scabbard/red/rainbow_of_red_material": "rainbow_of_red/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4097,8 +4096,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "e60318d7-2f00-5f5c-afa5-508a0da4c56f"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 						"mmt_white_scabbard/yellow": "mmt_white_scabbard/yellow/rainbow_of_yellow"
 						"mmt_white_scabbard/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/minecraft_poison_attack"
 					}
@@ -4126,8 +4125,8 @@
 						id: "3afcb176-68ca-5f2c-a328-c623267777fd"
 						"mmt_white_scabbard/purple": "mmt_white_scabbard/purple/rainbow_of_purple"
 						"mmt_white_scabbard/purple/rainbow_of_purple_material": "rainbow_of_purple/minecraft_poison_attack"
-						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4152,7 +4151,6 @@
 						id: "c8b3aadb-11f4-574e-a8e8-c0f89f3add2b"
 						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
 						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/bone"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4178,7 +4176,6 @@
 						id: "72c69f7d-9e3b-5263-b742-6e2583f20614"
 						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
 						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/bone"
-						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_scabbard"
@@ -4201,8 +4198,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "04e5672c-bc3c-517d-b30c-1508fcde4720"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4227,8 +4224,8 @@
 						id: "ebcbc1aa-dbc9-5ddc-8266-6bbd836e2116"
 						"mmt_white_quiver/cyan": "mmt_white_quiver/cyan/rainbow_of_cyan"
 						"mmt_white_quiver/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4254,8 +4251,8 @@
 						id: "365695c5-3cbc-515a-b3ae-12c8d485a177"
 						"mmt_white_quiver/cyan": "mmt_white_quiver/cyan/rainbow_of_cyan"
 						"mmt_white_quiver/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4281,8 +4278,8 @@
 						id: "7c6d0116-dbfc-58f4-8812-56e7d60fcc3b"
 						"mmt_white_quiver/blue": "mmt_white_quiver/blue/rainbow_of_blue"
 						"mmt_white_quiver/blue/rainbow_of_blue_material": "rainbow_of_blue/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4308,8 +4305,8 @@
 						id: "29b29be3-8989-5cab-9583-2a9e1532155c"
 						"mmt_white_quiver/orange": "mmt_white_quiver/orange/rainbow_of_orange"
 						"mmt_white_quiver/orange/rainbow_of_orange_material": "rainbow_of_orange/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4335,8 +4332,8 @@
 						id: "86402cf4-d369-5f6d-984f-ca5a9528dfda"
 						"mmt_white_quiver/green": "mmt_white_quiver/green/rainbow_of_green"
 						"mmt_white_quiver/green/rainbow_of_green_material": "rainbow_of_green/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4362,8 +4359,8 @@
 						id: "ca1b5c93-aea0-586d-a08a-8485cb1bcc12"
 						"mmt_white_quiver/red": "mmt_white_quiver/red/rainbow_of_red"
 						"mmt_white_quiver/red/rainbow_of_red_material": "rainbow_of_red/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4387,8 +4384,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "ac364e2f-2e43-5e6d-8224-f031a3dcbb72"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 						"mmt_white_quiver/yellow": "mmt_white_quiver/yellow/rainbow_of_yellow"
 						"mmt_white_quiver/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/minecraft_poison_attack"
 					}
@@ -4416,8 +4413,8 @@
 						id: "1845bff8-bd9e-55b1-8eaf-f6a4fd0f12f5"
 						"mmt_white_quiver/purple": "mmt_white_quiver/purple/rainbow_of_purple"
 						"mmt_white_quiver/purple/rainbow_of_purple_material": "rainbow_of_purple/minecraft_poison_attack"
-						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4442,7 +4439,6 @@
 						id: "29164c57-a823-5e3a-9004-d4a30d335f86"
 						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
 						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/bone"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4468,7 +4464,6 @@
 						id: "583db464-197b-57a0-9bba-258ec6d7b61f"
 						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
 						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/bone"
-						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_quiver"
@@ -4491,8 +4486,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "bc87af8c-4c52-5925-b6b5-2e05e5bb8b84"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4517,8 +4512,8 @@
 						id: "61e26366-f242-51bf-b682-3537a42f6ed0"
 						"mmt_white_bag/cyan": "mmt_white_bag/cyan/rainbow_of_cyan"
 						"mmt_white_bag/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4544,8 +4539,8 @@
 						id: "ffb1e7e2-b41c-5161-9ac2-c4f7b36c053a"
 						"mmt_white_bag/cyan": "mmt_white_bag/cyan/rainbow_of_cyan"
 						"mmt_white_bag/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4571,8 +4566,8 @@
 						id: "4562cc0f-c513-5ab2-8697-d80b5b876496"
 						"mmt_white_bag/blue": "mmt_white_bag/blue/rainbow_of_blue"
 						"mmt_white_bag/blue/rainbow_of_blue_material": "rainbow_of_blue/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4598,8 +4593,8 @@
 						id: "95dc4543-c441-5b9d-82bd-47a4ea8dc296"
 						"mmt_white_bag/orange": "mmt_white_bag/orange/rainbow_of_orange"
 						"mmt_white_bag/orange/rainbow_of_orange_material": "rainbow_of_orange/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4625,8 +4620,8 @@
 						id: "f8fc3484-2c92-5570-9cc9-7a11c33a7dc5"
 						"mmt_white_bag/green": "mmt_white_bag/green/rainbow_of_green"
 						"mmt_white_bag/green/rainbow_of_green_material": "rainbow_of_green/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4652,8 +4647,8 @@
 						id: "77bb753c-09ef-5253-b735-35d7da32cd16"
 						"mmt_white_bag/red": "mmt_white_bag/red/rainbow_of_red"
 						"mmt_white_bag/red/rainbow_of_red_material": "rainbow_of_red/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4677,8 +4672,8 @@
 					"minecraft:custom_data": {
 						Damage: 0
 						id: "d38be1b1-ff68-5bb8-8627-409dc4ebc1e7"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 						"mmt_white_bag/yellow": "mmt_white_bag/yellow/rainbow_of_yellow"
 						"mmt_white_bag/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/minecraft_poison_attack"
 					}
@@ -4706,8 +4701,8 @@
 						id: "8708eaeb-1d1b-5c80-895a-0e8907f25e82"
 						"mmt_white_bag/purple": "mmt_white_bag/purple/rainbow_of_purple"
 						"mmt_white_bag/purple/rainbow_of_purple_material": "rainbow_of_purple/minecraft_poison_attack"
-						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4732,7 +4727,6 @@
 						id: "1166ca91-ff26-56ba-92f4-3870e335c31d"
 						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
 						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/bone"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"
@@ -4758,7 +4752,6 @@
 						id: "39afa9ae-fd57-567b-9e57-065c6dac86cc"
 						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
 						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/bone"
-						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
 					}
 				}
 				id: "more_mod_tetra:modular_mmt_white_bag"

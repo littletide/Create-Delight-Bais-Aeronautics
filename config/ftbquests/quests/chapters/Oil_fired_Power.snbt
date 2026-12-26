@@ -34,6 +34,9 @@
 		{
 			dependencies: ["1ADBDFB31928124D"]
 			hide_until_deps_visible: false
+			icon: {
+				id: "createdieselgenerators:pumpjack_crank"
+			}
 			id: "43B45F9D2DC4BD3E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -164,6 +167,9 @@
 				"43B45F9D2DC4BD3E"
 				"16E31AE06BF8CE13"
 			]
+			icon: {
+				id: "createdieselgenerators:crude_oil_bucket"
+			}
 			id: "61A945984843E55A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -648,6 +654,9 @@
 		}
 		{
 			dependencies: ["2CC8B87D086B3275"]
+			icon: {
+				id: "create_new_age:generator_coil"
+			}
 			id: "38E346D9F782E7BC"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"

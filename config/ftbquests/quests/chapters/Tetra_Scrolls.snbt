@@ -6,26 +6,22 @@
 	group: "7A00000000000004"
 	icon: {
 		components: {
-			"minecraft:custom_data": {
-				BlockEntityTag: {
-					data: [{
-						glyphs: [I;
-							3
-							8
-							1
-							4
-						]
-						intricate: 1b
-						key: "shared/titan_convergence_calamity"
-						material: 3
-						ribbon: "8B3FD6"
-						schematics: [
-							"tetra:shared/the_legend_scroll_of_strife_titan"
-							"tetra:shared/the_legend_scroll_of_death_titan"
-							"tetra:shared/the_legend_scroll_of_trickery_titan"
-						]
-					}]
-				}
+			"tetra:scroll_data": {
+				glyphs: [I;
+					3
+					8
+					1
+					4
+				]
+				intricate: 1b
+				key: "shared/titan_convergence_calamity"
+				material: 3
+				ribbon: "8b3fd6"
+				schematics: [
+					"tetra:shared/the_legend_scroll_of_strife_titan"
+					"tetra:shared/the_legend_scroll_of_death_titan"
+					"tetra:shared/the_legend_scroll_of_trickery_titan"
+				]
 			}
 		}
 		id: "tetra:scroll_rolled"
@@ -40,26 +36,22 @@
 		{
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 1b
-								key: "shared/titan_convergence_calamity"
-								material: 3
-								ribbon: "8B3FD6"
-								schematics: [
-									"tetra:shared/the_legend_scroll_of_strife_titan"
-									"tetra:shared/the_legend_scroll_of_death_titan"
-									"tetra:shared/the_legend_scroll_of_trickery_titan"
-								]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 1b
+						key: "shared/titan_convergence_calamity"
+						material: 3
+						ribbon: "8b3fd6"
+						schematics: [
+							"tetra:shared/the_legend_scroll_of_strife_titan"
+							"tetra:shared/the_legend_scroll_of_death_titan"
+							"tetra:shared/the_legend_scroll_of_trickery_titan"
+						]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -79,22 +71,18 @@
 			dependencies: ["7EA7517D5106A83E"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "axe_efficiency"
-								material: 0
-								ribbon: "2bffee"
-								schematics: ["tetra:axe_efficiency"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "axe_efficiency"
+						material: 0
+						ribbon: "2bffee"
+						schematics: ["tetra:axe_efficiency"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -114,22 +102,18 @@
 			dependencies: ["10D31E2604B15260"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "axe_efficiency"
-								material: 0
-								ribbon: "2bffee"
-								schematics: ["tetra:axe_efficiency"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "axe_efficiency"
+						material: 0
+						ribbon: "2bffee"
+						schematics: ["tetra:axe_efficiency"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -150,22 +134,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "axe_efficiency"
-								material: 0
-								ribbon: "2bffee"
-								schematics: ["tetra:axe_efficiency"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "axe_efficiency"
+						material: 0
+						ribbon: "2bffee"
+						schematics: ["tetra:axe_efficiency"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -186,22 +166,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "cut_efficiency"
-								material: 0
-								ribbon: "2bffee"
-								schematics: ["tetra:cut_efficiency"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "cut_efficiency"
+						material: 0
+						ribbon: "2bffee"
+						schematics: ["tetra:cut_efficiency"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -222,22 +198,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "hammer_efficiency"
-								material: 0
-								ribbon: "2bffee"
-								schematics: ["tetra:hammer_efficiency"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "hammer_efficiency"
+						material: 0
+						ribbon: "2bffee"
+						schematics: ["tetra:hammer_efficiency"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -257,22 +229,18 @@
 			dependencies: ["10D31E2604B15260"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "bone_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:bone_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "bone_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:bone_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -293,22 +261,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "bone_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:bone_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "bone_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:bone_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -329,22 +293,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "fabric_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:fabric_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "fabric_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:fabric_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -365,22 +325,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "fibre_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:fibre_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "fibre_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:fibre_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -401,22 +357,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "gem_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:gem_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "gem_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:gem_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -437,22 +389,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "metal_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:metal_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "metal_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:metal_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -473,22 +421,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "scale_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:scale_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "scale_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:scale_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -509,22 +453,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "skin_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:skin_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "skin_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:skin_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -545,22 +485,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "stone_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:stone_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "stone_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:stone_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -581,22 +517,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "wood_expertise"
-								material: 0
-								ribbon: "ff6666"
-								schematics: ["tetra:wood_expertise"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "wood_expertise"
+						material: 0
+						ribbon: "ff6666"
+						schematics: ["tetra:wood_expertise"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -616,23 +548,18 @@
 			dependencies: ["10D31E2604B15260"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								function: "tetra:scroll"
-								glyphs: [I;
-									8
-									9
-									10
-									5
-								]
-								intricate: 0b
-								key: "sword/howling"
-								material: 1
-								ribbon: "faf396"
-								schematics: ["tetra:sword/howling"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							8
+							9
+							10
+							5
+						]
+						intricate: 0b
+						key: "sword/howling"
+						material: 1
+						ribbon: "faf396"
+						schematics: ["tetra:sword/howling"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -653,23 +580,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								function: "tetra:scroll"
-								glyphs: [I;
-									8
-									9
-									10
-									5
-								]
-								intricate: 0b
-								key: "sword/howling"
-								material: 1
-								ribbon: "faf396"
-								schematics: ["tetra:sword/howling"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							8
+							9
+							10
+							5
+						]
+						intricate: 0b
+						key: "sword/howling"
+						material: 1
+						ribbon: "faf396"
+						schematics: ["tetra:sword/howling"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -690,23 +612,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								function: "tetra:scroll"
-								glyphs: [I;
-									3
-									2
-									2
-									1
-								]
-								intricate: 0b
-								key: "sword/sturdy_guard"
-								material: 1
-								ribbon: "bcb8b5"
-								schematics: ["tetra:sword/sturdy_guard"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							2
+							2
+							1
+						]
+						intricate: 0b
+						key: "sword/sturdy_guard"
+						material: 1
+						ribbon: "bcb8b5"
+						schematics: ["tetra:sword/sturdy_guard"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -727,23 +644,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								function: "tetra:scroll"
-								glyphs: [I;
-									4
-									1
-									0
-									5
-								]
-								intricate: 0b
-								key: "sword/throwing_knife"
-								material: 1
-								ribbon: "b8ced9"
-								schematics: ["tetra:sword/throwing_knife"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							4
+							1
+							0
+							5
+						]
+						intricate: 0b
+						key: "sword/throwing_knife"
+						material: 1
+						ribbon: "b8ced9"
+						schematics: ["tetra:sword/throwing_knife"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -763,28 +675,24 @@
 			dependencies: ["10D31E2604B15260"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									12
-									12
-									12
-									12
-								]
-								intricate: 1b
-								key: "hone/gild_5"
-								material: 2
-								ribbon: "f2b313"
-								schematics: [
-									"tetra:hone/gild_1"
-									"tetra:hone/gild_2"
-									"tetra:hone/gild_3"
-									"tetra:hone/gild_4"
-									"tetra:hone/gild_5"
-								]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							12
+							12
+							12
+							12
+						]
+						intricate: 1b
+						key: "hone/gild_5"
+						material: 2
+						ribbon: "f2b313"
+						schematics: [
+							"tetra:hone/gild_1"
+							"tetra:hone/gild_2"
+							"tetra:hone/gild_3"
+							"tetra:hone/gild_4"
+							"tetra:hone/gild_5"
+						]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -804,24 +712,19 @@
 			dependencies: ["10D31E2604B15260"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									6
-									7
-									11
-									7
-								]
-								intricate: 0b
-								key: "warforge/adze"
-								material: 2
-								ribbon: "8559b3"
-								schematics: ["tetra:warforge/adze"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							6
+							7
+							11
+							7
+						]
+						intricate: 0b
+						key: "warforge/adze"
+						material: 2
+						ribbon: "8559b3"
+						schematics: ["tetra:warforge/adze"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -842,24 +745,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									6
-									7
-									11
-									7
-								]
-								intricate: 0b
-								key: "warforge/adze"
-								material: 2
-								ribbon: "8559b3"
-								schematics: ["tetra:warforge/adze"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							6
+							7
+							11
+							7
+						]
+						intricate: 0b
+						key: "warforge/adze"
+						material: 2
+						ribbon: "8559b3"
+						schematics: ["tetra:warforge/adze"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -880,24 +778,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									5
-									10
-									8
-									9
-								]
-								intricate: 0b
-								key: "warforge/axe"
-								material: 2
-								ribbon: "b35973"
-								schematics: ["tetra:warforge/axe"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							5
+							10
+							8
+							9
+						]
+						intricate: 0b
+						key: "warforge/axe"
+						material: 2
+						ribbon: "b35973"
+						schematics: ["tetra:warforge/axe"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -918,24 +811,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									11
-									5
-									8
-									9
-								]
-								intricate: 0b
-								key: "warforge/butt"
-								material: 2
-								ribbon: "b33636"
-								schematics: ["tetra:warforge/butt"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							11
+							5
+							8
+							9
+						]
+						intricate: 0b
+						key: "warforge/butt"
+						material: 2
+						ribbon: "b33636"
+						schematics: ["tetra:warforge/butt"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -956,24 +844,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									8
-									10
-									5
-									11
-								]
-								intricate: 0b
-								key: "warforge/claw"
-								material: 2
-								ribbon: "1d262f"
-								schematics: ["tetra:warforge/claw"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							8
+							10
+							5
+							11
+						]
+						intricate: 0b
+						key: "warforge/claw"
+						material: 2
+						ribbon: "1d262f"
+						schematics: ["tetra:warforge/claw"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -994,24 +877,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									9
-									8
-									11
-									10
-								]
-								intricate: 0b
-								key: "warforge/hammer"
-								material: 2
-								ribbon: "3d4299"
-								schematics: ["tetra:warforge/hammer"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							9
+							8
+							11
+							10
+						]
+						intricate: 0b
+						key: "warforge/hammer"
+						material: 2
+						ribbon: "3d4299"
+						schematics: ["tetra:warforge/hammer"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1032,24 +910,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									10
-									7
-									9
-									5
-								]
-								intricate: 0b
-								key: "warforge/hoe"
-								material: 2
-								ribbon: "93b350"
-								schematics: ["tetra:warforge/hoe"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							10
+							7
+							9
+							5
+						]
+						intricate: 0b
+						key: "warforge/hoe"
+						material: 2
+						ribbon: "93b350"
+						schematics: ["tetra:warforge/hoe"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1070,24 +943,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									6
-									11
-									8
-									7
-								]
-								intricate: 0b
-								key: "warforge/pickaxe"
-								material: 2
-								ribbon: "508cb3"
-								schematics: ["tetra:warforge/pickaxe"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							6
+							11
+							8
+							7
+						]
+						intricate: 0b
+						key: "warforge/pickaxe"
+						material: 2
+						ribbon: "508cb3"
+						schematics: ["tetra:warforge/pickaxe"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1108,24 +976,19 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "warforge"
-								function: "tetra:scroll"
-								glyphs: [I;
-									5
-									9
-									6
-									10
-								]
-								intricate: 0b
-								key: "warforge/sickle"
-								material: 2
-								ribbon: "d99e4c"
-								schematics: ["tetra:warforge/sickle"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "warforge"
+						glyphs: [I;
+							5
+							9
+							6
+							10
+						]
+						intricate: 0b
+						key: "warforge/sickle"
+						material: 2
+						ribbon: "d99e4c"
+						schematics: ["tetra:warforge/sickle"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1145,22 +1008,18 @@
 			dependencies: ["7EA7517D5106A83E"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/ancient_purification"
-								material: 2
-								ribbon: "78b35a"
-								schematics: ["createdelightcore:mmt_curios/ancient_purification"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/ancient_purification"
+						material: 2
+						ribbon: "78b35a"
+						schematics: ["createdelightcore:mmt_curios/ancient_purification"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1180,22 +1039,18 @@
 			dependencies: ["7AB6899FEB6EB0BB"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/ancient_purification"
-								material: 2
-								ribbon: "78b35a"
-								schematics: ["createdelightcore:mmt_curios/ancient_purification"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/ancient_purification"
+						material: 2
+						ribbon: "78b35a"
+						schematics: ["createdelightcore:mmt_curios/ancient_purification"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1216,22 +1071,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/ancient_purification"
-								material: 2
-								ribbon: "78b35a"
-								schematics: ["createdelightcore:mmt_curios/ancient_purification"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/ancient_purification"
+						material: 2
+						ribbon: "78b35a"
+						schematics: ["createdelightcore:mmt_curios/ancient_purification"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1252,22 +1103,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/astral_dominion"
-								material: 2
-								ribbon: "d08cff"
-								schematics: ["createdelightcore:mmt_curios/astral_dominion"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/astral_dominion"
+						material: 2
+						ribbon: "d08cff"
+						schematics: ["createdelightcore:mmt_curios/astral_dominion"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1288,22 +1135,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/deep_relic"
-								material: 2
-								ribbon: "315d83"
-								schematics: ["createdelightcore:mmt_curios/deep_relic"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/deep_relic"
+						material: 2
+						ribbon: "315d83"
+						schematics: ["createdelightcore:mmt_curios/deep_relic"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1324,22 +1167,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/hive_guard"
-								material: 2
-								ribbon: "f4bf45"
-								schematics: ["createdelightcore:mmt_curios/hive_guard"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/hive_guard"
+						material: 2
+						ribbon: "f4bf45"
+						schematics: ["createdelightcore:mmt_curios/hive_guard"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1360,22 +1199,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/lunar_arcane"
-								material: 2
-								ribbon: "9aa8ff"
-								schematics: ["createdelightcore:mmt_curios/lunar_arcane"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/lunar_arcane"
+						material: 2
+						ribbon: "9aa8ff"
+						schematics: ["createdelightcore:mmt_curios/lunar_arcane"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1396,22 +1231,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/magnetic_precision"
-								material: 2
-								ribbon: "e64f9b"
-								schematics: ["createdelightcore:mmt_curios/magnetic_precision"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/magnetic_precision"
+						material: 2
+						ribbon: "e64f9b"
+						schematics: ["createdelightcore:mmt_curios/magnetic_precision"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1432,22 +1263,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/mars_guard"
-								material: 2
-								ribbon: "c85b48"
-								schematics: ["createdelightcore:mmt_curios/mars_guard"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/mars_guard"
+						material: 2
+						ribbon: "c85b48"
+						schematics: ["createdelightcore:mmt_curios/mars_guard"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1468,22 +1295,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/path_emblems"
-								material: 2
-								ribbon: "b78cff"
-								schematics: ["createdelightcore:mmt_curios/path_emblems"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/path_emblems"
+						material: 2
+						ribbon: "b78cff"
+						schematics: ["createdelightcore:mmt_curios/path_emblems"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1504,22 +1327,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_curios/storm_combat"
-								material: 2
-								ribbon: "62d9ff"
-								schematics: ["createdelightcore:mmt_curios/storm_combat"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_curios/storm_combat"
+						material: 2
+						ribbon: "62d9ff"
+						schematics: ["createdelightcore:mmt_curios/storm_combat"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1539,22 +1358,18 @@
 			dependencies: ["7AB6899FEB6EB0BB"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "bow/mmt_bow_improvements"
-								material: 2
-								ribbon: "33ff33"
-								schematics: ["tetra:bow/mmt_bow_improvements"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "bow/mmt_bow_improvements"
+						material: 2
+						ribbon: "33ff33"
+						schematics: ["tetra:bow/mmt_bow_improvements"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1575,22 +1390,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "bow/mmt_bow_improvements"
-								material: 2
-								ribbon: "33ff33"
-								schematics: ["tetra:bow/mmt_bow_improvements"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "bow/mmt_bow_improvements"
+						material: 2
+						ribbon: "33ff33"
+						schematics: ["tetra:bow/mmt_bow_improvements"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1611,22 +1422,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "iceandfire/mmt_iceandfire_dragon_scroll"
-								material: 1
-								ribbon: "b2b2b2"
-								schematics: ["tetra:iceandfire/mmt_iceandfire_dragon_scroll"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "iceandfire/mmt_iceandfire_dragon_scroll"
+						material: 1
+						ribbon: "b2b2b2"
+						schematics: ["tetra:iceandfire/mmt_iceandfire_dragon_scroll"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1647,24 +1454,20 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "mmt_high_quality_scroll"
-								effects: ["tetra:mmt_high_quality_scroll"]
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_high_quality_scroll"
-								material: 0
-								ribbon: "cccccc"
-								schematics: ["tetra:mmt_high_quality_scroll"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "mmt_high_quality_scroll"
+						effects: ["tetra:mmt_high_quality_scroll"]
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_high_quality_scroll"
+						material: 0
+						ribbon: "cccccc"
+						schematics: ["tetra:mmt_high_quality_scroll"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1685,24 +1488,20 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								details: "mmt_quality_scroll"
-								effects: ["tetra:mmt_quality_scroll"]
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "mmt_quality_scroll"
-								material: 0
-								ribbon: "b2b2b2"
-								schematics: ["tetra:mmt_quality_scroll"]
-							}]
-						}
+					"tetra:scroll_data": {
+						details: "mmt_quality_scroll"
+						effects: ["tetra:mmt_quality_scroll"]
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "mmt_quality_scroll"
+						material: 0
+						ribbon: "b2b2b2"
+						schematics: ["tetra:mmt_quality_scroll"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1723,22 +1522,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/mmt_more_improvements"
-								material: 2
-								ribbon: "000000"
-								schematics: ["tetra:shared/mmt_more_improvements"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/mmt_more_improvements"
+						material: 2
+						ribbon: "0"
+						schematics: ["tetra:shared/mmt_more_improvements"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1759,22 +1554,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shield/mmt_shield_skill"
-								material: 2
-								ribbon: "ffffff"
-								schematics: ["tetra:shield/mmt_shield_skill"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shield/mmt_shield_skill"
+						material: 2
+						ribbon: "ffffff"
+						schematics: ["tetra:shield/mmt_shield_skill"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1795,22 +1586,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "sword/mmt_katana"
-								material: 2
-								ribbon: "ffffff"
-								schematics: ["tetra:sword/mmt_katana"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "sword/mmt_katana"
+						material: 2
+						ribbon: "ffffff"
+						schematics: ["tetra:sword/mmt_katana"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1830,22 +1617,18 @@
 			dependencies: ["7AB6899FEB6EB0BB"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_aqua_staff"
-								material: 2
-								ribbon: "559BFB"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_aqua_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_aqua_staff"
+						material: 2
+						ribbon: "559bfb"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_aqua_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1866,22 +1649,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_aqua_staff"
-								material: 2
-								ribbon: "559BFB"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_aqua_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_aqua_staff"
+						material: 2
+						ribbon: "559bfb"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_aqua_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1902,22 +1681,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_blood_staff"
-								material: 2
-								ribbon: "E77369"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_blood_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_blood_staff"
+						material: 2
+						ribbon: "e77369"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_blood_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1938,22 +1713,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_eldritch_staff"
-								material: 2
-								ribbon: "05707A"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_eldritch_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_eldritch_staff"
+						material: 2
+						ribbon: "5707a"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_eldritch_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -1974,22 +1745,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_ender_staff"
-								material: 2
-								ribbon: "B05BE3"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_ender_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_ender_staff"
+						material: 2
+						ribbon: "b05be3"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_ender_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2010,22 +1777,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_evocation_staff"
-								material: 2
-								ribbon: "55EA62"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_evocation_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_evocation_staff"
+						material: 2
+						ribbon: "55ea62"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_evocation_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2046,22 +1809,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_fire_staff"
-								material: 2
-								ribbon: "f94f00"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_fire_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_fire_staff"
+						material: 2
+						ribbon: "f94f00"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_fire_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2082,22 +1841,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_holy_staff"
-								material: 2
-								ribbon: "F0EF92"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_holy_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_holy_staff"
+						material: 2
+						ribbon: "f0ef92"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_holy_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2118,22 +1873,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_ice_staff"
-								material: 2
-								ribbon: "75F1EC"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_ice_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_ice_staff"
+						material: 2
+						ribbon: "75f1ec"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_ice_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2154,22 +1905,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_lightning_staff"
-								material: 2
-								ribbon: "8273E0"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_lightning_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_lightning_staff"
+						material: 2
+						ribbon: "8273e0"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_lightning_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2190,22 +1937,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_nature_staff"
-								material: 2
-								ribbon: "B0F869"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_nature_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_nature_staff"
+						material: 2
+						ribbon: "b0f869"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_nature_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2226,22 +1969,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "single/more_mod_tetra_iron_spell_staff"
-								material: 1
-								ribbon: "5595d6"
-								schematics: ["tetra:single/more_mod_tetra_iron_spell_staff"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "single/more_mod_tetra_iron_spell_staff"
+						material: 1
+						ribbon: "5595d6"
+						schematics: ["tetra:single/more_mod_tetra_iron_spell_staff"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2261,22 +2000,18 @@
 			dependencies: ["7EA7517D5106A83E"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_law_titan"
-								material: 2
-								ribbon: "37F3FF"
-								schematics: ["tetra:shared/the_legend_scroll_of_law_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_law_titan"
+						material: 2
+						ribbon: "37f3ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_law_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2296,22 +2031,18 @@
 			dependencies: ["5C509F50D79BC3F4"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_passage_titan"
-								material: 2
-								ribbon: "ff0000"
-								schematics: ["tetra:shared/the_legend_scroll_of_passage_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_passage_titan"
+						material: 2
+						ribbon: "ff0000"
+						schematics: ["tetra:shared/the_legend_scroll_of_passage_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2332,22 +2063,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_passage_titan"
-								material: 2
-								ribbon: "ff0000"
-								schematics: ["tetra:shared/the_legend_scroll_of_passage_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_passage_titan"
+						material: 2
+						ribbon: "ff0000"
+						schematics: ["tetra:shared/the_legend_scroll_of_passage_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2368,22 +2095,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_law_titan"
-								material: 2
-								ribbon: "37F3FF"
-								schematics: ["tetra:shared/the_legend_scroll_of_law_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_law_titan"
+						material: 2
+						ribbon: "37f3ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_law_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2404,22 +2127,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_time_titan"
-								material: 2
-								ribbon: "ff33ff"
-								schematics: ["tetra:shared/the_legend_scroll_of_time_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_time_titan"
+						material: 2
+						ribbon: "ff33ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_time_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2443,26 +2162,22 @@
 			]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 1b
-								key: "shared/titan_convergence_fate"
-								material: 3
-								ribbon: "B03060"
-								schematics: [
-									"tetra:shared/the_legend_scroll_of_passage_titan"
-									"tetra:shared/the_legend_scroll_of_law_titan"
-									"tetra:shared/the_legend_scroll_of_time_titan"
-								]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 1b
+						key: "shared/titan_convergence_fate"
+						material: 3
+						ribbon: "b03060"
+						schematics: [
+							"tetra:shared/the_legend_scroll_of_passage_titan"
+							"tetra:shared/the_legend_scroll_of_law_titan"
+							"tetra:shared/the_legend_scroll_of_time_titan"
+						]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2482,22 +2197,18 @@
 			dependencies: ["5C509F50D79BC3F4"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_sky_titan"
-								material: 2
-								ribbon: "00FF00"
-								schematics: ["tetra:shared/the_legend_scroll_of_sky_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_sky_titan"
+						material: 2
+						ribbon: "ff00"
+						schematics: ["tetra:shared/the_legend_scroll_of_sky_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2518,22 +2229,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_sky_titan"
-								material: 2
-								ribbon: "00FF00"
-								schematics: ["tetra:shared/the_legend_scroll_of_sky_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_sky_titan"
+						material: 2
+						ribbon: "ff00"
+						schematics: ["tetra:shared/the_legend_scroll_of_sky_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2554,22 +2261,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_earth_titan"
-								material: 2
-								ribbon: "ffff66"
-								schematics: ["tetra:shared/the_legend_scroll_of_earth_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_earth_titan"
+						material: 2
+						ribbon: "ffff66"
+						schematics: ["tetra:shared/the_legend_scroll_of_earth_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2590,22 +2293,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_ocean_titan"
-								material: 2
-								ribbon: "3333ff"
-								schematics: ["tetra:shared/the_legend_scroll_of_ocean_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_ocean_titan"
+						material: 2
+						ribbon: "3333ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_ocean_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2629,26 +2328,22 @@
 			]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 1b
-								key: "shared/titan_convergence_foundation"
-								material: 3
-								ribbon: "D8B44A"
-								schematics: [
-									"tetra:shared/the_legend_scroll_of_earth_titan"
-									"tetra:shared/the_legend_scroll_of_ocean_titan"
-									"tetra:shared/the_legend_scroll_of_sky_titan"
-								]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 1b
+						key: "shared/titan_convergence_foundation"
+						material: 3
+						ribbon: "d8b44a"
+						schematics: [
+							"tetra:shared/the_legend_scroll_of_earth_titan"
+							"tetra:shared/the_legend_scroll_of_ocean_titan"
+							"tetra:shared/the_legend_scroll_of_sky_titan"
+						]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2668,22 +2363,18 @@
 			dependencies: ["5C509F50D79BC3F4"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_romance_titan"
-								material: 2
-								ribbon: "62FF62"
-								schematics: ["tetra:shared/the_legend_scroll_of_romance_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_romance_titan"
+						material: 2
+						ribbon: "62ff62"
+						schematics: ["tetra:shared/the_legend_scroll_of_romance_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2704,22 +2395,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_romance_titan"
-								material: 2
-								ribbon: "62FF62"
-								schematics: ["tetra:shared/the_legend_scroll_of_romance_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_romance_titan"
+						material: 2
+						ribbon: "62ff62"
+						schematics: ["tetra:shared/the_legend_scroll_of_romance_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2740,22 +2427,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_worldbearing_titan"
-								material: 2
-								ribbon: "39E5FF"
-								schematics: ["tetra:shared/the_legend_scroll_of_worldbearing_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_worldbearing_titan"
+						material: 2
+						ribbon: "39e5ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_worldbearing_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2776,22 +2459,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_reason_titan"
-								material: 2
-								ribbon: "00FF55"
-								schematics: ["tetra:shared/the_legend_scroll_of_reason_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_reason_titan"
+						material: 2
+						ribbon: "ff55"
+						schematics: ["tetra:shared/the_legend_scroll_of_reason_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2815,26 +2494,22 @@
 			]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 1b
-								key: "shared/titan_convergence_creation"
-								material: 3
-								ribbon: "39E5FF"
-								schematics: [
-									"tetra:shared/the_legend_scroll_of_worldbearing_titan"
-									"tetra:shared/the_legend_scroll_of_reason_titan"
-									"tetra:shared/the_legend_scroll_of_romance_titan"
-								]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 1b
+						key: "shared/titan_convergence_creation"
+						material: 3
+						ribbon: "39e5ff"
+						schematics: [
+							"tetra:shared/the_legend_scroll_of_worldbearing_titan"
+							"tetra:shared/the_legend_scroll_of_reason_titan"
+							"tetra:shared/the_legend_scroll_of_romance_titan"
+						]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2854,22 +2529,18 @@
 			dependencies: ["5C509F50D79BC3F4"]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_trickery_titan"
-								material: 2
-								ribbon: "4400CD"
-								schematics: ["tetra:shared/the_legend_scroll_of_trickery_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_trickery_titan"
+						material: 2
+						ribbon: "4400cd"
+						schematics: ["tetra:shared/the_legend_scroll_of_trickery_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2890,22 +2561,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_trickery_titan"
-								material: 2
-								ribbon: "4400CD"
-								schematics: ["tetra:shared/the_legend_scroll_of_trickery_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_trickery_titan"
+						material: 2
+						ribbon: "4400cd"
+						schematics: ["tetra:shared/the_legend_scroll_of_trickery_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2926,22 +2593,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_strife_titan"
-								material: 2
-								ribbon: "FFD800"
-								schematics: ["tetra:shared/the_legend_scroll_of_strife_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_strife_titan"
+						material: 2
+						ribbon: "ffd800"
+						schematics: ["tetra:shared/the_legend_scroll_of_strife_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -2962,22 +2625,18 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_death_titan"
-								material: 2
-								ribbon: "9933ff"
-								schematics: ["tetra:shared/the_legend_scroll_of_death_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_death_titan"
+						material: 2
+						ribbon: "9933ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_death_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -3001,26 +2660,22 @@
 			]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 1b
-								key: "shared/titan_convergence_calamity"
-								material: 3
-								ribbon: "8B3FD6"
-								schematics: [
-									"tetra:shared/the_legend_scroll_of_strife_titan"
-									"tetra:shared/the_legend_scroll_of_death_titan"
-									"tetra:shared/the_legend_scroll_of_trickery_titan"
-								]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 1b
+						key: "shared/titan_convergence_calamity"
+						material: 3
+						ribbon: "8b3fd6"
+						schematics: [
+							"tetra:shared/the_legend_scroll_of_strife_titan"
+							"tetra:shared/the_legend_scroll_of_death_titan"
+							"tetra:shared/the_legend_scroll_of_trickery_titan"
+						]
 					}
 				}
 				id: "tetra:scroll_rolled"
@@ -3045,22 +2700,18 @@
 			]
 			icon: {
 				components: {
-					"minecraft:custom_data": {
-						BlockEntityTag: {
-							data: [{
-								glyphs: [I;
-									3
-									8
-									1
-									4
-								]
-								intricate: 0b
-								key: "shared/the_legend_scroll_of_cyrene_titan"
-								material: 2
-								ribbon: "FF66FF"
-								schematics: ["tetra:shared/the_legend_scroll_of_cyrene_titan"]
-							}]
-						}
+					"tetra:scroll_data": {
+						glyphs: [I;
+							3
+							8
+							1
+							4
+						]
+						intricate: 0b
+						key: "shared/the_legend_scroll_of_cyrene_titan"
+						material: 2
+						ribbon: "ff66ff"
+						schematics: ["tetra:shared/the_legend_scroll_of_cyrene_titan"]
 					}
 				}
 				id: "tetra:scroll_rolled"

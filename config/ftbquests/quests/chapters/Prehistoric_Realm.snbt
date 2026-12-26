@@ -4,7 +4,7 @@
 	filename: "prehistoric_realm"
 	group: "7A00000000000005"
 	icon: {
-		id: "alexscavesup:dinosaur_nugget"
+		id: "alexscaves:dinosaur_nugget"
 	}
 	id: "08647BF807EC9951"
 	images: [ ]
@@ -19,7 +19,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/discover_primordial_caves"
+				advancement: "alexscaves:alexscaves/discover_primordial_caves"
 				criterion: ""
 				id: "6164200B248E9199"
 				type: "advancement"
@@ -33,7 +33,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "15BABCEB5881A5A3"
-				item: { count: 1, id: "alexscavesup:fiddlehead" }
+				item: { count: 1, id: "alexscaves:fiddlehead" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -45,7 +45,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "087287B09D5AD497"
-				item: { count: 1, id: "alexscavesup:tree_star" }
+				item: { count: 1, id: "alexscaves:tree_star" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -57,7 +57,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "058C52410D3EAF62"
-				item: { count: 1, id: "alexscavesup:pine_nuts" }
+				item: { count: 1, id: "alexscaves:pine_nuts" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -73,7 +73,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "58465B23D1292C7E"
-				item: { count: 1, id: "alexscavesup:serene_salad" }
+				item: { count: 1, id: "alexscaves:serene_salad" }
 				type: "item"
 			}]
 			x: -5.0d
@@ -87,14 +87,14 @@
 				id: "0C233306B702FA09"
 				item: {
 					count: 1
-					id: "alexscavesup:amber_curiosity"
+					id: "alexscaves:amber_curiosity"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				count: 8L
 				id: "280DAE6FCE576D3C"
-				item: { count: 1, id: "alexscavesup:amber" }
+				item: { count: 1, id: "alexscaves:amber" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -106,7 +106,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4D53F93A4ECEEFD8"
-				item: { count: 1, id: "alexscavesup:ambersol" }
+				item: { count: 1, id: "alexscaves:ambersol" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -118,7 +118,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3EC3FF43951CD0A5"
-				item: { count: 1, id: "alexscavesup:fern_thatch" }
+				item: { count: 1, id: "alexscaves:fern_thatch" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -130,7 +130,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4D0B69E6019FE814"
-				item: { count: 1, id: "alexscavesup:primitive_club" }
+				item: { count: 1, id: "alexscaves:primitive_club" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -142,7 +142,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0A19C45D31781A54"
-				item: { count: 1, id: "alexscavesup:trilocaris_tail" }
+				item: { count: 1, id: "alexscaves:trilocaris_tail" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -154,7 +154,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "57A1C0E54A6EFB2D"
-				item: { count: 1, id: "alexscavesup:primordial_soup" }
+				item: { count: 1, id: "alexscaves:primordial_soup" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -166,7 +166,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "137FB5AE6703FEC4"
-				item: { count: 1, id: "alexscavesup:seething_stew" }
+				item: { count: 1, id: "alexscaves:seething_stew" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -178,7 +178,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "44E82154DE0D03EA"
-				item: { count: 1, id: "alexscavesup:heavy_bone" }
+				item: { count: 1, id: "alexscaves:heavy_bone" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -190,7 +190,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "04AC05FFEE8A254C"
-				item: { count: 1, id: "alexscavesup:cooked_dinosaur_chop" }
+				item: { count: 1, id: "alexscaves:cooked_dinosaur_chop" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -202,7 +202,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "74E664698503AAC2"
-				item: { count: 1, id: "alexscavesup:dinosaur_nugget" }
+				item: { count: 1, id: "alexscaves:dinosaur_nugget" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -214,7 +214,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7F09AD6D4448F7A7"
-				item: { count: 1, id: "alexscavesup:limestone_spear" }
+				item: { count: 1, id: "alexscaves:limestone_spear" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -233,7 +233,7 @@
 					id: "65E67DE700D17EDC"
 					item: {
 						count: 1
-						id: "alexscavesup:heavy_bone"
+						id: "alexscaves:heavy_bone"
 					}
 					random_bonus: 2
 					type: "item"
@@ -243,7 +243,7 @@
 					id: "6D3E44ED81F95472"
 					item: {
 						count: 1
-						id: "alexscavesup:tough_hide"
+						id: "alexscaves:tough_hide"
 					}
 					random_bonus: 6
 					type: "item"
@@ -260,17 +260,17 @@
 			tasks: [
 				{
 					id: "108BA690AC5603F0"
-					item: { count: 1, id: "alexscavesup:primordial_helmet" }
+					item: { count: 1, id: "alexscaves:primordial_helmet" }
 					type: "item"
 				}
 				{
 					id: "765F63F0C053C3CC"
-					item: { count: 1, id: "alexscavesup:primordial_tunic" }
+					item: { count: 1, id: "alexscaves:primordial_tunic" }
 					type: "item"
 				}
 				{
 					id: "3EB5481ADA221F9B"
-					item: { count: 1, id: "alexscavesup:primordial_pants" }
+					item: { count: 1, id: "alexscaves:primordial_pants" }
 					type: "item"
 				}
 			]
@@ -283,7 +283,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "56E2D5EC7D349A8C"
-				item: { count: 1, id: "alexscavesup:amber_curiosity" }
+				item: { count: 1, id: "alexscaves:amber_curiosity" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -295,7 +295,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "568078360A426277"
-				item: { count: 1, id: "alexscavesup:amber_monolith" }
+				item: { count: 1, id: "alexscaves:amber_monolith" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -307,7 +307,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "24DD1BE53A1232CC"
-				item: { count: 1, id: "alexscavesup:ominous_catalyst" }
+				item: { count: 1, id: "alexscaves:ominous_catalyst" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -319,7 +319,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "77CDA2B61B8DD9F7"
-				item: { count: 1, id: "alexscavesup:tectonic_shard" }
+				item: { count: 1, id: "alexscaves:tectonic_shard" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -331,7 +331,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "609B80053308738D"
-				item: { count: 1, id: "alexscavesup:tough_hide" }
+				item: { count: 1, id: "alexscaves:tough_hide" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -342,7 +342,7 @@
 			id: "438D0BE4505D129E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/summon_luxtructosaurus"
+				advancement: "alexscaves:alexscaves/summon_luxtructosaurus"
 				criterion: ""
 				id: "4A9EEE96C8A88749"
 				type: "advancement"
@@ -355,7 +355,7 @@
 			id: "1971AAA19BD8E5C7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/breed_grottoceratops"
+				advancement: "alexscaves:alexscaves/breed_grottoceratops"
 				criterion: ""
 				id: "1234B8DA9E560D5E"
 				type: "advancement"
@@ -372,7 +372,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/tame_tremorsaurus"
+				advancement: "alexscaves:alexscaves/tame_tremorsaurus"
 				criterion: ""
 				id: "6D5A783980F23F1C"
 				type: "advancement"
@@ -385,7 +385,7 @@
 			id: "659DAF65F5F19578"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/tame_subterranodon"
+				advancement: "alexscaves:alexscaves/tame_subterranodon"
 				criterion: ""
 				id: "58C463BC912FB7AE"
 				type: "advancement"
@@ -398,7 +398,7 @@
 			id: "5B184A8711524524"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/tame_vallumraptor"
+				advancement: "alexscaves:alexscaves/tame_vallumraptor"
 				criterion: ""
 				id: "12996CCB28430858"
 				type: "advancement"
@@ -436,7 +436,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/atlatitan_stomp"
+				advancement: "alexscaves:alexscaves/atlatitan_stomp"
 				criterion: ""
 				id: "072B9D75056349D8"
 				type: "advancement"
@@ -449,7 +449,7 @@
 			id: "071706219EA51C18"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/feed_relicheirus"
+				advancement: "alexscaves:alexscaves/feed_relicheirus"
 				criterion: ""
 				id: "60CED8A01D0ACFAB"
 				type: "advancement"
@@ -467,7 +467,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "051A9CD8ED00B461"
-				item: { count: 1, id: "alexscavesup:extinction_spear" }
+				item: { count: 1, id: "alexscaves:extinction_spear" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -483,7 +483,7 @@
 					id: "5F3974C5CB60E273"
 					item: {
 						count: 1
-						id: "alexscavesup:tectonic_shard"
+						id: "alexscaves:tectonic_shard"
 					}
 					random_bonus: 7
 					type: "item"
@@ -491,6 +491,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0B7D8E0DC86D77C2"
+					table_id: 7772018159856264947L
 					type: "choice"
 				}
 			]
@@ -498,32 +499,32 @@
 			tasks: [
 				{
 					id: "55178CFDCF1A8FCF"
-					item: { count: 1, id: "alexscavesup:subterranodon_egg" }
+					item: { count: 1, id: "alexscaves:subterranodon_egg" }
 					type: "item"
 				}
 				{
 					id: "4EE103B4B4357D49"
-					item: { count: 1, id: "alexscavesup:vallumraptor_egg" }
+					item: { count: 1, id: "alexscaves:vallumraptor_egg" }
 					type: "item"
 				}
 				{
 					id: "6C85F7C33966E7D1"
-					item: { count: 1, id: "alexscavesup:grottoceratops_egg" }
+					item: { count: 1, id: "alexscaves:grottoceratops_egg" }
 					type: "item"
 				}
 				{
 					id: "5BFC5A7E2D01358F"
-					item: { count: 1, id: "alexscavesup:tremorsaurus_egg" }
+					item: { count: 1, id: "alexscaves:tremorsaurus_egg" }
 					type: "item"
 				}
 				{
 					id: "0E6A766AF76AA436"
-					item: { count: 1, id: "alexscavesup:relicheirus_egg" }
+					item: { count: 1, id: "alexscaves:relicheirus_egg" }
 					type: "item"
 				}
 				{
 					id: "0D48F6BEB5563C44"
-					item: { count: 1, id: "alexscavesup:atlatitan_egg" }
+					item: { count: 1, id: "alexscaves:atlatitan_egg" }
 					type: "item"
 				}
 			]

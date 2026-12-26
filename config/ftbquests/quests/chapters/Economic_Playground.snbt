@@ -190,7 +190,6 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
-			icon: "lightmanscurrency:item_trader_server_sml"
 			id: "0A701F832E820DD8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -325,7 +324,6 @@
 		}
 		{
 			dependencies: ["0D06E960DDC64CDE"]
-			icon: "lightmanscurrency:speed_upgrade_1"
 			id: "69844CCA1F887224"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -346,7 +344,6 @@
 		}
 		{
 			dependencies: ["0D06E960DDC64CDE"]
-			icon: "lightmanscurrency:offer_upgrade_1"
 			id: "796F860EC76D6D5E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -387,7 +384,6 @@
 		}
 		{
 			dependencies: ["0D06E960DDC64CDE"]
-			icon: "lightmanscurrency:item_capacity_upgrade_1"
 			id: "6D62093A07CCE710"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -464,7 +460,6 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
-			icon: "lightmanscurrency:gacha_machine_white"
 			id: "1A5FBD229E4557ED"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -609,7 +604,6 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
-			icon: "lctech:fluid_trader_server_sml"
 			id: "06DCB4066290236F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -654,7 +648,6 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
-			icon: "lctech:fluid_tap"
 			id: "56ABD359681947A7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -709,7 +702,6 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
-			icon: "lightmanscurrency:vending_machine"
 			id: "6B6E89B8D3487F89"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -730,7 +722,6 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
-			icon: "lctech:battery_shop"
 			id: "637901C46854DB82"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

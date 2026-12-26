@@ -4,7 +4,7 @@
 	filename: "abyssal_depths"
 	group: "7A00000000000005"
 	icon: {
-		id: "alexscavesup:submarine"
+		id: "alexscaves:submarine"
 	}
 	id: "747E24C142A0FBEA"
 	images: [ ]
@@ -19,7 +19,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/discover_abyssal_chasm"
+				advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
 				criterion: ""
 				id: "1D1123A688CF97F6"
 				type: "advancement"
@@ -47,7 +47,7 @@
 			}]
 			tasks: [{
 				id: "52108ABD2ECDE440"
-				item: { count: 1, id: "alexscavesup:lanternfish" }
+				item: { count: 1, id: "alexscaves:lanternfish" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -62,7 +62,7 @@
 				item: {
 					components: {
 						"minecraft:potion_contents": {
-							potion: "alexscavesup:long_deepsight"
+							potion: "alexscaves:long_deepsight"
 						}
 					}
 					count: 1
@@ -72,7 +72,7 @@
 			}]
 			tasks: [{
 				id: "24219261B750CDBE"
-				item: { count: 1, id: "minecraft:potion" }
+				item: { components: { "minecraft:potion_contents": { potion: "alexscaves:deepsight" } }, count: 1, id: "minecraft:potion" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -86,14 +86,14 @@
 				id: "34DF48BF78DC4DEC"
 				item: {
 					count: 1
-					id: "alexscavesup:bioluminesscence"
+					id: "alexscaves:bioluminesscence"
 				}
 				random_bonus: 2
 				type: "item"
 			}]
 			tasks: [{
 				id: "786A42ED7DD98457"
-				item: { count: 1, id: "alexscavesup:bioluminesscence" }
+				item: { count: 1, id: "alexscaves:bioluminesscence" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -105,7 +105,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0D28DEF4C87EF28A"
-				item: { count: 1, id: "alexscavesup:marine_snow" }
+				item: { count: 1, id: "alexscaves:marine_snow" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -117,7 +117,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "764D5EE937AD6FAE"
-				item: { count: 1, id: "alexscavesup:pearl" }
+				item: { count: 1, id: "alexscaves:pearl" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -129,7 +129,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "78996BDD6CC42D47"
-				item: { count: 1, id: "alexscavesup:floater" }
+				item: { count: 1, id: "alexscaves:floater" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -141,7 +141,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "14741D35FE8D648D"
-				item: { count: 1, id: "alexscavesup:abyssal_altar" }
+				item: { count: 1, id: "alexscaves:abyssal_altar" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -153,7 +153,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0678ABBACE7213F5"
-				item: { count: 1, id: "alexscavesup:depth_charge" }
+				item: { count: 1, id: "alexscaves:depth_charge" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -165,7 +165,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "605495B7E0004898"
-				item: { count: 1, id: "alexscavesup:enigmatic_engine" }
+				item: { count: 1, id: "alexscaves:enigmatic_engine" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -195,22 +195,22 @@
 			tasks: [
 				{
 					id: "65B72703C3D83C0A"
-					item: { count: 1, id: "alexscavesup:diving_helmet" }
+					item: { count: 1, id: "alexscaves:diving_helmet" }
 					type: "item"
 				}
 				{
 					id: "14564634096AC6FA"
-					item: { count: 1, id: "alexscavesup:diving_chestplate" }
+					item: { count: 1, id: "alexscaves:diving_chestplate" }
 					type: "item"
 				}
 				{
 					id: "4A057740988EE4BB"
-					item: { count: 1, id: "alexscavesup:diving_leggings" }
+					item: { count: 1, id: "alexscaves:diving_leggings" }
 					type: "item"
 				}
 				{
 					id: "11C4E9D1E94C84A3"
-					item: { count: 1, id: "alexscavesup:diving_boots" }
+					item: { count: 1, id: "alexscaves:diving_boots" }
 					type: "item"
 				}
 			]
@@ -223,7 +223,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5EA7AA4959B5AA69"
-				item: { count: 1, id: "alexscavesup:ortholance" }
+				item: { count: 1, id: "alexscaves:ortholance" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -235,7 +235,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "475F9E1587C2DEFE"
-				item: { count: 1, id: "alexscavesup:magic_conch" }
+				item: { count: 1, id: "alexscaves:magic_conch" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -247,7 +247,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5D3D42A7FBB0A442"
-				item: { count: 1, id: "alexscavesup:sea_staff" }
+				item: { count: 1, id: "alexscaves:sea_staff" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -259,7 +259,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "22D7955D2F1BA0CF"
-				item: { count: 1, id: "alexscavesup:tripodfish" }
+				item: { count: 1, id: "alexscaves:tripodfish" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -277,13 +277,13 @@
 				id: "4FA90E0C6B53F35C"
 				item: {
 					count: 1
-					id: "alexscavesup:deep_sea_sushi_roll"
+					id: "alexscaves:deep_sea_sushi_roll"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "4F46041331E2FC33"
-				item: { count: 1, id: "alexscavesup:deep_sea_sushi_roll" }
+				item: { count: 1, id: "alexscaves:deep_sea_sushi_roll" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -297,13 +297,13 @@
 				id: "4CE29A6A48F19F5F"
 				item: {
 					count: 1
-					id: "alexscavesup:cooked_mussel"
+					id: "alexscaves:cooked_mussel"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "298095263608234E"
-				item: { count: 1, id: "alexscavesup:mussel" }
+				item: { count: 1, id: "alexscaves:mussel" }
 				type: "item"
 			}]
 			x: -4.5d
@@ -314,7 +314,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4781E3B23F4C9F5B"
-				item: { count: 1, id: "alexscavesup:game_controller" }
+				item: { count: 1, id: "alexscaves:game_controller" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -326,7 +326,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3D3DDF1F0280A618"
-				item: { count: 1, id: "alexscavesup:immortal_embryo" }
+				item: { count: 1, id: "alexscaves:immortal_embryo" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -338,7 +338,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6DB8115149E24DCE"
-				item: { count: 1, id: "alexscavesup:bioluminescent_torch" }
+				item: { count: 1, id: "alexscaves:bioluminescent_torch" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -350,7 +350,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5D329FF1A3D2F372"
-				item: { count: 1, id: "alexscavesup:sea_pig" }
+				item: { count: 1, id: "alexscaves:sea_pig" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -361,7 +361,7 @@
 			id: "4A30A6D199AE29FB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				entity: "alexscavesup:hullbreaker"
+				entity: "alexscaves:hullbreaker"
 				id: "02C84ACD19F1CD43"
 				type: "kill"
 				value: 1L
@@ -375,7 +375,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3C61F33CA7E19BCB"
-				item: { count: 1, id: "alexscavesup:gazing_pearl" }
+				item: { count: 1, id: "alexscaves:gazing_pearl" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -387,7 +387,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "19D5AE570A66EE93"
-				item: { count: 1, id: "alexscavesup:ink_bomb" }
+				item: { count: 1, id: "alexscaves:ink_bomb" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -399,7 +399,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0ABAB2290FC38757"
-				item: { count: 1, id: "alexscavesup:glow_ink_bomb" }
+				item: { count: 1, id: "alexscaves:glow_ink_bomb" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -411,7 +411,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/ride_submarine"
+				advancement: "alexscaves:alexscaves/ride_submarine"
 				criterion: ""
 				id: "62C50BCB2CD6B0D2"
 				type: "advancement"
@@ -424,7 +424,7 @@
 			id: "12717011B0572A1C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/stalked_by_deep_one"
+				advancement: "alexscaves:alexscaves/stalked_by_deep_one"
 				criterion: ""
 				id: "69B1C5011E27B98F"
 				type: "advancement"

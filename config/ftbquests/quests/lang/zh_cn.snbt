@@ -48,6 +48,7 @@
 	chapter.54356C1067ECB809.title: "&5石油电力 "
 	chapter.546D1BAE985F9945.chapter_subtitle: ["当前小版本后更新森罗物语内容"]
 	chapter.546D1BAE985F9945.title: "&6料理\"鼠\"王！ "
+	chapter.55F5367DDD56CDDE.title: "&6精械锐制"
 	chapter.57559E550C5D6F2B.title: "初始配置 "
 	chapter.5C3FF9D1ECAC4860.title: "航空学  "
 	chapter.5C904287FAE8488A.title: "群星之旅 "
@@ -447,6 +448,7 @@
 	quest.02E1C25396B0F5EA.quest_subtitle: "&4注意！&r如有配方存在&e部分重叠&r请进行&4标记&r！"
 	quest.02E1C25396B0F5EA.title: "置物"
 	quest.02E768658104AABF.title: "节日佳肴！"
+	quest.02F499E3D04E4111.quest_subtitle: "终极武器！"
 	quest.03012D76B0CADA18.quest_subtitle: "可在网络上进行的电力交易器"
 	quest.03012D76B0CADA18.title: "我们家怎么停电了？"
 	quest.030E3700BF1E6C46.title: "可以做奶茶啦！"
@@ -1854,6 +1856,7 @@
 	quest.145F965DB20EE686.title: "炮座奠基"
 	quest.14613C15CED4E5BA.quest_desc: [
 		"对于只想要一个大箱子的人来说，使用&4存储总线&r连接容器（箱子/保险箱/抽屉），然后再接上&4发电机&r并连上&4合成终端&r，就可以使用合成终端统一访问存储总线连接的所有容器。"
+		"{image:createdelightcore:textures/gui/simple_network_example.png width:98 height:90 align:center}"
 		"{@pagebreak}"
 	]
 	quest.14613C15CED4E5BA.title: "想要一个大箱子"
@@ -2030,6 +2033,8 @@
 	]
 	quest.166E91F5D0498A1C.quest_subtitle: "§8安山合金系列 · 初代工业外壳"
 	quest.166E91F5D0498A1C.title: "§b§l安山合金 · 舱壁板"
+	quest.168836201ED24533.quest_subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
+	quest.168836201ED24533.title: "枪械制作！"
 	quest.168963EBE8235BEA.quest_desc: [
 		"&e用途：短靴鞋面。"
 		"&b适合：安装在“鞋面”槽位。"
@@ -3346,6 +3351,7 @@
 	]
 	quest.22EADF4D0392DDBF.quest_subtitle: "§8铜系列 · 暖调复古质感"
 	quest.22EADF4D0392DDBF.title: "§c§l铜 · 走道护栏"
+	quest.22FC86C71E0A564F.title: "弹药盒"
 	quest.231CD82801FF0BAF.quest_desc: [
 		"&e用途：汇总“戒环”槽位的当前可用模块。"
 		"&b选择：按用途与手感挑选，不按材料数值拆页。"
@@ -3374,6 +3380,7 @@
 		"&e订单交付器&r会在每天上午检查桌布上的订单。"
 		"把交付器放在&e白色桌布&r上，再从东、南、西、北四个方向继续铺桌布；每个方向最多 8 格。"
 		""
+		"{image:createdelightcore:textures/gui/order_deliverer_usage_1.png width:256 height:133 align:center}"
 		"{@pagebreak}"
 		"把&e开封后的订单&r放在一块桌布上，再把货物包裹放在这块桌布及其后方。遇到下一张订单时，后面的包裹会归给下一张订单。"
 		""
@@ -4148,6 +4155,7 @@
 	quest.2D36024EC50F8B7B.title: "§9§l压气机"
 	quest.2D36E8EBFAB0A1B4.quest_subtitle: "“它们的肉味道确实不错，有一种蘑菇的香气。”"
 	quest.2D43C89747A7B7EA.quest_subtitle: "即现实中存在的生物"
+	quest.2D470171484A61DB.quest_subtitle: "这是一会要用到的妙妙工具"
 	quest.2D4E281C315BCD00.quest_desc: [
 		"将此方块摆放成2*2*2的立方体结构，可以成为核能熔炉。"
 		"核能熔炉能像高炉一样烧炼高炉能烧的所有物品，但是需要铀棒作为燃料，并且拥有更高的烧炼效率。消耗一根铀棒约能烧炼 60 个物品。"
@@ -4452,6 +4460,13 @@
 		"&d需要：默认可用，或随对应图纸解锁。"
 	]
 	quest.2F19A53815478F4F.title: "平底鞋底"
+	quest.2F27A7E899601927.quest_desc: [
+		"火棉是制作子弹的重要原料。"
+		""
+		"硫酸可在主世界制取：粉碎银矿石或煤可获得硫，用大气收集器采集氧气，硫与氧气加压得到氧化硫，氧化硫再与水反应即得硫酸。"
+		""
+		"未成形弹药如果想要切割成指定弹药，请使用列表过滤器来过滤，并开启列表过滤器的属性匹配"
+	]
 	quest.2F28C5F0F31F2DB9.quest_desc: [
 		"&e用途：一对能提供较多护甲值和盔甲韧性的重型腿甲，但会降低敏捷。"
 		"&b适合：安装在“外覆层”槽位。"
@@ -4856,6 +4871,13 @@
 	]
 	quest.34686EAD8EB7860B.title: "佩刀"
 	quest.34878AD3AE3D32F9.quest_subtitle: "险象环生及以上难度时玩家击杀有概率掉落龙霜钢"
+	quest.3497789F58E04545.quest_desc: [
+		"&e用途：一对通常只能在末地城找到的稀有翅翼，能让穿戴者滑翔。"
+		"&b适合：安装在“外层”槽位。"
+		"&d需要：默认可用，或随对应图纸解锁。"
+		"&a改进：在工作台中查看可用打磨、附层或镶嵌。"
+	]
+	quest.3497789F58E04545.title: "鞘翅"
 	quest.34A55F959743EAC4.quest_desc: ["在仓储发报机旁需要一个&c管理员&r才可以使用仓储网络。你可以使用&e烈焰人燃烧室&r或者&e坐在坐垫上的动物&r"]
 	quest.34A55F959743EAC4.quest_subtitle: "是的，又是烈焰人（黑奴）"
 	quest.34A55F959743EAC4.title: "我需要一个管理员"
@@ -6120,6 +6142,8 @@
 	quest.40C3CA64ACD3B189.quest_desc: ["         一场突如其来的磁暴灾难席卷了这片维度，扭曲的磁场形成了一个危险的试炼场——“磁暴领域”。这里，强大的磁力乱流肆虐，金属物体悬浮翻滚，电磁脉冲不断干扰我们的行动。唯有真正的冒险者，才能穿越这片混沌，稳定这场试炼的核心。用你的智慧，防止他们利用磁力增强力量，这是胜利的关键！（推荐在没有太多强磁力方块的区域战斗，防止磁暴机兵直接铠↑甲↓合↑体↑）"]
 	quest.40C3CA64ACD3B189.quest_subtitle: "要么驾驭磁暴，要么被它吞噬！（这明明是高达吧......）"
 	quest.40C3CA64ACD3B189.title: "磁暴领域"
+	quest.40CED76D0007BA90.quest_desc: ["[ \"暂时还做不了，需要先\", { \"text\": \"炼出钢\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A9275459C333CF8\" } }, \"哦。\" ]"]
+	quest.40CED76D0007BA90.quest_subtitle: "更省空间的蒸汽引擎"
 	quest.40D0657E9DDB5663.quest_subtitle: "激光激发！"
 	quest.40DE31F53D2C424C.quest_subtitle: "真的，列车系统是整个机械动力里面&e最美最浪漫&r的系统了&e(✧◡✧)"
 	quest.40DE31F53D2C424C.title: "火车一响，&e黄金万两&r！"
@@ -6447,6 +6471,8 @@
 		""
 		"可以使用糖渍圆石或糖渍石头进行修理"
 	]
+	quest.44751C952966AE58.quest_subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
+	quest.44751C952966AE58.title: "枪械制作！"
 	quest.44843C213D06BCDF.quest_subtitle: "没啥特殊的,没烤糊都能吃"
 	quest.4492593A688BA447.quest_subtitle: "用于制作弹簧"
 	quest.44CEE506B6168C04.quest_desc: [
@@ -7180,7 +7206,7 @@
 	quest.4C2F4C719B39639E.title: "光之弓"
 	quest.4C520BFAB5B97C59.quest_desc: [
 		"                  “无论你身在何地，裂隙使我们相遇。”"
-		"{image:gateways:item/gate_pearl width:50 height:50 align:center}"
+		"{image:gateways:item/gate_pearl_large width:50 height:50 align:center}"
 	]
 	quest.4C520BFAB5B97C59.quest_subtitle: "解锁章节：异世界的挑战！"
 	quest.4C520BFAB5B97C59.title: "旅途的中点"
@@ -8029,6 +8055,10 @@
 		"&4社区版基于齿轮盛宴制作"
 		""
 		"&d&f&lQQ群：1136681253&r"
+		""
+		"QQ或微信扫码访问整合包官网："
+		""
+		"{image:createdelightcore:textures/images_for_readme/document_qr_code.png width:100 height:100 align:center}"
 	]
 	quest.55C42BCE0E399B3D.quest_subtitle: "欢迎来到齿轮盛宴社区版的世界！"
 	quest.55C42BCE0E399B3D.title: "齿轮盛宴"
@@ -8312,6 +8342,7 @@
 	]
 	quest.591CA06C6483B19B.title: "破损空间站"
 	quest.59248AB16E5C04E6.title: "青柠"
+	quest.592B86772585084E.quest_subtitle: "哎哟我，雪傀儡也来啦"
 	quest.59350A53C2738BD9.quest_desc: ["机械动力（Create）是一个围绕着建筑、装饰和机械的新兴模组，所添加的元素旨在为玩家提供全新的建筑与自动化体验，并尽可能多地为玩家预留自定义空间。在机器与能源方面，模组做出了极大的创新。机器不再由传统科技模组中乏味的电线供能，而是需要玩家搭建机械传动系统驱动。&4任务书中的相关内容&f会引导大家制造一个实用的机器。"]
 	quest.59350A53C2738BD9.quest_subtitle: "欢迎来到机械动力！世界就在你的手中！"
 	quest.59350A53C2738BD9.title: "欢迎来到机械动力"
@@ -10518,6 +10549,11 @@
 	quest.7108D81901F00954.quest_desc: ["         半妖怪化或妖怪化后副手持玻璃瓶且通过小刀杀死原版村民、大多数灾厄村民和女巫等人型生物时获得。佩戴露米娅的发带后无需通过小刀击杀也可以获得瓶装血液。"]
 	quest.7108D81901F00954.quest_subtitle: "《草莓味的果汁》"
 	quest.7108D81901F00954.title: "瓶中血液"
+	quest.71096BEF520D422E.quest_desc: [
+		"木篮/竹篮：详情参见其思索内容"
+		"铜篮：相当于加了&b8B&r流体容量的前两者（最多可同时存储&e4种&r流体）"
+	]
+	quest.71096BEF520D422E.quest_subtitle: "篮子科技，震撼人心"
 	quest.711AFA0C3DE81170.quest_desc: [
 		"&e用途：可以进行近战的长弓，属性低于一般弓箭，但是可以进行特殊的弓刃改装。"
 		"&b适合：安装在“弓材”槽位。"
@@ -10644,6 +10680,7 @@
 		"0-2根骨头，每等级抢夺附魔会随机额外增加0-1根骨头。"
 	]
 	quest.72F197353ACCD96A.quest_subtitle: "“拿到剑鱼头骨的老蟹，简直像天神下凡”"
+	quest.731726C5095EE87D.title: "弹药盒"
 	quest.731F8C9DC5ADC57F.title: "冰淇淋"
 	quest.73217EF7E2EEE151.title: "南瓜"
 	quest.73223F233DE74941.quest_desc: ["         提升攻击伤害，但摇晃屏幕。醉酒状态下无法再喝清醒饮品。醉酒状态可叠加至五层，层数越多摇晃越强烈，每层加2点伤害。当获得5级醉酒时获得成就-烂醉如泥。"]
@@ -13561,4 +13598,29 @@
 	task.7F9F4AEB3A405D6A.title: "仓储系统！"
 	task.7FE5174955107042.title: "alex生物"
 	task.7FF9A412908134BF.title: "飞鱼"
+	quest.47A5C2F4D50FFBB4.quest_subtitle: "可&b自由调节&r一定范围内的湿度等级"
+	quest.1BEE7AD2537F2428.quest_desc: ["寒冰百合会在火星山峰的雪块等冰雪地表上自然生成，也可种植在泥土、沙子以及冰、雪、雪块上。"]
+	quest.637901C46854DB82.quest_subtitle: "用于出售电力，购买者需要自备电池之类的容器"
+	quest.6B6E89B8D3487F89.quest_subtitle: "可用于出售物品"
+	quest.2A1F4B842B1E2BC9.title: "海蟒鳞片"
+	quest.2D43C89747A7B7EA.title: "现实生物"
+	quest.72BA8A6D655609B8.title: "虚构生物"
+	quest.2D498ED418390340.title: "节肢动物"
+	quest.6D40B019C49B2AF0.title: "软体动物"
+	quest.3406C96937AFB360.title: "哺乳动物"
+	quest.2CE5C6337A66E546.title: "水生生物"
+	quest.479251A439D11CC8.title: "爬行动物"
+	quest.2139307D0FFD9E7E.title: "鸟类"
+	quest.46BEF70C21365072.title: "变幻莫测"
+	quest.4D9E258D21FDC5E2.title: "彩蛋"
+	quest.6F16590F869A0204.title: "同样是太恐怖删掉了"
+	quest.17609EE1776622E9.title: "灵魂等级机制"
+	quest.6CB00C51E2BDAD4C.title: "攻击方式"
+	quest.0FABEC8E21CC98B7.title: "攻击方式"
+	quest.260C6AE374824BEB.title: "进攻"
+	quest.1B36D2B9486430FD.title: "两栖动物"
+	quest.34F1729351474031.title: "药水"
+	quest.46D7C79A8B55AD5A.title: "凯门鳄"
+	quest.6D72CB6D7B41B593.title: "鲎虫"
+	quest.7195BC0A641C0540.title: "海熊"
 }

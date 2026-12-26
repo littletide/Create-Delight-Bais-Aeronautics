@@ -14,7 +14,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: "simulated:light_gray_portable_engine"
 			id: "163D0CE9361628FA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

@@ -4,7 +4,7 @@
 	filename: "difficulty_system"
 	group: "7A00000000000006"
 	icon: {
-		id: "alexscavesup:pure_darkness"
+		id: "alexscaves:pure_darkness"
 	}
 	id: "1D6981F32D6C7E04"
 	images: [ ]
@@ -198,7 +198,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:atlatitan"
+				entity: "alexscaves:atlatitan"
 				id: "7AC7E1F55D1306A6"
 				type: "kill"
 				value: 1L
@@ -217,7 +217,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:boundroid"
+				entity: "alexscaves:boundroid"
 				id: "5ABE4D7B72EB1EE2"
 				type: "kill"
 				value: 10L
@@ -236,7 +236,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:brainiac"
+				entity: "alexscaves:brainiac"
 				id: "53A5DABE3F224172"
 				type: "kill"
 				value: 10L
@@ -255,7 +255,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:caniac"
+				entity: "alexscaves:caniac"
 				id: "64CABB37AEA2C120"
 				type: "kill"
 				value: 10L
@@ -274,7 +274,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:caramel_cube"
+				entity: "alexscaves:caramel_cube"
 				id: "09D3762BA41B62B8"
 				type: "kill"
 				value: 20L
@@ -293,7 +293,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:ferrouslime"
+				entity: "alexscaves:ferrouslime"
 				id: "2633E8587A9DB7F3"
 				type: "kill"
 				value: 20L
@@ -312,7 +312,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:forsaken"
+				entity: "alexscaves:forsaken"
 				id: "7E65BB45E09281DD"
 				type: "kill"
 				value: 1L
@@ -331,7 +331,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:gammaroach"
+				entity: "alexscaves:gammaroach"
 				id: "78ECA48587C6C8C4"
 				type: "kill"
 				value: 10L
@@ -350,7 +350,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:gum_worm"
+				entity: "alexscaves:gum_worm"
 				id: "6896C41D5480AA4A"
 				type: "kill"
 				value: 1L
@@ -369,7 +369,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:gumbeeper"
+				entity: "alexscaves:gumbeeper"
 				id: "0C3B634653B4C591"
 				type: "kill"
 				value: 10L
@@ -388,7 +388,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:hullbreaker"
+				entity: "alexscaves:hullbreaker"
 				id: "1057D69DAD4B0AA2"
 				type: "kill"
 				value: 1L
@@ -407,7 +407,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:luxtructosaurus"
+				entity: "alexscaves:luxtructosaurus"
 				id: "7ED6A87F495A8C86"
 				type: "kill"
 				value: 1L
@@ -426,7 +426,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:mine_guardian"
+				entity: "alexscaves:mine_guardian"
 				id: "408C0A39218950AA"
 				type: "kill"
 				value: 10L
@@ -445,7 +445,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:notor"
+				entity: "alexscaves:notor"
 				id: "2AD870B6F37A4B26"
 				type: "kill"
 				value: 10L
@@ -464,7 +464,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:nucleeper"
+				entity: "alexscaves:nucleeper"
 				id: "625962D087173B42"
 				type: "kill"
 				value: 5L
@@ -483,7 +483,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:teletor"
+				entity: "alexscaves:teletor"
 				id: "462B56F8C9B064EB"
 				type: "kill"
 				value: 10L
@@ -502,7 +502,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:tremorsaurus"
+				entity: "alexscaves:tremorsaurus"
 				id: "3DE0D4B2379496D2"
 				type: "kill"
 				value: 1L
@@ -521,7 +521,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:underzealot"
+				entity: "alexscaves:underzealot"
 				id: "2FD9226BF1420D9D"
 				type: "kill"
 				value: 10L
@@ -540,7 +540,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:watcher"
+				entity: "alexscaves:watcher"
 				id: "7BF2CE17D3484C4C"
 				type: "kill"
 				value: 10L
@@ -581,7 +581,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:bone_serpent"
+				entity: "alexsmobs:bone_serpent"
 				id: "16894C63AC2A0561"
 				type: "kill"
 				value: 5L
@@ -600,7 +600,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:cachalot_whale"
+				entity: "alexsmobs:cachalot_whale"
 				id: "29B212DEDD3C3C7D"
 				type: "kill"
 				value: 1L
@@ -619,7 +619,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:crimson_mosquito"
+				entity: "alexsmobs:crimson_mosquito"
 				id: "65226A34540D1822"
 				type: "kill"
 				value: 10L
@@ -638,7 +638,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:farseer"
+				entity: "alexsmobs:farseer"
 				id: "1CAE7FBFD75302A3"
 				type: "kill"
 				value: 1L
@@ -657,7 +657,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:froststalker"
+				entity: "alexsmobs:froststalker"
 				id: "0E41319444E890D4"
 				type: "kill"
 				value: 10L
@@ -676,7 +676,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:guster"
+				entity: "alexsmobs:guster"
 				id: "75A9D8B10158E8FA"
 				type: "kill"
 				value: 10L
@@ -695,7 +695,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:mimicube"
+				entity: "alexsmobs:mimicube"
 				id: "4CFD700E0AFED602"
 				type: "kill"
 				value: 10L
@@ -714,7 +714,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:murmur"
+				entity: "alexsmobs:murmur"
 				id: "248B4E6967B3B301"
 				type: "kill"
 				value: 5L
@@ -733,7 +733,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:skelewag"
+				entity: "alexsmobs:skelewag"
 				id: "7FFE8D08F72F0587"
 				type: "kill"
 				value: 10L
@@ -752,7 +752,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:skreecher"
+				entity: "alexsmobs:skreecher"
 				id: "67A47C0006BE88D1"
 				type: "kill"
 				value: 10L
@@ -771,7 +771,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:straddler"
+				entity: "alexsmobs:straddler"
 				id: "31EB1A45A5BC2ECC"
 				type: "kill"
 				value: 10L
@@ -790,7 +790,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:stradpole"
+				entity: "alexsmobs:stradpole"
 				id: "65B2F255AE43B667"
 				type: "kill"
 				value: 20L
@@ -809,7 +809,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:rocky_roller"
+				entity: "alexsmobs:rocky_roller"
 				id: "516A1893C1AFA01F"
 				type: "kill"
 				value: 5L
@@ -828,7 +828,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:soul_vulture"
+				entity: "alexsmobs:soul_vulture"
 				id: "38AEF121A5532552"
 				type: "kill"
 				value: 10L
@@ -847,7 +847,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexsmobsup:void_worm"
+				entity: "alexsmobs:void_worm"
 				id: "41157BE7046FD894"
 				type: "kill"
 				value: 2L
@@ -1419,7 +1419,7 @@
 			}]
 			tasks: [{
 				disable_toast: true
-				entity: "alexscavesup:atlatitan"
+				entity: "alexscaves:atlatitan"
 				id: "22F42A2107C5BFF3"
 				type: "kill"
 				value: 1L
@@ -1629,6 +1629,9 @@
 			y: 17.5d
 		}
 		{
+			icon: {
+				id: "minecraft:slime_spawn_egg"
+			}
 			id: "4FA9CD05A58478D2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2042,7 +2045,7 @@
 				consume_items: true
 				count: 8L
 				id: "464B36CA12B5D392"
-				item: { count: 1, id: "alexscavesup:pure_darkness" }
+				item: { count: 1, id: "alexscaves:pure_darkness" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -2094,6 +2097,9 @@
 			y: -1.0d
 		}
 		{
+			icon: {
+				id: "alexscaves:immortal_embryo"
+			}
 			id: "23815A088A715478"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.5d

@@ -157,7 +157,6 @@
 		{
 			dependencies: ["05D7688036D40AE4"]
 			hide_dependency_lines: true
-			icon: "ae2:monitor"
 			id: "328FC706631222E9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -703,7 +702,6 @@
 				"62AA7E83D24E4093"
 				"05D7688036D40AE4"
 			]
-			icon: "ae2:cable_interface"
 			id: "1E7DEA74331684BC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -833,7 +831,6 @@
 		}
 		{
 			dependencies: ["62AA7E83D24E4093"]
-			icon: "ae2:cable_interface"
 			id: "629F5A2C1CAB5FEE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -886,7 +883,6 @@
 		}
 		{
 			dependencies: ["79C92A2E1542C1A7"]
-			icon: "ae2:cable_pattern_provider"
 			id: "0E63C201EF1FC4FB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

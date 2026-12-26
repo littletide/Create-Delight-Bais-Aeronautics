@@ -4,7 +4,7 @@
 	filename: "toxic_world"
 	group: "7A00000000000005"
 	icon: {
-		id: "alexscavesup:waste_drum"
+		id: "alexscaves:waste_drum"
 	}
 	id: "4A554B0BDCD424F2"
 	images: [ ]
@@ -19,7 +19,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/discover_toxic_caves"
+				advancement: "alexscaves:alexscaves/discover_toxic_caves"
 				criterion: ""
 				id: "6D3908F689FC6AAE"
 				type: "advancement"
@@ -33,7 +33,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "09588432DA9210BE"
-				item: { count: 1, id: "alexscavesup:fissile_core" }
+				item: { count: 1, id: "alexscaves:fissile_core" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -45,7 +45,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "75EF471122AA3860"
-				item: { count: 1, id: "alexscavesup:charred_remnant" }
+				item: { count: 1, id: "alexscaves:charred_remnant" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -57,7 +57,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "35B1BE0B6FE8F33D"
-				item: { count: 1, id: "alexscavesup:toxic_paste" }
+				item: { count: 1, id: "alexscaves:toxic_paste" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -72,14 +72,14 @@
 				id: "64B98EB0C85FC34B"
 				item: {
 					count: 1
-					id: "alexscavesup:nuclear_furnace_component"
+					id: "alexscaves:nuclear_furnace_component"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				count: 2L
 				id: "360A7166F9C06366"
-				item: { count: 1, id: "alexscavesup:nuclear_furnace_component" }
+				item: { count: 1, id: "alexscaves:nuclear_furnace_component" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -91,7 +91,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "5CA895F25882C693"
-				item: { count: 1, id: "alexscavesup:remote_detonator" }
+				item: { count: 1, id: "alexscaves:remote_detonator" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -103,7 +103,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "40B768F60F25B70F"
-				item: { count: 1, id: "alexscavesup:raygun" }
+				item: { count: 1, id: "alexscaves:raygun" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -120,7 +120,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "70BE1907E1851F1C"
-				item: { count: 1, id: "alexscavesup:nuclear_bomb" }
+				item: { count: 1, id: "alexscaves:nuclear_bomb" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -132,7 +132,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "09DC37B19F6464CB"
-				item: { count: 1, id: "alexscavesup:cinder_brick" }
+				item: { count: 1, id: "alexscaves:cinder_brick" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -144,7 +144,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "1624D32D41998A98"
-				item: { count: 1, id: "alexscavesup:radon_bottle" }
+				item: { count: 1, id: "alexscaves:radon_bottle" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -156,7 +156,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2D79CA5E2B3F5D02"
-				item: { count: 1, id: "alexscavesup:sulfur_dust" }
+				item: { count: 1, id: "alexscaves:sulfur_dust" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -168,7 +168,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0E051D0C6C041F00"
-				item: { count: 1, id: "alexscavesup:uranium" }
+				item: { count: 1, id: "alexscaves:uranium" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -192,7 +192,7 @@
 					id: "62E6B551D39B912F"
 					item: {
 						count: 1
-						id: "alexscavesup:polymer_plate"
+						id: "alexscaves:polymer_plate"
 					}
 					random_bonus: 4
 					type: "item"
@@ -201,22 +201,22 @@
 			tasks: [
 				{
 					id: "51C884DF0F63CF42"
-					item: { count: 1, id: "alexscavesup:hazmat_mask" }
+					item: { count: 1, id: "alexscaves:hazmat_mask" }
 					type: "item"
 				}
 				{
 					id: "21534A26426F4225"
-					item: { count: 1, id: "alexscavesup:hazmat_chestplate" }
+					item: { count: 1, id: "alexscaves:hazmat_chestplate" }
 					type: "item"
 				}
 				{
 					id: "4DD64B6E8B72391C"
-					item: { count: 1, id: "alexscavesup:hazmat_leggings" }
+					item: { count: 1, id: "alexscaves:hazmat_leggings" }
 					type: "item"
 				}
 				{
 					id: "78DD38CA30BE3A2D"
-					item: { count: 1, id: "alexscavesup:hazmat_boots" }
+					item: { count: 1, id: "alexscaves:hazmat_boots" }
 					type: "item"
 				}
 			]
@@ -235,7 +235,7 @@
 			size: 1.3d
 			tasks: [{
 				id: "34F82009DF9989CF"
-				item: { count: 1, id: "alexscavesup:polymer_plate" }
+				item: { count: 1, id: "alexscaves:polymer_plate" }
 				type: "item"
 			}]
 			x: -4.5d
@@ -249,14 +249,14 @@
 				id: "4A6AF6BD0EC177EB"
 				item: {
 					count: 1
-					id: "alexscavesup:radgill"
+					id: "alexscaves:radgill"
 				}
 				random_bonus: 2
 				type: "item"
 			}]
 			tasks: [{
 				id: "5CEB212FACA67B0A"
-				item: { count: 1, id: "alexscavesup:radgill" }
+				item: { count: 1, id: "alexscaves:radgill" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -270,13 +270,13 @@
 				id: "501F314603336F6E"
 				item: {
 					count: 1
-					id: "alexscavesup:tremorzilla_egg"
+					id: "alexscaves:tremorzilla_egg"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "13093A370F145892"
-				item: { count: 1, id: "alexscavesup:tremorzilla_egg" }
+				item: { count: 1, id: "alexscaves:tremorzilla_egg" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -289,12 +289,13 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "7549F1A0196E1EAA"
+				table_id: 6485826240718891201L
 				type: "random"
 			}]
 			tasks: [
 				{
 					id: "105CA6AE203AEDD5"
-					item: { count: 1, id: "alexscavesup:spelunkie" }
+					item: { count: 1, id: "alexscaves:spelunkie" }
 					type: "item"
 				}
 				{
@@ -304,7 +305,7 @@
 				}
 				{
 					id: "5CFB196E11A58A8D"
-					item: { count: 1, id: "alexscavesup:green_soylent" }
+					item: { count: 1, id: "alexscaves:green_soylent" }
 					type: "item"
 				}
 			]
@@ -314,7 +315,7 @@
 		{
 			dependencies: ["0A46E5009997FC46"]
 			icon: {
-				id: "alexscavesup:waste_drum"
+				id: "alexscaves:waste_drum"
 			}
 			id: "7F044576F5F1C173"
 			quest_enhance_disable_scroll_paging: false
@@ -323,7 +324,7 @@
 				id: "68E472C76BB6D588"
 				item: {
 					count: 1
-					id: "alexscavesup:waste_drum"
+					id: "alexscaves:waste_drum"
 				}
 				random_bonus: 7
 				type: "item"
@@ -332,7 +333,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					advancement: "alexscavesup:alexscaves/tame_tremorzilla"
+					advancement: "alexscaves:alexscaves/tame_tremorzilla"
 					criterion: ""
 					id: "04C2BE56F5CB0946"
 					type: "advancement"
@@ -340,7 +341,7 @@
 				{
 					count: 10L
 					id: "1921D296DDBF4990"
-					item: { count: 1, id: "alexscavesup:waste_drum" }
+					item: { count: 1, id: "alexscaves:waste_drum" }
 					type: "item"
 				}
 			]
@@ -353,7 +354,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7E35B7712C57AA48"
-				item: { count: 1, id: "alexscavesup:nuclear_siren" }
+				item: { count: 1, id: "alexscaves:nuclear_siren" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -365,7 +366,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "64BB2BBADA633AF4"
-				item: { count: 1, id: "alexscavesup:siren_light" }
+				item: { count: 1, id: "alexscaves:siren_light" }
 				type: "item"
 			}]
 			x: -2.5d
@@ -390,14 +391,14 @@
 				id: "145C6E3E5CE5F600"
 				item: {
 					count: 1
-					id: "alexscavesup:cooked_radgill"
+					id: "alexscaves:cooked_radgill"
 				}
 				random_bonus: 2
 				type: "item"
 			}]
 			tasks: [{
 				id: "114981041AE246F6"
-				item: { count: 1, id: "alexscavesup:cooked_radgill" }
+				item: { count: 1, id: "alexscaves:cooked_radgill" }
 				type: "item"
 			}]
 			x: -0.5d
@@ -408,7 +409,7 @@
 			id: "6D1A1E1289AF609D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexscavesup:alexscaves/tame_raycat"
+				advancement: "alexscaves:alexscaves/tame_raycat"
 				criterion: ""
 				id: "3EC822B0479B4552"
 				type: "advancement"
@@ -434,7 +435,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "3BCB84D019F63B86"
-				item: { count: 1, id: "alexscavesup:block_of_uranium" }
+				item: { count: 1, id: "alexscaves:block_of_uranium" }
 				type: "item"
 			}]
 			x: 3.5d

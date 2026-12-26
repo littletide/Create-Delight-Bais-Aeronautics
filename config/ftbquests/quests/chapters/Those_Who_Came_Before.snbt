@@ -4258,7 +4258,7 @@
 			}]
 			tasks: [{
 				id: "3429C2F55FB054F0"
-				item: { count: 1, id: "tetra:holo" }
+				item: { components: { "minecraft:custom_data": { "holo/core": "holo/core", "holo/core_material": "frame/dim", "holo/frame": "holo/frame", "holo/frame_material": "core/ancient", "holo/repo": "holo/repo", "holo/repo_material": "repo/default", "holo/scanner": "holo/scanner", "holo/scanner_material": "scanner/default" } }, count: 1, id: "tetra:holo" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -4501,7 +4501,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "7BD8367E6A244C1B"
-				item: { count: 1, id: "northstar:martian_steel_ingot" }
+				item: { count: 1, id: "createdelightcore:forged_steel_ingot" }
 				type: "item"
 			}]
 			x: 7.75d
@@ -4653,7 +4653,7 @@
 				}
 				{
 					id: "6BB6416EE4AC1595"
-					item: { count: 1, id: "tetra:modular_toolbelt" }
+					item: { components: { "minecraft:custom_data": { id: "449e11a1-29af-49c0-8df4-a16401c1c051", "toolbelt/belt": "toolbelt/belt", "toolbelt/belt_material": "belt/rope", "toolbelt/slot1": "toolbelt/strap_slot1", "toolbelt/strap_slot1_material": "strap1/leather" } }, count: 1, id: "tetra:modular_toolbelt" }
 					type: "item"
 				}
 			]

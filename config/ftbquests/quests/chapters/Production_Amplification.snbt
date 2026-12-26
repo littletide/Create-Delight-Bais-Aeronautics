@@ -75,6 +75,9 @@
 		}
 		{
 			dependencies: ["73B0EDFE6627F286"]
+			icon: {
+				id: "createdelightcore:unfermented_paper_pulp_bucket"
+			}
 			id: "43F6BF796F22AAA4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -87,6 +90,9 @@
 		}
 		{
 			dependencies: ["43F6BF796F22AAA4"]
+			icon: {
+				id: "createdelightcore:paper_pulp_bucket"
+			}
 			id: "567401BBABA2F521"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -147,6 +153,9 @@
 		}
 		{
 			dependencies: ["7DB6E13EE8EF2082"]
+			icon: {
+				id: "createdelightcore:slime_bucket"
+			}
 			id: "2F4B0A78F86BB9D1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -300,7 +309,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "493F5B3144D2A520"
-				item: { count: 1, id: "alexscavesup:galena" }
+				item: { count: 1, id: "alexscaves:galena" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -316,7 +325,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "69D5CBDED0ABC5AC"
-				item: { count: 1, id: "alexscavesup:energized_galena_neutral" }
+				item: { count: 1, id: "alexscaves:energized_galena_neutral" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -328,7 +337,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "7221DEE65BAA4939"
-				item: { count: 1, id: "alexscavesup:energized_galena_scarlet" }
+				item: { count: 1, id: "alexscaves:energized_galena_scarlet" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -340,7 +349,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0402B4D2746DCBAA"
-				item: { count: 1, id: "alexscavesup:energized_galena_azure" }
+				item: { count: 1, id: "alexscaves:energized_galena_azure" }
 				type: "item"
 			}]
 			x: 12.0d

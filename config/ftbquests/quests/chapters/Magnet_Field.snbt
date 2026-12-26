@@ -5,7 +5,7 @@
 	filename: "magnet_field"
 	group: "7A00000000000005"
 	icon: {
-		id: "alexscavesup:scarlet_magnet"
+		id: "alexscaves:scarlet_magnet"
 	}
 	id: "4E5A1B3CF93FA385"
 	images: [ ]
@@ -22,12 +22,12 @@
 				id: "4339EDAAB2E0D86F"
 				item: {
 					count: 1
-					id: "alexscavesup:heart_of_iron"
+					id: "alexscaves:heart_of_iron"
 				}
 				type: "item"
 			}]
 			tasks: [{
-				entity: "alexscavesup:magnetron"
+				entity: "alexscaves:magnetron"
 				id: "44FFD57A15076871"
 				type: "kill"
 				value: 1L
@@ -43,12 +43,12 @@
 				id: "13EF8C72EF52CB59"
 				item: {
 					count: 1
-					id: "alexscavesup:telecore"
+					id: "alexscaves:telecore"
 				}
 				type: "item"
 			}]
 			tasks: [{
-				entity: "alexscavesup:teletor"
+				entity: "alexscaves:teletor"
 				id: "100774A7F09A9E32"
 				type: "kill"
 				value: 1L
@@ -64,12 +64,12 @@
 				id: "28C43305427C9B52"
 				item: {
 					count: 1
-					id: "alexscavesup:heavyweight"
+					id: "alexscaves:heavyweight"
 				}
 				type: "item"
 			}]
 			tasks: [{
-				entity: "alexscavesup:boundroid"
+				entity: "alexscaves:boundroid"
 				id: "45E0C1C9420CC5E2"
 				type: "kill"
 				value: 1L
@@ -85,12 +85,12 @@
 				id: "086DAF232A89D02B"
 				item: {
 					count: 1
-					id: "alexscavesup:notor_gizmo"
+					id: "alexscaves:notor_gizmo"
 				}
 				type: "item"
 			}]
 			tasks: [{
-				entity: "alexscavesup:notor"
+				entity: "alexscaves:notor"
 				id: "3C0AF63AF41CB0D6"
 				type: "kill"
 				value: 1L
@@ -106,12 +106,12 @@
 				id: "0B48526BBDDE9840"
 				item: {
 					count: 1
-					id: "alexscavesup:ferrouslime_ball"
+					id: "alexscaves:ferrouslime_ball"
 				}
 				type: "item"
 			}]
 			tasks: [{
-				entity: "alexscavesup:ferrouslime"
+				entity: "alexscaves:ferrouslime"
 				id: "7DB963E96B85E767"
 				type: "kill"
 				value: 1L
@@ -121,23 +121,26 @@
 		}
 		{
 			dependencies: ["3D9DCFAF35EA9A37"]
+			icon: {
+				id: "alexscaves:quarry_smasher"
+			}
 			id: "3ADE82155D21C08E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
 					id: "6E6EFEDF0322DE56"
-					item: { count: 1, id: "alexscavesup:quarry_smasher" }
+					item: { count: 1, id: "alexscaves:quarry_smasher" }
 					type: "item"
 				}
 				{
 					id: "1D8F9A295649079A"
-					item: { count: 1, id: "alexscavesup:quarry" }
+					item: { count: 1, id: "alexscaves:quarry" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "7051FFB7E7405229"
-					item: { count: 1, id: "alexscavesup:magnetic_light" }
+					item: { count: 1, id: "alexscaves:magnetic_light" }
 					type: "item"
 				}
 			]
@@ -150,7 +153,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "03CE65D91C76E92A"
-				item: { count: 1, id: "alexscavesup:galena_gauntlet" }
+				item: { count: 1, id: "alexscaves:galena_gauntlet" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -163,12 +166,12 @@
 			tasks: [
 				{
 					id: "40DEB1D2E7895EC0"
-					item: { count: 1, id: "alexscavesup:hologram_projector" }
+					item: { count: 1, id: "alexscaves:hologram_projector" }
 					type: "item"
 				}
 				{
 					id: "48A8F812D4126166"
-					item: { count: 1, id: "alexscavesup:holocoder" }
+					item: { count: 1, id: "alexscaves:holocoder" }
 					type: "item"
 				}
 			]
@@ -181,7 +184,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4DA0715CA89F240D"
-				item: { count: 1, id: "alexscavesup:resistor_shield" }
+				item: { count: 1, id: "alexscaves:resistor_shield" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -193,7 +196,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6AB931A3B0008E3A"
-				item: { count: 1, id: "alexscavesup:raw_scarlet_neodymium" }
+				item: { count: 1, id: "alexscaves:raw_scarlet_neodymium" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -205,7 +208,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "707266E6939C18E9"
-				item: { count: 1, id: "alexscavesup:galena" }
+				item: { count: 1, id: "alexscaves:galena" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -217,7 +220,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "587C5CB978DCD020"
-				item: { count: 1, id: "alexscavesup:scarlet_neodymium_ingot" }
+				item: { count: 1, id: "alexscaves:scarlet_neodymium_ingot" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -229,7 +232,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "227573945C65643D"
-				item: { count: 1, id: "alexscavesup:tesla_bulb" }
+				item: { count: 1, id: "alexscaves:tesla_bulb" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -241,7 +244,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				icon: {
-					id: "alexscavesup:notor_gizmo"
+					id: "alexscaves:notor_gizmo"
 				}
 				id: "22C32413FDC5B21A"
 				stat: "minecraft:play_time"
@@ -257,7 +260,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				icon: {
-					id: "alexscavesup:raw_scarlet_neodymium"
+					id: "alexscaves:raw_scarlet_neodymium"
 				}
 				id: "7A1880899E0D89C1"
 				stat: "minecraft:play_time"
@@ -273,7 +276,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "66B496E68E9DC39E"
-				item: { count: 1, id: "alexscavesup:raw_azure_neodymium" }
+				item: { count: 1, id: "alexscaves:raw_azure_neodymium" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -285,7 +288,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "49058318095424DD"
-				item: { count: 1, id: "alexscavesup:azure_neodymium_ingot" }
+				item: { count: 1, id: "alexscaves:azure_neodymium_ingot" }
 				type: "item"
 			}]
 			x: -3.0d
@@ -297,7 +300,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "43871935AB42F251"
-				item: { count: 1, id: "alexscavesup:seeking_arrow" }
+				item: { count: 1, id: "alexscaves:seeking_arrow" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -309,7 +312,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				icon: {
-					id: "alexscavesup:magnetic_light"
+					id: "alexscaves:magnetic_light"
 				}
 				id: "2D9EBB4105E9D7EB"
 				stat: "minecraft:play_time"
@@ -325,7 +328,7 @@
 				"287CEBB5775C8F96"
 			]
 			icon: {
-				id: "alexscavesup:scarlet_magnet"
+				id: "alexscaves:scarlet_magnet"
 			}
 			id: "3D02EA3A30EE1933"
 			quest_enhance_disable_scroll_paging: false
@@ -336,9 +339,9 @@
 			}]
 			size: 1.5d
 			tasks: [{
-				biome: "alexscavesup:magnetic_caves"
+				biome: "alexscaves:magnetic_caves"
 				icon: {
-					id: "alexscavesup:scarlet_magnet"
+					id: "alexscaves:scarlet_magnet"
 				}
 				id: "0DF24A26AE7DB999"
 				type: "biome"

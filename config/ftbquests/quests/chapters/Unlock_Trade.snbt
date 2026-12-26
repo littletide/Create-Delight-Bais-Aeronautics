@@ -208,6 +208,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "571A23ED58FF4745"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{
@@ -225,6 +226,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "7E94862A4DCD8112"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{
@@ -242,6 +244,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "601858FB3AD4103E"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{
@@ -259,6 +262,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "689A8CDFD3E5F215"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{
@@ -276,6 +280,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "6D78680FD048795D"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{
@@ -293,6 +298,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "3FA77512E37574BF"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{
@@ -310,6 +316,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "6671669B0F094B57"
+				table_id: 8248062892074393121L
 				type: "random"
 			}]
 			tasks: [{

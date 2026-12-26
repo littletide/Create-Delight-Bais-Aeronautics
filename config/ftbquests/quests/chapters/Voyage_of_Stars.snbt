@@ -161,7 +161,7 @@
 		{
 			dependencies: ["591CA06C6483B19B"]
 			icon: {
-				id: "alexscavesup:pure_darkness"
+				id: "alexscaves:pure_darkness"
 			}
 			id: "1F6B56E6DE97C1D7"
 			quest_enhance_disable_scroll_paging: false
@@ -323,7 +323,6 @@
 				"298DCE38C0E0D5B9"
 				"1DD55129A6C4D355"
 			]
-			icon: "northstar:tungsten_sheetmetal"
 			id: "119E0BF4CFAA0B5F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -596,7 +595,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "567FC0A7A792A541"
-				item: { count: 1, id: "alexscavesup:polymer_plate" }
+				item: { count: 1, id: "alexscaves:polymer_plate" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -774,7 +773,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6BF2CB71D50411B1"
-				item: { count: 1, id: "northstar:telescope" }
+				item: { count: 1, id: "createdelightcore:orbital_telemetry_scanner" }
 				type: "item"
 			}]
 			x: 12.0d

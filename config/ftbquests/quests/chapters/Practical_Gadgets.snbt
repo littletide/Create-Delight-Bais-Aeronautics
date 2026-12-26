@@ -526,7 +526,7 @@
 			}]
 			tasks: [{
 				id: "1A47B5EB98A08CF8"
-				item: { count: 1, id: "alexsmobsup:rainbow_jelly" }
+				item: { count: 1, id: "alexsmobs:rainbow_jelly" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -620,15 +620,9 @@
 			x: -3.5d
 			y: -2.5d
 		}
-
 		{
-			description: [
-				"木篮/竹篮：详情参见其思索内容"
-				"铜篮：相当于加了&b8B&r流体容量的前两者（最多可同时存储&e4种&r流体）"
-			]
-			icon: "farmersdelight:bamboo_basket"
 			id: "71096BEF520D422E"
-			subtitle: "篮子科技，震撼人心"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "475CE7BE616DDB62"
 				item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:bamboo_basket)item(farmersdelight:wooden_basket)item(fluidlogistics:copper_basket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }

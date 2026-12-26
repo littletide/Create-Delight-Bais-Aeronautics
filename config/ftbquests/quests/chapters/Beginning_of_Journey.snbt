@@ -124,11 +124,31 @@
 		{
 			height: 2.0d
 			id: "78DA019FE3441A9F"
-			image: "alexscavesup:item/vesper_wing"
+			image: "alexscaves:item/vesper_wing"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.0d
 			x: 8.0d
+			y: 4.0d
+		}
+		{
+			height: 2.0d
+			id: "6F8DD713B7A8363F"
+			image: "dungeonsdelight:item/ghastly_spirits"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.0d
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			height: 2.0d
+			id: "0F511EC99C494050"
+			image: "ftblibrary:textures/faces/minecraft/slime.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.5d
 			y: 4.0d
 		}
 	]
@@ -189,6 +209,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "19DB7B117BABAF34"
+					table_id: 8248062892074393121L
 					type: "choice"
 				}
 				{
@@ -196,7 +217,7 @@
 					id: "271D86DFE8F5AF83"
 					item: {
 						count: 1
-						id: "casualness_delight:green_tongue"
+						id: "casualnessdelight:green_tongue"
 					}
 					random_bonus: 6
 					type: "item"
@@ -217,6 +238,7 @@
 			tasks: [{
 				id: "679D613BA78A5ECD"
 				item: { components: { "gateways:gateway": "gateways:basic/slime" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 0.5d
@@ -261,6 +283,7 @@
 			tasks: [{
 				id: "78690DCDA7E3B137"
 				item: { components: { "gateways:gateway": "gateways:basic/enderman" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 3.0d
@@ -306,6 +329,7 @@
 			tasks: [{
 				id: "4EB10F9B466A7971"
 				item: { components: { "gateways:gateway": "gateways:basic/blaze" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -2.5d
@@ -351,6 +375,7 @@
 			tasks: [{
 				id: "7F2810A85F577AAC"
 				item: { components: { "gateways:gateway": "createdelightcore:ghast_trial" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -5.0d
@@ -395,6 +420,7 @@
 			tasks: [{
 				id: "079B1C693C9094E0"
 				item: { components: { "gateways:gateway": "gateways:endless/blaze" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -2.5d
@@ -439,6 +465,7 @@
 			tasks: [{
 				id: "300C2D63A7B97E77"
 				item: { components: { "gateways:gateway": "gateways:hellish_fortress" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -2.5d
@@ -485,6 +512,7 @@
 			tasks: [{
 				id: "1B5FCECAC9450A9C"
 				item: { components: { "gateways:gateway": "gateways:overworldian_nights" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 8.0d
@@ -497,20 +525,10 @@
 			rewards: [
 				{
 					count: 2
-					id: "38D5ECC5AC68743F"
-					item: {
-						count: 1
-						id: "createdelightcore:vegetable_pizza"
-					}
-					random_bonus: 2
-					type: "item"
-				}
-				{
-					count: 2
 					id: "52746A83CF58717F"
 					item: {
 						count: 1
-						id: "miners_delight:pasta_with_veggieballs"
+						id: "minersdelight:pasta_with_veggieballs"
 					}
 					random_bonus: 2
 					type: "item"
@@ -531,6 +549,7 @@
 			tasks: [{
 				id: "64506C61B3DB66B6"
 				item: { components: { "gateways:gateway": "gateways:emerald_grove" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 5.5d
@@ -568,7 +587,7 @@
 		{
 			dependencies: ["31628FC783AE3161"]
 			icon: {
-				id: "alexscavesup:hazmat_block"
+				id: "alexscaves:hazmat_block"
 			}
 			id: "4EA5D70C56931162"
 			quest_enhance_disable_scroll_paging: false

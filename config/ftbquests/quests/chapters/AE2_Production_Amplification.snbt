@@ -356,6 +356,9 @@
 		{
 			dependencies: ["5AB2EBBD2243DE6B"]
 			hide_until_deps_visible: false
+			icon: {
+				id: "createdelightcore:cell_housing_curving_head"
+			}
 			id: "0462FFB851550962"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -401,6 +404,9 @@
 		{
 			dependencies: ["3087A516BF36628A"]
 			hide_until_deps_visible: false
+			icon: {
+				id: "createdelightcore:cell_housing_curving_head"
+			}
 			id: "57F8817405EFEF38"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -448,6 +454,9 @@
 		{
 			dependencies: ["34D57250C41B9518"]
 			hide_until_deps_visible: false
+			icon: {
+				id: "vintageimprovements:vacuum_chamber"
+			}
 			id: "69C732CD62ED4E20"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -519,6 +528,9 @@
 			]
 			dependency_requirement: "one_completed"
 			hide_until_deps_visible: false
+			icon: {
+				id: "createdelightcore:cell_housing_curving_head"
+			}
 			id: "1E75F90CA8E6E2EE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -590,6 +602,9 @@
 		{
 			dependencies: ["690EB66CF852144F"]
 			hide_until_deps_visible: false
+			icon: {
+				id: "createdelightcore:cell_housing_curving_head"
+			}
 			id: "1F11EC5781998C5F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

@@ -102,7 +102,7 @@
 		{
 			height: 6.0d
 			id: "44B7AF66BA482E27"
-			image: "alexsmobsup:item/void_worm_eye"
+			image: "alexsmobs:item/void_worm_eye"
 			order: -1
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
@@ -226,6 +226,77 @@
 			x: -1.0d
 			y: 9.0d
 		}
+		{
+			height: 3.0d
+			id: "01F409243715AA3A"
+			image: "enhancedbossbars:textures/gui/boss_bars/wither_storm.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 15.0d
+			x: -12.0d
+			y: -9.0d
+		}
+		{
+			height: 7.0d
+			id: "2A289A06A3595A31"
+			image: "createdelightcore:item/pale_steel_needle"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 7.0d
+			x: 11.0d
+			y: -7.0d
+		}
+		{
+			height: 5.0d
+			id: "35911FCAA6AF2EE7"
+			image: "createdelightcore:item/pale_steel_needle"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 5.0d
+			x: 8.5d
+			y: -8.5d
+		}
+		{
+			height: 5.0d
+			id: "0C1C4BEA0391E8E3"
+			image: "createdelightcore:item/pale_steel_needle"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: -180.0d
+			width: 5.0d
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			height: 4.0d
+			id: "4BAD011641C7916E"
+			image: "iceandfire:item/bestiary"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.0d
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			height: 4.0d
+			id: "55BADED6657A9BD8"
+			image: "more_mod_tetra:item/storm_core"
+			order: -1
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 4.0d
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			height: 6.0d
+			id: "6D0E385234495663"
+			image: "more_mod_tetra:item/ignitium_core"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 6.0d
+			x: -1.0d
+			y: 9.0d
+		}
 	]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
@@ -244,6 +315,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "469BCFD055DB65B3"
+				table_id: 1777851550221538351L
 				type: "all_table"
 			}]
 			shape: "diamond"
@@ -296,7 +368,7 @@
 					id: "4D688F5DA651D29E"
 					item: {
 						count: 1
-						id: "alexscavesup:pure_darkness"
+						id: "alexscaves:pure_darkness"
 					}
 					type: "item"
 				}
@@ -304,7 +376,7 @@
 					id: "4D91B959A613ED91"
 					item: {
 						count: 1
-						id: "alexscavesup:immortal_embryo"
+						id: "alexscaves:immortal_embryo"
 					}
 					type: "item"
 				}
@@ -323,13 +395,14 @@
 				{
 					id: "4202F58219E5422D"
 					item: { components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }, count: 1, id: "gateways:gate_pearl" }
+					match_components: "strict"
 					type: "item"
 				}
 				{
 					entity: "minecraft:wither_skeleton"
 					id: "792E7F0827271924"
 					type: "kill"
-					value: 0L
+					value: 12L
 				}
 			]
 			x: -12.0d
@@ -379,7 +452,7 @@
 					id: "21B4B48B0CEA1682"
 					item: {
 						count: 1
-						id: "dreadsteel:dreadsteel_ingot"
+						id: "createdelightcore:dread_heart"
 					}
 					type: "item"
 				}
@@ -410,6 +483,7 @@
 				consume_items: false
 				id: "004938CCC005CF4C"
 				item: { components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: -1.0d
@@ -427,7 +501,7 @@
 					id: "11BCA867F2AE8E20"
 					item: {
 						count: 1
-						id: "tetra:pale_steel_needle"
+						id: "createdelightcore:pale_steel_needle"
 					}
 					type: "item"
 				}
@@ -489,7 +563,7 @@
 		{
 			dependencies: ["333BF6EDDA0D6998"]
 			icon: {
-				id: "alexscavesup:hazmat_skull_block"
+				id: "alexscaves:hazmat_skull_block"
 			}
 			id: "5881339CB607FB65"
 			quest_enhance_disable_scroll_paging: false
@@ -498,6 +572,16 @@
 					count: 2
 					id: "25E1EACD63CEEF42"
 					item: {
+						components: {
+							"sophisticatedcore:number_of_inventory_slots": 120
+							"sophisticatedcore:number_of_upgrade_slots": 7
+							"sophisticatedcore:storage_uuid": [I;
+								-2050886226
+								-1670823701
+								-2060525034
+								-1739685419
+							]
+						}
 						count: 1
 						id: "sophisticatedbackpacks:netherite_backpack"
 					}
@@ -660,7 +744,7 @@
 		{
 			dependencies: ["333BF6EDDA0D6998"]
 			icon: {
-				id: "alexscavesup:hazmat_skull_block"
+				id: "alexscaves:hazmat_skull_block"
 			}
 			id: "4DD4BBF6C7189FA1"
 			quest_enhance_disable_scroll_paging: false

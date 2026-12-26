@@ -605,7 +605,11 @@
 			}]
 			tasks: [{
 				id: "4754F38CB5963E69"
-				type: "checkmark"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "eclipticseasons:winter_greenhouse_core"
+				type: "observation"
 			}]
 			x: 6.0d
 			y: -9.75d
@@ -997,7 +1001,6 @@
 		}
 		{
 			dependencies: ["18DF6CDFF018EE5C"]
-			icon: "farmersdelight:iron_knife"
 			id: "30732771A11E3164"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1201,18 +1204,11 @@
 			id: "7B285A5A3B2FD565"
 			quest_enhance_disable_scroll_paging: false
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "492AB1368EDBF086"
-					item: { count: 1, id: "vinery:wine_bottle" }
-					type: "item"
-				}
-				{
-					id: "7ADA4A4AFDAE35B1"
-					item: { count: 1, id: "brewinandchewin:tankard" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7ADA4A4AFDAE35B1"
+				item: { count: 1, id: "brewinandchewin:tankard" }
+				type: "item"
+			}]
 			x: -8.5d
 			y: 2.0d
 		}
@@ -1247,7 +1243,8 @@
 			size: 1.0d
 			tasks: [{
 				id: "7BC0992F6A12A8D8"
-				type: "checkmark"
+				item: { count: 1, id: "farmersrespite:kettle" }
+				type: "item"
 			}]
 			x: -5.5d
 			y: 5.0d
@@ -1934,7 +1931,6 @@
 		}
 		{
 			dependencies: ["67A7A1B0700FFCA3"]
-			icon: "minecraft:iron_hoe"
 			id: "33C679A615377ADF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

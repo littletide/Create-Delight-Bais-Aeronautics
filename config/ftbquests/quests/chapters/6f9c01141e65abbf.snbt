@@ -116,8 +116,7 @@
 				}
 				{
 					id: "6E3832444F243354"
-					item: { count: 1, id: "immersiveengineering:potion_bucket" }
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 6.0d
@@ -161,8 +160,7 @@
 				}
 				{
 					id: "307EFC8D526B22FD"
-					item: { count: 1, id: "immersiveengineering:potion_bucket" }
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 6.0d

@@ -236,6 +236,27 @@
 			x: -33.0d
 			y: 41.0d
 		}
+		{
+			height: 16.0d
+			id: "7628A7BCEC165EE1"
+			image: "someassemblyrequired:item/bread_slice"
+			order: 1
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 16.0d
+			x: -12.0d
+			y: -15.0d
+		}
+		{
+			height: 15.5d
+			id: "15E626CCB4D8FCEE"
+			image: "farmersrespite:block/coffee_sack_top"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 15.5d
+			x: -33.0d
+			y: 23.5d
+		}
 	]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
@@ -252,6 +273,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:cake"
+			}
 			id: "4E3082C7AC773F5B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -291,7 +315,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "3B5C194DC975371B"
-				item: { count: 1, id: "cmr:frozen_cake" }
+				item: { count: 1, id: "createdelightcore:frozen_cake" }
 				type: "item"
 			}]
 			x: -35.0d
@@ -351,6 +375,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:bread"
+			}
 			id: "57C9241B6B6660A0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -599,6 +626,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "brewinandchewin:beer"
+			}
 			id: "12C2F5B552417684"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -678,7 +708,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "6868476CF1A4C0CF"
-				item: { count: 1, id: "brewinandchewin:bloody_mary" }
+				item: { count: 1, id: "kaleidoscope_tavern:bloody_mary" }
 				type: "item"
 			}]
 			x: -35.0d
@@ -700,7 +730,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "43642FE61CCD89D9"
-				item: { count: 1, id: "brewinandchewin:vodka" }
+				item: { count: 1, id: "kaleidoscope_tavern:vodka" }
 				type: "item"
 			}]
 			x: -29.0d
@@ -832,7 +862,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "0711B2ABEDE5BDDA"
-				item: { count: 1, id: "brewinandchewin:rice_wine" }
+				item: { count: 1, id: "youkaishomecoming:hakutsuru" }
 				type: "item"
 			}]
 			x: -35.0d
@@ -876,7 +906,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "4D572418FB6E1666"
-				item: { count: 1, id: "brewinandchewin:mead" }
+				item: { count: 1, id: "kaleidoscope_tavern:honey_wine" }
 				type: "item"
 			}]
 			x: -32.0d
@@ -1378,6 +1408,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "farmersrespite:green_tea"
+			}
 			id: "5885AB5ADC9823EC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1474,6 +1507,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "youkaishomecoming:cappuccino"
+			}
 			id: "5FA93ABF1F7A3D6F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1595,6 +1631,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "cuisinedelight:meat_pasta"
+			}
 			id: "47FE2A112C8DFF02"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2498,6 +2537,7 @@
 				"49358C9634555CEE"
 				"282C7703DF4076F0"
 				"5463C5310FF26480"
+				"1480058083433461"
 				"3536204C3E8FD0D0"
 				"16B782BD5AC93766"
 				"3D12BFE5642B617B"
@@ -2536,6 +2576,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "cosmopolitan:potato_pancakes"
+			}
 			id: "6A073BA63BE48A68"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2563,7 +2606,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "77D6ABE38E7D7EF1"
-				item: { count: 1, id: "alexsmobsup:mosquito_repellent_stew" }
+				item: { count: 1, id: "alexsmobs:mosquito_repellent_stew" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -2622,6 +2665,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "dumplings_delight:pork_cabbage_boiled_dumpling"
+			}
 			id: "02E768658104AABF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2677,6 +2723,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "vintagedelight:century_egg"
+			}
 			id: "1CCB1FB4787AB3C8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2783,6 +2832,9 @@
 			]
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "farmersdelight:melon_popsicle"
+			}
 			id: "07B9873B270439D0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2805,6 +2857,9 @@
 		{
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "neapolitan:neapolitan_ice_cream"
+			}
 			id: "473F48570E933391"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -2860,11 +2915,18 @@
 			id: "00FDC9814538F4D5"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
-			tasks: [{
-				id: "6EF9EA74D099C21A"
-				item: { count: 1, id: "neapolitan:neapolitan_ice_cream" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6EF9EA74D099C21A"
+					item: { count: 1, id: "neapolitan:neapolitan_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "03505255F0EA42FE"
+					item: { count: 1, id: "cosmopolitan:neapolitan_ice_cream_sandwich" }
+					type: "item"
+				}
+			]
 			x: -37.0d
 			y: 44.0d
 		}
@@ -2914,7 +2976,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "672B679507553966"
-				item: { count: 1, id: "youkaishomecoming:black_tea" }
+				item: { count: 1, id: "farmersrespite:black_tea" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -2929,6 +2991,11 @@
 				{
 					id: "69714D8360DC80D6"
 					item: { count: 1, id: "seasonals:sweet_berry_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "707F46937FAA1BDD"
+					item: { count: 1, id: "cosmopolitan:sweet_berry_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -2961,8 +3028,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "3E13B992D9AE9966"
-				item: { count: 1, id: "delta_delight:zongzi" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 6.0d
 			y: 19.0d
@@ -2974,7 +3040,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "0119DBBE3D2DC997"
-				item: { count: 1, id: "cookscollection:fried_potato" }
+				item: { count: 1, id: "casualnessdelight:potato_chip" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -3130,7 +3196,7 @@
 			size: 1.75d
 			tasks: [{
 				id: "1265789CBA60A7D0"
-				item: { count: 1, id: "dungeonsdelight:chloropasta" }
+				item: { count: 1, id: "cosmopolitan:green_pasta" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -3143,7 +3209,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "2D97596750237D1F"
-				item: { count: 1, id: "create_deepfried:chicken_nuggets" }
+				item: { count: 1, id: "casualnessdelight:tonkatsu" }
 				type: "item"
 			}]
 			x: -9.75d
@@ -3227,7 +3293,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "561423D5B1DE88A7"
-				item: { count: 1, id: "createdelightcore:berry_popsicle_mold_filled" }
+				item: { count: 1, id: "cosmopolitan:berry_popsicle" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -3262,7 +3328,7 @@
 		{
 			dependencies: ["18F08463EC2E9678"]
 			hide_until_deps_complete: true
-			id: "0005421AE04F5BF5"
+			id: "1480058083433461"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "61FEE712EBD02D81"
@@ -3298,7 +3364,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "48A7CFF329847662"
-				item: { count: 1, id: "crabbersdelight:fried_fish" }
+				item: { count: 1, id: "casualnessdelight:fried_fish" }
 				type: "item"
 			}]
 			x: -11.25d
@@ -3311,7 +3377,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "04821AB2C09101F3"
-				item: { count: 1, id: "coffee_delight:coffee_pie" }
+				item: { count: 1, id: "farmersrespite:coffee_cake" }
 				type: "item"
 			}]
 			x: -37.0d
@@ -3350,8 +3416,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "79DB29E542411875"
-				item: { count: 1, id: "herbalbrews:oolong_tea" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 7.0d
 			y: 0.0d
@@ -3364,8 +3429,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "04CC6E8E224F5378"
-				item: { count: 1, id: "delta_delight:sweet_dumplings" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 14.0d
 			y: 19.0d
@@ -3390,7 +3454,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "36C9D9D05A5C79AF"
-				item: { count: 1, id: "youkaishomecoming:red_velvet_cake" }
+				item: { count: 1, id: "youkaishomecoming:scarlet_devil_cake" }
 				type: "item"
 			}]
 			x: -33.0d
@@ -3483,6 +3547,11 @@
 					type: "item"
 				}
 				{
+					id: "58D96AD46F6D3A81"
+					item: { count: 1, id: "cosmopolitan:vanilla_ice_cream_cone" }
+					type: "item"
+				}
+				{
 					id: "30F9793D08AE121B"
 					item: { count: 1, id: "neapolitan:vanilla_milkshake" }
 					type: "item"
@@ -3550,8 +3619,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "6A019191009E5CBE"
-				item: { count: 1, id: "herbalbrews:black_tea" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 7.0d
 			y: 2.0d
@@ -3565,6 +3633,11 @@
 				{
 					id: "5CE1EDC4662640E5"
 					item: { count: 1, id: "neapolitan:adzuki_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "361F59A85D9FBDEE"
+					item: { count: 1, id: "cosmopolitan:adzuki_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -3661,7 +3734,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "1CBCD9E935B92CC4"
-				item: { count: 1, id: "youkaishomecoming:lemon_black_tea" }
+				item: { count: 1, id: "youkaishomecoming:scarlet_tea" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -3771,6 +3844,11 @@
 					type: "item"
 				}
 				{
+					id: "4744F981AC518D91"
+					item: { count: 1, id: "cosmopolitan:pomegranate_ice_cream_cone" }
+					type: "item"
+				}
+				{
 					id: "3049DE61CB06423B"
 					item: { count: 1, id: "collectorsreap:pomegranate_milkshake" }
 					type: "item"
@@ -3799,8 +3877,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "58AE5CA45FC21876"
-				item: { count: 1, id: "herbalbrews:green_tea" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 7.0d
 			y: 4.0d
@@ -3890,7 +3967,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "73EBA2B4DAC3DB3F"
-				item: { count: 1, id: "createdelightcore:lime_popsicle_mold_filled" }
+				item: { count: 1, id: "cosmopolitan:lime_popsicle_double" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -3947,6 +4024,11 @@
 					type: "item"
 				}
 				{
+					id: "51DA69019A1276E8"
+					item: { count: 1, id: "cosmopolitan:beetroot_ice_cream_cone" }
+					type: "item"
+				}
+				{
 					id: "226C10400FD9EBFA"
 					item: { count: 1, id: "seasonals:beetroot_milkshake" }
 					type: "item"
@@ -3963,8 +4045,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "2E3ECE4174B1C79A"
-				item: { count: 1, id: "delta_delight:sweet_dumplings" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 10.0d
 			y: 19.0d
@@ -3994,6 +4075,11 @@
 					type: "item"
 				}
 				{
+					id: "195FC2A7360A5551"
+					item: { count: 1, id: "cosmopolitan:chocolate_ice_cream_cone" }
+					type: "item"
+				}
+				{
 					id: "594404830E12AF49"
 					item: { count: 1, id: "neapolitan:chocolate_milkshake" }
 					type: "item"
@@ -4009,7 +4095,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "77E4EA2E0F2C7C16"
-				item: { count: 1, id: "delta_delight:dumplings" }
+				item: { count: 1, id: "casualnessdelight:tonkatsu" }
 				type: "item"
 			}]
 			x: -8.25d
@@ -4024,6 +4110,11 @@
 				{
 					id: "712816ACA95855C4"
 					item: { count: 1, id: "neapolitan:banana_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "7ECDC649112873E6"
+					item: { count: 1, id: "cosmopolitan:banana_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -4042,7 +4133,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "78177BD20AB8CFF2"
-				item: { count: 1, id: "youkaishomecoming:green_tea" }
+				item: { count: 1, id: "farmersrespite:green_tea" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -4081,7 +4172,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "0C7C20F5EA78900A"
-				item: { count: 1, id: "delta_delight:sweet_dumplings" }
+				item: { count: 1, id: "casualnessdelight:phantom_dumplings" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -4107,7 +4198,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "30DF1A5C2BC004F6"
-				item: { count: 1, id: "createdelightcore:big_popsicle_mold_filled" }
+				item: { count: 1, id: "cosmopolitan:berry_popsicle_double" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -4120,7 +4211,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "0E2EAD78A92713E1"
-				item: { count: 1, id: "createdelightcore:green_tongue_mold_filled" }
+				item: { count: 1, id: "casualnessdelight:green_tongue" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -4187,6 +4278,11 @@
 				{
 					id: "157300492D14133E"
 					item: { count: 1, id: "neapolitan:mint_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "038C4319E4FF6DF1"
+					item: { count: 1, id: "cosmopolitan:mint_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -4271,12 +4367,17 @@
 			tasks: [
 				{
 					id: "18DCBDCA21C96282"
-					item: { count: 1, id: "createdelightcore:enchanted_fruit_ice_cream_scoop" }
+					item: { count: 1, id: "cosmopolitan:enchanted_fruit_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "7813427356BE279E"
+					item: { count: 1, id: "cosmopolitan:enchanted_fruit_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "73ACF16C3845A75B"
-					item: { count: 1, id: "neapolitan:vanilla_milkshake" }
+					item: { count: 1, id: "cosmopolitan:enchanted_fruit_milkshake" }
 					type: "item"
 				}
 			]
@@ -4334,6 +4435,11 @@
 					type: "item"
 				}
 				{
+					id: "6F20B40DDF119419"
+					item: { count: 1, id: "cosmopolitan:lime_ice_cream_cone" }
+					type: "item"
+				}
+				{
 					id: "271F2817EE365FEE"
 					item: { count: 1, id: "collectorsreap:lime_milkshake" }
 					type: "item"
@@ -4380,6 +4486,11 @@
 					type: "item"
 				}
 				{
+					id: "5F59E6962ABFBC2A"
+					item: { count: 1, id: "cosmopolitan:strawberry_ice_cream_cone" }
+					type: "item"
+				}
+				{
 					id: "0FD763682FDFAE2B"
 					item: { count: 1, id: "neapolitan:strawberry_milkshake" }
 					type: "item"
@@ -4396,12 +4507,17 @@
 			tasks: [
 				{
 					id: "0F024618F57B3D4C"
-					item: { count: 1, id: "createdelightcore:carrot_ice_cream_scoop" }
+					item: { count: 1, id: "cosmopolitan:carrot_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "651343F7D827EB74"
+					item: { count: 1, id: "cosmopolitan:carrot_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "014A13DF45CA95D1"
-					item: { count: 1, id: "neapolitan:vanilla_milkshake" }
+					item: { count: 1, id: "cosmopolitan:carrot_milkshake" }
 					type: "item"
 				}
 			]
@@ -4453,17 +4569,17 @@
 			tasks: [
 				{
 					id: "3F827D1E8CE600F7"
-					item: { count: 1, id: "createdelightcore:glow_berry_ice_cream_scoop" }
+					item: { count: 1, id: "cosmopolitan:glow_berry_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "3EF2AC8D3564E1B4"
-					item: { count: 1, id: "trailandtales_delight:glow_berry_ice_cream" }
+					item: { count: 1, id: "cosmopolitan:glow_berry_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "0DF65BA8E8782B71"
-					item: { count: 1, id: "neapolitan:vanilla_milkshake" }
+					item: { count: 1, id: "cosmopolitan:glow_berry_milkshake" }
 					type: "item"
 				}
 			]
@@ -4490,7 +4606,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "612686272C9DB7C0"
-				item: { count: 1, id: "create_deepfried:springroll" }
+				item: { count: 1, id: "casualnessdelight:spring_roll" }
 				type: "item"
 			}]
 			x: -9.75d
@@ -4621,7 +4737,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "22E762711E3D8691"
-				item: { count: 1, id: "create_deepfried:chicken_nuggets" }
+				item: { count: 1, id: "casualnessdelight:fried_chicken_chip" }
 				type: "item"
 			}]
 			x: -8.25d
@@ -4660,7 +4776,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "16FE382B292B57AC"
-				item: { count: 1, id: "mynethersdelight:bread_loaf" }
+				item: { count: 1, id: "farmersrespite:nether_wart_sourdough" }
 				type: "item"
 			}]
 			x: -7.0d
@@ -4674,12 +4790,12 @@
 			tasks: [
 				{
 					id: "0CCFF26BF62A8D07"
-					item: { count: 1, id: "seasonals:sweet_berry_ice_cream" }
+					item: { count: 1, id: "cosmopolitan:seasonal_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "18A08A18C7E9DA62"
-					item: { count: 1, id: "seasonals:sweet_berry_milkshake" }
+					item: { count: 1, id: "cosmopolitan:seasonal_ice_cream_sandwich" }
 					type: "item"
 				}
 			]
@@ -4758,7 +4874,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "35E56DB08FA395D7"
-				item: { count: 1, id: "createdelightcore:chorus_fruit_popsicle_mold_filled" }
+				item: { count: 1, id: "cosmopolitan:chorus_fruit_popsicle_double" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -4782,11 +4898,18 @@
 			id: "71E8EEBA87258C10"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
-			tasks: [{
-				id: "6C86575AA4B42B0D"
-				item: { count: 1, id: "neapolitan:neapolitan_ice_cream" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6C86575AA4B42B0D"
+					item: { count: 1, id: "cosmopolitan:classic_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "0EAF1DF5492831F3"
+					item: { count: 1, id: "cosmopolitan:classic_ice_cream_sandwich" }
+					type: "item"
+				}
+			]
 			x: -33.0d
 			y: 44.0d
 		}
@@ -4797,14 +4920,17 @@
 			size: 2.0d
 			tasks: [{
 				id: "39DE9C16E9F865CF"
-				item: { count: 1, id: "youkaishomecoming:yellow_tea" }
+				item: { count: 1, id: "farmersrespite:yellow_tea" }
 				type: "item"
 			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["625CF26DC5B2880A"]
+			dependencies: [
+				"1480058083433461"
+				"625CF26DC5B2880A"
+			]
 			hide_until_deps_complete: true
 			id: "72CEAAB315F31231"
 			quest_enhance_disable_scroll_paging: false
@@ -4844,6 +4970,11 @@
 				{
 					id: "1D543C1E5A001CBA"
 					item: { count: 1, id: "seasonals:pumpkin_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "54097BE8693EC3D4"
+					item: { count: 1, id: "cosmopolitan:pumpkin_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5019,17 +5150,17 @@
 			tasks: [
 				{
 					id: "48245D9D7FEA32B2"
-					item: { count: 1, id: "createdelightcore:apple_ice_cream_scoop" }
+					item: { count: 1, id: "cosmopolitan:apple_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "4C731E67580870FE"
-					item: { count: 1, id: "trailandtales_delight:apple_ice_cream" }
+					item: { count: 1, id: "cosmopolitan:apple_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "0838F0F70E9C98DF"
-					item: { count: 1, id: "neapolitan:vanilla_milkshake" }
+					item: { count: 1, id: "cosmopolitan:apple_milkshake" }
 					type: "item"
 				}
 			]

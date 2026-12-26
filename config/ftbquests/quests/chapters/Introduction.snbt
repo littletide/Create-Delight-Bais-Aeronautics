@@ -8,7 +8,16 @@
 		id: "create:goggles"
 	}
 	id: "771AF9716A950812"
-	images: [ ]
+	images: [{
+		height: 5.0d
+		id: "772E50904DF98817"
+		image: "citadel:textures/gui/book/icon_default.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 5.0d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -104,7 +113,7 @@
 		{
 			dependencies: ["55C42BCE0E399B3D"]
 			icon: {
-				id: "alexsmobsup:maraca"
+				id: "alexsmobs:maraca"
 			}
 			id: "48EC662CDE792B76"
 			quest_enhance_disable_scroll_paging: false
@@ -121,7 +130,7 @@
 					id: "23111F2B1BC1612C"
 					item: {
 						count: 1
-						id: "alexsmobsup:animal_dictionary"
+						id: "alexsmobs:animal_dictionary"
 					}
 					type: "item"
 				}
@@ -246,7 +255,7 @@
 		{
 			dependencies: ["398AE54EB6F55F0D"]
 			icon: {
-				id: "alexscavesup:immortal_embryo"
+				id: "alexscaves:immortal_embryo"
 			}
 			id: "1B04B860E2651AEF"
 			quest_enhance_disable_scroll_paging: false
@@ -336,7 +345,7 @@
 		{
 			dependencies: ["55C42BCE0E399B3D"]
 			icon: {
-				id: "alexscavesup:pure_darkness"
+				id: "alexscaves:pure_darkness"
 			}
 			id: "28A38E3B4EE9EFEC"
 			quest_enhance_disable_scroll_paging: false
@@ -543,6 +552,17 @@
 				{
 					id: "4F8D1D2C58C63E91"
 					item: {
+						components: {
+							"minecraft:custom_data": {
+								createdelightOrderInfo: {
+									entries: [ ]
+									generatedReputationLevel: 1
+									ownerName: ""
+									ownerUUID: ""
+									type: "drink"
+								}
+							}
+						}
 						count: 1
 						id: "createdelightcore:order"
 					}
@@ -551,6 +571,17 @@
 				{
 					id: "6A9F0183E1E7C724"
 					item: {
+						components: {
+							"minecraft:custom_data": {
+								createdelightOrderInfo: {
+									entries: [ ]
+									generatedReputationLevel: 1
+									ownerName: ""
+									ownerUUID: ""
+									type: "dessert"
+								}
+							}
+						}
 						count: 1
 						id: "createdelightcore:order"
 					}
@@ -613,6 +644,46 @@
 					item: {
 						count: 1
 						id: "universalscroll:forgotten_her"
+					}
+					type: "item"
+				}
+				{
+					id: "767BE4F718E273A4"
+					item: {
+						count: 1
+						id: "universalscroll:langzu_book_1"
+					}
+					type: "item"
+				}
+				{
+					id: "0D2A48B8E99AB970"
+					item: {
+						count: 1
+						id: "universalscroll:langzu_book_4"
+					}
+					type: "item"
+				}
+				{
+					id: "755E2B281DE080E1"
+					item: {
+						count: 1
+						id: "universalscroll:langzu_book_2"
+					}
+					type: "item"
+				}
+				{
+					id: "38CF0438857B6048"
+					item: {
+						count: 1
+						id: "universalscroll:langzu_book_3"
+					}
+					type: "item"
+				}
+				{
+					id: "03402CDD41FC871B"
+					item: {
+						count: 1
+						id: "universalscroll:duck_headwear"
 					}
 					type: "item"
 				}
