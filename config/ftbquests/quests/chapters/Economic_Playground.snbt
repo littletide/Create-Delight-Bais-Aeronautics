@@ -15,6 +15,9 @@
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "lightmanscurrency:portable_gem_terminal"
+			}
 			id: "34C9A7E928820147"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -47,6 +50,9 @@
 		}
 		{
 			dependencies: ["34C9A7E928820147"]
+			icon: {
+				id: "minecraft:emerald"
+			}
 			id: "5DF47BDDF4DB5F56"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -184,6 +190,7 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
+			icon: "lightmanscurrency:item_trader_server_sml"
 			id: "0A701F832E820DD8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -318,6 +325,7 @@
 		}
 		{
 			dependencies: ["0D06E960DDC64CDE"]
+			icon: "lightmanscurrency:speed_upgrade_1"
 			id: "69844CCA1F887224"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -338,6 +346,7 @@
 		}
 		{
 			dependencies: ["0D06E960DDC64CDE"]
+			icon: "lightmanscurrency:offer_upgrade_1"
 			id: "796F860EC76D6D5E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -378,6 +387,7 @@
 		}
 		{
 			dependencies: ["0D06E960DDC64CDE"]
+			icon: "lightmanscurrency:item_capacity_upgrade_1"
 			id: "6D62093A07CCE710"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -418,6 +428,9 @@
 		}
 		{
 			dependencies: ["34C9A7E928820147"]
+			icon: {
+				id: "lightmanscurrency:tax_block"
+			}
 			id: "5784CE8128510E60"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -451,6 +464,7 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
+			icon: "lightmanscurrency:gacha_machine_white"
 			id: "1A5FBD229E4557ED"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -486,6 +500,17 @@
 				{
 					id: "5DF83CDCB150FC56"
 					item: {
+						components: {
+							"minecraft:custom_data": {
+								createdelightOrderInfo: {
+									entries: [ ]
+									generatedReputationLevel: 1
+									ownerName: ""
+									ownerUUID: ""
+									type: "dessert"
+								}
+							}
+						}
 						count: 1
 						id: "createdelightcore:unopened_order"
 					}
@@ -494,6 +519,17 @@
 				{
 					id: "2599A2EBD9B6D0D3"
 					item: {
+						components: {
+							"minecraft:custom_data": {
+								createdelightOrderInfo: {
+									entries: [ ]
+									generatedReputationLevel: 1
+									ownerName: ""
+									ownerUUID: ""
+									type: "drink"
+								}
+							}
+						}
 						count: 1
 						id: "createdelightcore:order"
 					}
@@ -520,6 +556,17 @@
 				count: 3
 				id: "65C3A8F2D91B407E"
 				item: {
+					components: {
+						"minecraft:custom_data": {
+							createdelightOrderInfo: {
+								entries: [ ]
+								generatedReputationLevel: 1
+								ownerName: ""
+								ownerUUID: ""
+								type: "newcomer"
+							}
+						}
+					}
 					count: 1
 					id: "createdelightcore:order"
 				}
@@ -544,6 +591,9 @@
 		}
 		{
 			dependencies: ["5B3007687F408993"]
+			icon: {
+				id: "createdelightcore:order_requester"
+			}
 			id: "469FE7C3E5D69E66"
 			quest_enhance_disable_scroll_paging: false
 			require_sequential_tasks: false
@@ -559,6 +609,7 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
+			icon: "lctech:fluid_trader_server_sml"
 			id: "06DCB4066290236F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -580,7 +631,7 @@
 		{
 			dependencies: ["4B72E6D91A03CF58"]
 			icon: {
-				id: "minecraft:oak_planks"
+				id: "createdelightcore:order_board"
 			}
 			id: "196D9A36A457CC6E"
 			quest_enhance_disable_scroll_paging: false
@@ -603,6 +654,7 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
+			icon: "lctech:fluid_tap"
 			id: "56ABD359681947A7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -641,7 +693,7 @@
 		{
 			dependencies: ["196D9A36A457CC6E"]
 			icon: {
-				id: "minecraft:cartography_table"
+				id: "createdelightcore:supply_commission_table"
 			}
 			id: "67A271B7A4D1F4DA"
 			quest_enhance_disable_scroll_paging: false
@@ -657,6 +709,7 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
+			icon: "lightmanscurrency:vending_machine"
 			id: "6B6E89B8D3487F89"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -677,6 +730,7 @@
 		}
 		{
 			dependencies: ["2B4939BD8F985C5A"]
+			icon: "lctech:battery_shop"
 			id: "637901C46854DB82"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

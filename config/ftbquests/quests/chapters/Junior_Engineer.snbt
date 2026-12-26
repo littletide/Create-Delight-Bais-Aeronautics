@@ -33,12 +33,16 @@
 	quests: [
 		{
 			dependencies: ["39AF291933E03F4C"]
+			icon: {
+				id: "create:andesite_alloy"
+			}
 			id: "510B2EE25982FD73"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					exclude_from_claim_all: true
 					id: "03A6C0382A35B62D"
+					table_id: 6730734086547045908L
 					type: "random"
 				}
 				{
@@ -96,6 +100,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "3AD9156E5AF3346B"
+				table_id: 6730734086547045908L
 				type: "random"
 			}]
 			shape: "gear"
@@ -233,6 +238,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2102329A51E2F61E"
+					table_id: 6730734086547045908L
 					type: "random"
 				}
 			]
@@ -326,6 +332,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "5172AE89874C69BE"
+				table_id: 6730734086547045908L
 				type: "random"
 			}]
 			shape: "rsquare"
@@ -428,6 +435,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "45EC9F0DCA874EAF"
+				table_id: 6730734086547045908L
 				type: "random"
 			}]
 			shape: "square"
@@ -491,6 +499,7 @@
 		{
 			dependencies: ["52E82ABD2EA30418"]
 			hide_until_deps_visible: false
+			icon: "create:mechanical_piston"
 			id: "5EF1F883F44263FA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -547,6 +556,7 @@
 		{
 			dependencies: ["52E82ABD2EA30418"]
 			hide_until_deps_visible: false
+			icon: "create:linear_chassis"
 			id: "21E81C4A8E9C95A0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -668,6 +678,7 @@
 		}
 		{
 			dependencies: ["510B2EE25982FD73"]
+			icon: "create:empty_schematic"
 			id: "3956BF6CE5009F66"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -710,6 +721,7 @@
 				"651AE0D14323B352"
 				"3956BF6CE5009F66"
 			]
+			icon: "create:schematicannon"
 			id: "68C809838E2F09A8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -725,6 +737,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6C68DEE7115EBF4F"
+					table_id: 6730734086547045908L
 					type: "random"
 				}
 			]
@@ -823,6 +836,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3538A2DC5F2DE82C"
+					table_id: 6730734086547045908L
 					type: "random"
 				}
 				{
@@ -1293,6 +1307,7 @@
 		{
 			dependencies: ["4BA2635FA5EA807D"]
 			dependency_requirement: "one_completed"
+			icon: "createaddition:gold_wire"
 			id: "395CE84DC5201E94"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1361,6 +1376,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "1B52B085F00D8173"
+				table_id: 2218915723137103147L
 				type: "random"
 			}]
 			tasks: [{
@@ -1378,6 +1394,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "52ADB662463243D3"
+				table_id: 2218915723137103147L
 				type: "random"
 			}]
 			tasks: [
@@ -1402,6 +1419,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "3403EC301BD08A0C"
+				table_id: 2218915723137103147L
 				type: "random"
 			}]
 			tasks: [{
@@ -1419,6 +1437,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "1C6550F0E18C8C5D"
+				table_id: 2218915723137103147L
 				type: "random"
 			}]
 			tasks: [{
@@ -1446,6 +1465,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4DA6BEAD93A001E7"
+					table_id: 2218915723137103147L
 					type: "random"
 				}
 			]
@@ -1474,6 +1494,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0D9FFB495C882D17"
+					table_id: 2218915723137103147L
 					type: "random"
 				}
 			]
@@ -1493,6 +1514,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "1D5A546E9E2FF141"
+				table_id: 2218915723137103147L
 				type: "random"
 			}]
 			tasks: [{
@@ -1510,6 +1532,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "69111BC10EC11D07"
+				table_id: 2218915723137103147L
 				type: "random"
 			}]
 			tasks: [{
@@ -1584,6 +1607,9 @@
 			shape: "square"
 			tasks: [{
 				icon: {
+					components: {
+						"ftbquests:icon": "vintageimprovements:textures/item/redstone_module.png"
+					}
 					id: "ftbquests:custom_icon"
 				}
 				id: "6D7FCE92D9FEE2FC"
@@ -1685,6 +1711,9 @@
 			y: 1.5d
 		}
 		{
+			icon: {
+				id: "minecraft:andesite"
+			}
 			id: "39AF291933E03F4C"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -1998,6 +2027,20 @@
 			}]
 			x: 10.0d
 			y: -5.5d
+		}
+
+		{
+			dependencies: ["61FEE1B1ACE8ABC8"]
+			description: ["[ \"暂时还做不了，需要先\", { \"text\": \"炼出钢\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A9275459C333CF8\" } }, \"哦。\" ]"]
+			id: "40CED76D0007BA90"
+			subtitle: "更省空间的蒸汽引擎"
+			tasks: [{
+				id: "292B06771A9BF098"
+				item: "fluidlogistics:oscillating_steam_engine"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 8.5d
 		}
 	]
 }

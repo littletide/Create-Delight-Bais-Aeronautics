@@ -63,7 +63,7 @@ if (global.hasMod('netherexp')) {
 
     if (global.hasMod('create_bic_bit')) {
       create
-        .mixing(Fluid.of('create_bic_bit:curdled_milk', 1000), [
+        .mixing(Fluid.of('brewinandchewin:flaxen_cheese', 1000), [
           Ingredient.of('#netherexp:glowspores'),
           Ingredient.of('#netherexp:glowspores'),
           Fluid.of('minecraft:milk', 1000),
@@ -73,8 +73,8 @@ if (global.hasMod('netherexp')) {
 
     create
       .sequenced_assembly('netherexp:nether_pizza', 'create:dough', [
-        cd_deploy('create:dough', ['create:dough', 'trailandtales_delight:cheese_slice']),
         cd_deploy('create:dough', ['create:dough', 'mynethersdelight:hoglin_loin']),
+        cd_deploy('create:dough', ['create:dough', 'trailandtales_delight:cheese_slice']),
         cd_deploy('create:dough', ['create:dough', 'netherexp:warped_wart']),
         cd_deploy('create:dough', ['create:dough', 'minecraft:nether_wart']),
       ])

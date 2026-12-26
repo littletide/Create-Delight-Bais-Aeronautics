@@ -100,6 +100,9 @@
 	}]
 	quests: [
 		{
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
 			id: "3066F516B382ED92"
 			quest_enhance_disable_scroll_paging: false
 			require_sequential_tasks: false
@@ -122,6 +125,9 @@
 		}
 		{
 			dependencies: ["3066F516B382ED92"]
+			icon: {
+				id: "ae2:meteorite_compass"
+			}
 			id: "5D34BFD68D039806"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -268,6 +274,9 @@
 		{
 			dependencies: ["3066F516B382ED92"]
 			hide_until_deps_complete: false
+			icon: {
+				id: "create:brass_hand"
+			}
 			id: "638505D6DDD35EF8"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -282,6 +291,9 @@
 		{
 			dependencies: ["5D34BFD68D039806"]
 			dependency_requirement: "one_started"
+			icon: {
+				id: "ae2:flawless_budding_quartz"
+			}
 			id: "550924A31C631172"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -338,6 +350,9 @@
 			y: 0.0d
 		}
 		{
+			icon: {
+				id: "ae2:charger"
+			}
 			id: "6809B16089E6CDA2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -354,6 +369,9 @@
 				"049DC0B2D7585CEB"
 			]
 			dependency_requirement: "one_completed"
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
 			id: "5C874A3DDFE9A50A"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -498,6 +516,9 @@
 		{
 			dependencies: ["391BA5D92F977F17"]
 			dependency_requirement: "one_completed"
+			icon: {
+				id: "createdelightcore:sky_solution_bucket"
+			}
 			id: "096D32604AED77C9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -517,6 +538,9 @@
 		{
 			dependencies: ["096D32604AED77C9"]
 			dependency_requirement: "one_completed"
+			icon: {
+				id: "createdelightcore:spent_liquor_bucket"
+			}
 			id: "67C09A75769D6D7A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -572,6 +596,7 @@
 		}
 		{
 			dependencies: ["6894705A95F46440"]
+			icon: "ae2:white_glass_cable"
 			id: "489072B7A17F349C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -584,6 +609,7 @@
 		}
 		{
 			dependencies: ["489072B7A17F349C"]
+			icon: "ae2:white_covered_cable"
 			id: "38D93D6E4F62BE49"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -596,6 +622,7 @@
 		}
 		{
 			dependencies: ["38D93D6E4F62BE49"]
+			icon: "ae2:white_smart_dense_cable"
 			id: "54ED0E26FB0C2F3F"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -628,6 +655,7 @@
 		}
 		{
 			dependencies: ["38D93D6E4F62BE49"]
+			icon: "ae2:white_smart_cable"
 			id: "56FD042D461B7B75"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"

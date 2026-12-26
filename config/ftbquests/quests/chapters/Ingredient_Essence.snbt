@@ -190,8 +190,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "34E5FCC276FD932C"
-				item: { components: { "ftbquests:missing_item": "frycooks_delight:canola" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -74.5d
 			y: -8.5d
@@ -202,8 +201,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "04A5F99450D74437"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:chinese_cabbage" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -73.5d
 			y: -10.5d
@@ -214,8 +212,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6157CDA4E28A8EAB"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:eggplant" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -75.5d
 			y: -10.5d
@@ -226,8 +223,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "775EAE430021927E"
-				item: { components: { "ftbquests:missing_item": "nethervinery:crimson_grape" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -73.5d
 			y: -16.0d
@@ -238,8 +234,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "36D52E213D6F90AA"
-				item: { components: { "ftbquests:missing_item": "nethervinery:warped_grape" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -73.5d
 			y: -20.0d
@@ -279,8 +274,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6F0ECE50AD718AAD"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:garlic_chive" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -78.5d
 			y: -10.5d
@@ -291,8 +285,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "55833F81A366694E"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:greenonion" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -76.5d
 			y: -11.5d
@@ -467,8 +460,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "451FC9F0ECBE0EA9"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:garlic" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -77.5d
 			y: -11.5d
@@ -479,8 +471,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2E1A263C34FD4552"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:fennel" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -73.5d
 			y: -11.5d
@@ -1128,8 +1119,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "29FE7B9E0C4CD5D4"
-				item: { components: { "ftbquests:missing_item": "festival_delicacies:mugwort" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -76.5d
 			y: -9.5d
@@ -1356,7 +1346,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "4F21AF8BB6B1EEB6"
-				item: { count: 1, id: "collectorsreap:chieftain_crab_bucket" }
+				item: { components: { "minecraft:bucket_entity_data": { Health: 25.0d } }, count: 1, id: "collectorsreap:chieftain_crab_bucket" }
 				type: "item"
 			}]
 			x: -69.5d
@@ -1990,6 +1980,7 @@
 		}
 		{
 			hide_until_deps_complete: true
+			icon: "vinery:white_grape"
 			id: "3E63AA1AAFDE43A0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2002,6 +1993,7 @@
 		}
 		{
 			hide_until_deps_complete: true
+			icon: "vinery:red_grape"
 			id: "35CFE29C0207239D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

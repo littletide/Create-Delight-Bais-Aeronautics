@@ -68,7 +68,7 @@ StartupEvents.registry('block', (e) => {
     .texture(3, 'kinetic_pixel:block/graycotton5')
     .item((seed) => {
       seed.texture('kinetic_pixel:item/graycottonseed');
-      seed.translationKey('item.createdelight.graycotton_seed');
+      seed.translationKey('item.createdelightcore.graycotton_seed');
     })
     .renderType('cutout')
     .translationKey('block.createdelight.graycotton');

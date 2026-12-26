@@ -2961,7 +2961,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "3E13B992D9AE9966"
-				item: { components: { "ftbquests:missing_item": "delta_delight:zongzi" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "delta_delight:zongzi" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -2974,7 +2974,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "0119DBBE3D2DC997"
-				item: { components: { "ftbquests:missing_item": "cookscollection:fried_potato" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "cookscollection:fried_potato" }
 				type: "item"
 			}]
 			x: -7.5d
@@ -3311,7 +3311,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "04821AB2C09101F3"
-				item: { components: { "ftbquests:missing_item": "coffee_delight:coffee_pie" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "coffee_delight:coffee_pie" }
 				type: "item"
 			}]
 			x: -37.0d
@@ -3350,7 +3350,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "79DB29E542411875"
-				item: { components: { "ftbquests:missing_item": "herbalbrews:oolong_tea" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "herbalbrews:oolong_tea" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -3364,7 +3364,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "04CC6E8E224F5378"
-				item: { components: { "ftbquests:missing_item": "delta_delight:sweet_dumplings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "delta_delight:sweet_dumplings" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -3390,7 +3390,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "36C9D9D05A5C79AF"
-				item: { components: { "ftbquests:missing_item": "youkaishomecoming:red_velvet_cake" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "youkaishomecoming:red_velvet_cake" }
 				type: "item"
 			}]
 			x: -33.0d
@@ -3550,7 +3550,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "6A019191009E5CBE"
-				item: { components: { "ftbquests:missing_item": "herbalbrews:black_tea" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "herbalbrews:black_tea" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -3661,7 +3661,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "1CBCD9E935B92CC4"
-				item: { components: { "ftbquests:missing_item": "youkaishomecoming:lemon_black_tea" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "youkaishomecoming:lemon_black_tea" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -3799,7 +3799,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "58AE5CA45FC21876"
-				item: { components: { "ftbquests:missing_item": "herbalbrews:green_tea" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "herbalbrews:green_tea" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -3963,7 +3963,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "2E3ECE4174B1C79A"
-				item: { components: { "ftbquests:missing_item": "delta_delight:sweet_dumplings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "delta_delight:sweet_dumplings" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -4009,7 +4009,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "77E4EA2E0F2C7C16"
-				item: { components: { "ftbquests:missing_item": "delta_delight:dumplings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "delta_delight:dumplings" }
 				type: "item"
 			}]
 			x: -8.25d
@@ -4081,7 +4081,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "0C7C20F5EA78900A"
-				item: { components: { "ftbquests:missing_item": "delta_delight:sweet_dumplings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "delta_delight:sweet_dumplings" }
 				type: "item"
 			}]
 			x: 5.0d

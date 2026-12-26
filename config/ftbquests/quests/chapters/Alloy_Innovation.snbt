@@ -303,6 +303,9 @@
 		}
 		{
 			dependencies: ["4B6A896ECC72EA02"]
+			icon: {
+				id: "fluidlogistics:multi_fluid_tank"
+			}
 			id: "043C01E333AD7139"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
@@ -362,12 +365,18 @@
 		{
 			dependencies: ["10D661738D4296E5"]
 			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/block/fire_1.png"
+				}
 				id: "ftbquests:custom_icon"
 			}
 			id: "1999728E6F67F8EF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/block/fire_1.png"
+					}
 					id: "ftbquests:custom_icon"
 				}
 				id: "30833998091D4372"
@@ -386,6 +395,9 @@
 			tasks: [{
 				dimension: "minecraft:the_nether"
 				icon: {
+					components: {
+						"ftbquests:icon": "supplementaries:textures/map/decorations/nether_portal.png"
+					}
 					id: "ftbquests:custom_icon"
 				}
 				id: "2D09901DE83B84A5"
@@ -396,6 +408,9 @@
 		}
 		{
 			dependencies: ["16E85851D21CB6A3"]
+			icon: {
+				id: "createmetallurgy:foundry_basin"
+			}
 			id: "45DE7575C6D8284E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -425,6 +440,9 @@
 		}
 		{
 			dependencies: ["45DE7575C6D8284E"]
+			icon: {
+				id: "createmetallurgy:casting_basin"
+			}
 			id: "0C68C84949B2A986"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -593,6 +611,9 @@
 				"2CBBADBE62382C1B"
 				"575185F2DB0AD44C"
 			]
+			icon: {
+				id: "create:brass_casing"
+			}
 			id: "1617656D855B84E9"
 			quest_enhance_disable_scroll_paging: false
 			shape: "square"
@@ -622,6 +643,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6985E53D18562529"
+					table_id: 6730734086547045908L
 					type: "random"
 				}
 			]
@@ -853,6 +875,9 @@
 		}
 		{
 			dependencies: ["0C68C84949B2A986"]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
 			id: "3BC1BB77B76F6873"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
@@ -1032,7 +1057,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "731483EEC41B6E60"
-				item: { count: 1, id: "vintageimprovements:recipe_card" }
+				item: { components: { "minecraft:custom_data": { Items: { }, Recipe: { }, Results: { } } }, count: 1, id: "vintageimprovements:recipe_card" }
 				type: "item"
 			}]
 			x: 16.5d
@@ -1094,6 +1119,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2439857762A0E683"
+					table_id: 6730734086547045908L
 					type: "random"
 				}
 			]
@@ -1760,6 +1786,9 @@
 		}
 		{
 			dependencies: ["467AE0EF8AF5ACAF"]
+			icon: {
+				id: "industrial_platform:fluid_pool"
+			}
 			id: "36CB35E2A940093B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1880,6 +1909,144 @@
 			}]
 			x: 11.5d
 			y: 2.0d
+		}
+		{
+			dependencies: ["41C38AC7AA97CFAD"]
+			icon: "tacz:gun_smith_table"
+			id: "44751C952966AE58"
+			rewards: [
+				{
+					count: 10
+					id: "0BFF6F4EBB116A94"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "create_armorer:slap"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "21CA6A19740043B4"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "tacz:12g"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "19676FBB3CF111DC"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "create_armorer:rbapb"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "6E3C6EAE19674C32"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "create_armorer:gas_pistol_ammo"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "50D7D2A9451D3747"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "applied_armorer:hard_core_quartz_bullet"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "72A8395465126620"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "applied_armorer:etched_quartz_bullet"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "1A53BFF9213EB5AE"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "applied_armorer:fluix_infused_grenade"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "31A3E10163B8C995"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "applied_armorer:fluix_battery"
+						} }
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "7589E4017AFDA53B"
+					item: {
+						count: 1
+						id: "tacz:ammo"
+						components: { "minecraft:custom_data": {
+							AmmoId: "applied_armorer:cluster_quartz_bullet"
+						} }
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
+			tasks: [{
+				id: "286A0330DDB18F1D"
+				title: "强力枪械！"
+				type: "checkmark"
+			}]
+			title: "枪械制作！"
+			x: 22.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["467AE0EF8AF5ACAF"]
+			id: "592B86772585084E"
+			subtitle: "哎哟我，雪傀儡也来啦"
+			tasks: [{
+				id: "5C0A44F6CD7EACA0"
+				item: "createdelightcore:snowman_cooler"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
 		}
 	]
 }

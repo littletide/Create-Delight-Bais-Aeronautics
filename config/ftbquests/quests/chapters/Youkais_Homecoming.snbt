@@ -421,7 +421,7 @@
 		{
 			height: 2.0d
 			id: "7E0000000000002C"
-			image: "youkaishomecoming:textures/mob_effect/caffeinated.png"
+			image: "farmersrespite:textures/mob_effect/caffeinated.png"
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.0d
@@ -1411,11 +1411,8 @@
 					count: 4
 					id: "18AFF23006541DAB"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:green_mentos_danmaku"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:green_mentos_danmaku"
 					}
 					random_bonus: 8
 					type: "item"
@@ -1526,11 +1523,8 @@
 				{
 					id: "73B5AE83896570A7"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:honey_glazed_cucumber"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:honey_glazed_cucumber"
 					}
 					random_bonus: 1
 					type: "item"
@@ -1611,10 +1605,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				components: {
-					"ftbquests:missing_item": "youkaishomecoming:yellow_tea_leaves"
-				}
-				id: "ftbquests:missing_item"
+				id: "farmersrespite:yellow_tea_leaves"
 			}
 			id: "21B8B14AD0EF29D9"
 			quest_enhance_disable_scroll_paging: false
@@ -1840,11 +1831,8 @@
 					count: 4
 					id: "17FA5A5E9143DCC2"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:red_laser"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:red_laser"
 					}
 					random_bonus: 8
 					type: "item"
@@ -1938,11 +1926,8 @@
 					count: 4
 					id: "262D6C310B1D0A0A"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:white_laser"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:white_laser"
 					}
 					random_bonus: 8
 					type: "item"
@@ -2322,11 +2307,8 @@
 					count: 4
 					id: "442D5F381A5F5B65"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:red_laser"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:red_laser"
 					}
 					random_bonus: 8
 					type: "item"
@@ -2335,11 +2317,8 @@
 					count: 4
 					id: "268B42C28F269D6F"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:magenta_butterfly_danmaku"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:magenta_butterfly_danmaku"
 					}
 					random_bonus: 8
 					type: "item"
@@ -2394,11 +2373,8 @@
 					count: 4
 					id: "29DB2505642DFCCC"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:green_spark_danmaku"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:green_spark_danmaku"
 					}
 					random_bonus: 8
 					type: "item"
@@ -2565,11 +2541,8 @@
 					count: 4
 					id: "2F7C49040C0AE7B2"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:red_bubble_danmaku"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:red_bubble_danmaku"
 					}
 					random_bonus: 8
 					type: "item"
@@ -2691,11 +2664,8 @@
 					count: 4
 					id: "5219E118BC7C7AD9"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:blue_laser"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:blue_laser"
 					}
 					random_bonus: 8
 					type: "item"
@@ -3036,10 +3006,7 @@
 		{
 			dependencies: ["31AB6B625A253F8F"]
 			icon: {
-				components: {
-					"ftbquests:missing_item": "youkaishomecoming:red_circle_danmaku"
-				}
-				id: "ftbquests:missing_item"
+				id: "youkaishomecoming:red_circle_danmaku"
 			}
 			id: "69AAC8A157DAD845"
 			optional: true
@@ -3058,11 +3025,8 @@
 				{
 					id: "5F19C48EB06CA9FB"
 					item: {
-						components: {
-							"ftbquests:missing_item": "youkaishomecoming:custom_spell_ring"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "youkaishomecoming:custom_spell_ring"
 					}
 					type: "item"
 				}
@@ -3157,7 +3121,7 @@
 			shape: "square"
 			tasks: [{
 				id: "45AEAB72C47F1F19"
-				item: { components: { "ftbquests:missing_item": "youkaishomecoming:flesh_feast" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "youkaishomecoming:flesh_feast" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -3171,11 +3135,8 @@
 				count: 2
 				id: "5E02CF579465347B"
 				item: {
-					components: {
-						"ftbquests:missing_item": "youkaishomecoming:blood_curd"
-					}
 					count: 1
-					id: "ftbquests:missing_item"
+					id: "youkaishomecoming:blood_curd"
 				}
 				random_bonus: 2
 				type: "item"

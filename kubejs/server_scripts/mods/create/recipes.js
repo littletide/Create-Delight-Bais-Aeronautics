@@ -20,10 +20,25 @@ if (global.hasMod('create')) {
       event.shapeless(output, ingredients).id(id(path));
     };
 
+    // CDR main: 先按输出清掉原版 Create 的对应配方，再由本脚本补回自定义配方。
+    remove_recipes_output(event, [
+      'create:pulp',
+      'create:spout',
+      'create:portable_fluid_interface',
+      'create:portable_storage_interface',
+      'createaddition:portable_energy_interface',
+      'create:mechanical_arm',
+      'create:steam_engine',
+      'create:steam_whistle',
+      'create:weighted_ejector',
+      'railways:portable_fuel_interface',
+    ]);
+
     [
       'create:pressing/sugar_cane',
       'create:splashing/iceandfire/crushed_raw_silver',
       'create:mixing/brass_ingot',
+      'create:filling/compat/neapolitan/milk_bottle',
       'create:crafting/kinetics/empty_blaze_burner',
       'create:crafting/schematics/schematicannon',
       'create:crafting/logistics/andesite_tunnel',
@@ -38,6 +53,48 @@ if (global.hasMod('create')) {
       'create:compacting/blaze_cake',
       'create:crafting/materials/rose_quartz',
       'createutilities:sandpaper_polishing/polished_amethyst',
+      // CDR main 原有的删除项（此前移植遗漏）
+      'create_connected:item_application/freezing_catalyst_from_empty',
+      'create_connected:item_application/sanding_catalyst_from_empty',
+      'create_connected:item_application/seething_catalyst_from_empty',
+      'create_connected:crafting/kinetics/empty_fan_catalyst_from_freezing',
+      'create_connected:crafting/kinetics/empty_fan_catalyst_from_sanding',
+      'create_connected:crafting/kinetics/empty_fan_catalyst_from_seething',
+      'quark:tweaks/crafting/utility/bent/paper',
+      'create_new_age:cutting/copper_wire',
+      'create_new_age:mixing/thorium',
+      'create_new_age:crushing/radioactive_thorium',
+      // CDR main 用正则删除的原版 Create 粗矿粉碎/碎矿水洗配方（按 1.21.1 实际 ID 展开）
+      'create:crushing/raw_aluminum',
+      'create:crushing/raw_aluminum_block',
+      'create:crushing/raw_copper',
+      'create:crushing/raw_copper_block',
+      'create:crushing/raw_gold',
+      'create:crushing/raw_gold_block',
+      'create:crushing/raw_iron',
+      'create:crushing/raw_iron_block',
+      'create:crushing/raw_lead',
+      'create:crushing/raw_lead_block',
+      'create:crushing/raw_nickel',
+      'create:crushing/raw_nickel_block',
+      'create:crushing/raw_osmium',
+      'create:crushing/raw_osmium_block',
+      'create:crushing/raw_platinum',
+      'create:crushing/raw_platinum_block',
+      'create:crushing/raw_quicksilver',
+      'create:crushing/raw_quicksilver_block',
+      'create:crushing/raw_silver',
+      'create:crushing/raw_silver_block',
+      'create:crushing/raw_tin',
+      'create:crushing/raw_tin_block',
+      'create:crushing/raw_uranium',
+      'create:crushing/raw_uranium_block',
+      'create:crushing/raw_zinc',
+      'create:crushing/raw_zinc_block',
+      'create:splashing/crushed_raw_copper',
+      'create:splashing/crushed_raw_gold',
+      'create:splashing/crushed_raw_iron',
+      'create:splashing/crushed_raw_zinc',
     ].forEach(removeIfPresent);
 
     if (global.hasMod('vintageimprovements')) {

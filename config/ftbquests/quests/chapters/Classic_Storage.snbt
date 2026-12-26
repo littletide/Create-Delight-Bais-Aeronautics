@@ -1180,6 +1180,7 @@
 		{
 			dependencies: ["4D21060946DAD49C"]
 			dependency_requirement: "one_started"
+			icon: "create_bs:wooden_item_vault"
 			id: "65877729DB7620EF"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"

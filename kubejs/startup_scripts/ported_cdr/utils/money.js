@@ -3,12 +3,14 @@
 let MoneyUtil = {};
 
 MoneyUtil.getMoneyChain = function () {
-  // 1.21 的 Core 不再暴露 CDConfig.moneyChain（已并入 ModConfigSpec.MONEY_CHAIN），
-  // 默认值与 config/createdelightcore-common.toml 的 moneyChain 一致，为 "main"。
+  // 1.21 的 Core 使用 ModConfigSpec.MONEY_CHAIN 暴露 moneyChain 配置。
   try {
     let api = global.CDLightmansCurrencyApi;
     let cfg = api == null ? null : api.CDConfig;
-    if (cfg != null && cfg.moneyChain != null) return String(cfg.moneyChain);
+    if (cfg != null && cfg.MONEY_CHAIN != null) {
+      let value = cfg.MONEY_CHAIN.get();
+      if (value != null) return String(value);
+    }
   } catch (err) {
     console.warn('[money] 读取 moneyChain 失败，回退默认值 main: ' + err);
   }

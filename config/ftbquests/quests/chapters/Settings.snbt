@@ -59,7 +59,7 @@
 			dependencies: ["55C42BCE0E399B3D"]
 			hide_until_deps_complete: true
 			icon: {
-				id: "create_sa:heap_of_experience"
+				id: "minecraft:totem_of_undying"
 			}
 			id: "0CE3178223E28BB0"
 			quest_enhance_disable_scroll_paging: false
@@ -179,7 +179,7 @@
 		}
 		{
 			icon: {
-				id: "cavesdelight:axolotl_hide"
+				id: "minecraft:name_tag"
 			}
 			id: "682E85347D06AFF2"
 			quest_enhance_disable_scroll_paging: false

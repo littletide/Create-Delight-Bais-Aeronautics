@@ -3,7 +3,7 @@
   "conditions": [
     {
       "condition": "neoforge:loot_table_id",
-      "loot_table_id": "createdelightcore:disabled/apotheosis_affix_loot"
+      "loot_table_id": "createdelightcore:disabled/apotheosis_affix_loot_injection"
     }
   ]
 }

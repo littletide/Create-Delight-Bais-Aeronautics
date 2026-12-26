@@ -114,7 +114,7 @@
 		#Note: a blaze burner prefers DnD's seething, but DnD also has a dedicated
 		#medium (dndesires:seething_sail) that needs no configuration at all.
 		#Only affects the bellows media selection; recipes are untouched.
-		bellows_type_overrides = ["minecraft:dragon_head=create_dragons_plus:ending", "minecraft:powder_snow_bucket=create_dragons_plus:freezing", "minecraft:sand=dndesires:sanding", "minecraft:red_sand=dndesires:sanding", "minecraft:suspicious_sand=dndesires:sanding"]
+		bellows_type_overrides = ["create_connected:fan_freezing_catalyst=createdelightcore:freezing", "minecraft:dragon_head=create_dragons_plus:ending", "minecraft:powder_snow_bucket=create_dragons_plus:freezing", "minecraft:sand=dndesires:sanding", "minecraft:red_sand=dndesires:sanding", "minecraft:suspicious_sand=dndesires:sanding"]
 
 	#Infusion Gun.
 	[tools.infusion_gun]

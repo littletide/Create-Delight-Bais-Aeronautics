@@ -17,6 +17,7 @@ ServerEvents.recipes((e) => {
     // KubeJS 的构建器找不到对应重载，直接写 JSON。
     e.custom({
       type: 'casualnessdelight:deep_frying',
+      category: 'food',
       ingredient: cd_item_in(input),
       result: { id: outId, count: 1 },
       experience: 0.35,
@@ -111,7 +112,9 @@ ServerEvents.recipes((e) => {
   deep_frying('culturaldelights:empanada', 'createdelightcore:raw_empanada', 100);
   // 生暴辣疣猪兽排
   e.recipes.farmersdelight
-    .cooking('meals', [
+    .cooking(
+      'meals',
+      [
         'mynethersdelight:hoglin_loin',
         'farmersdelight:wheat_dough',
         'minecraft:milk_bucket',

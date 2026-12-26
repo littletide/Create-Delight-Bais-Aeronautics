@@ -123,7 +123,12 @@ ServerEvents.tags('item', (e) => {
   add('c:tea_leaves/oolong', ['farmersrespite:yellow_tea_leaves']);
   add('c:tea_leaves/black', ['farmersrespite:black_tea_leaves']);
   add('minecraft:ice', ['youkaishomecoming:ice_cube']);
-  add('c:roe', ['oceanic_delight:salmon_eggs', 'oceanic_delight:ancient_fish_eggs']);
+  add('c:roe', [
+    'youkaishomecoming:roe',
+    'youkaishomecoming:crab_roe',
+    'collectorsreap:platinum_bass_roe',
+    'collectorsreap:tiger_prawn_roe',
+  ]);
   add('c:tropical', ['minecraft:tropical_fish', 'crabbersdelight:tropical_fish_slice']);
   add('minecraft:fishes', [
     'youkaishomecoming:roasted_lamprey',
@@ -157,5 +162,5 @@ ServerEvents.tags('item', (e) => {
     'alexscavesup:lanternfish',
   ]);
   add('c:pufferfish', ['minecraft:pufferfish', 'crabbersdelight:pufferfish_slice']);
-  add('createdelightcore:raw_radgill', ['cavesdelight:radgill_slice', 'alexscavesup:radgill']);
+  add('createdelightcore:raw_radgill', ['alexscavesup:radgill']);
 });

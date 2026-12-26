@@ -1877,11 +1877,8 @@
 					count: 2
 					id: "68DE038038463156"
 					item: {
-						components: {
-							"ftbquests:missing_item": "oceanic_delight:paella_plate"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "oceanic_delight:paella_plate"
 					}
 					random_bonus: 2
 					type: "item"
@@ -1890,11 +1887,8 @@
 					count: 2
 					id: "450D2592C9AC3605"
 					item: {
-						components: {
-							"ftbquests:missing_item": "oceanic_delight:ancient_fish_eggs"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "oceanic_delight:ancient_fish_eggs"
 					}
 					random_bonus: 2
 					type: "item"

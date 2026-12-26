@@ -106,6 +106,9 @@
 		}
 		{
 			dependencies: ["2AA39C8B473231E0"]
+			icon: {
+				id: "eclipticseasons:hygrometer"
+			}
 			id: "7AC491B4D20A3909"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -129,6 +132,9 @@
 		}
 		{
 			dependencies: ["2AA39C8B473231E0"]
+			icon: {
+				id: "eclipticseasons:seasonal_prayer_scroll"
+			}
 			id: "0F16A415E991AC8E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -157,6 +163,12 @@
 			rewards: [{
 				id: "54667D049CAD5E8B"
 				item: {
+					components: {
+						"quality_food:quality": {
+							level: 1
+							type: "quality_food:iron"
+						}
+					}
 					count: 1
 					id: "minecraft:wheat_seeds"
 				}
@@ -166,6 +178,9 @@
 			size: 1.0d
 			tasks: [{
 				icon: {
+					components: {
+						"ftbquests:icon": "quality_food:textures/gui/sprites/quality_icon/diamond.png"
+					}
 					id: "ftbquests:custom_icon"
 				}
 				id: "4EC0FA02DFCFE259"
@@ -198,6 +213,9 @@
 		}
 		{
 			dependencies: ["25007076169CFA2B"]
+			icon: {
+				id: "eclipticseasons:season_sensor"
+			}
 			id: "54E0D9D3F08A24C1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -286,6 +304,9 @@
 		}
 		{
 			dependencies: ["1453031D685ED650"]
+			icon: {
+				id: "eclipticseasons:humidity_tank"
+			}
 			id: "5A80D9503D63E5C7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -353,6 +374,9 @@
 		}
 		{
 			dependencies: ["1453031D685ED650"]
+			icon: {
+				id: "createdelightcore:greenhouse_builder"
+			}
 			id: "54DFA5E94BA07D31"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -402,6 +426,9 @@
 		}
 		{
 			dependencies: ["020BFCFD744B65AE"]
+			icon: {
+				id: "eclipticseasons:seasonal_prayer_scroll"
+			}
 			id: "6EAAF2D14B642C01"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -866,6 +893,9 @@
 		}
 		{
 			dependencies: ["2660ABEA79C209F4"]
+			icon: {
+				id: "butchercraft:cow_carcass"
+			}
 			id: "1CF29F0789EE8A02"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -967,6 +997,7 @@
 		}
 		{
 			dependencies: ["18DF6CDFF018EE5C"]
+			icon: "farmersdelight:iron_knife"
 			id: "30732771A11E3164"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1216,8 +1247,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "7BC0992F6A12A8D8"
-				item: { components: { "ftbquests:missing_item": "herbalbrews:copper_tea_kettle" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -5.5d
 			y: 5.0d
@@ -1265,6 +1295,13 @@
 			rewards: [{
 				id: "47E8500509FF179C"
 				item: {
+					components: {
+						"minecraft:stored_enchantments": {
+							levels: {
+								"minecraft:lure": 2
+							}
+						}
+					}
 					count: 1
 					id: "minecraft:enchanted_book"
 				}
@@ -1301,6 +1338,13 @@
 				{
 					id: "587F9C61DDEEB59F"
 					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:unbreaking": 3
+								}
+							}
+						}
 						count: 1
 						id: "farmersdelight:iron_knife"
 					}
@@ -1420,6 +1464,9 @@
 		}
 		{
 			dependencies: ["67A7A1B0700FFCA3"]
+			icon: {
+				id: "create:cogwheel"
+			}
 			id: "22C967F22899C478"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1887,6 +1934,7 @@
 		}
 		{
 			dependencies: ["67A7A1B0700FFCA3"]
+			icon: "minecraft:iron_hoe"
 			id: "33C679A615377ADF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1932,6 +1980,19 @@
 			}]
 			x: -3.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["4DF2E3798B1260C8"]
+			id: "47A5C2F4D50FFBB4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "18A8AC61C64FE7DC"
+				item: { count: 1, id: "createdelightcore:smart_humidity_regulator" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -9.0d
 		}
 	]
 }

@@ -245,6 +245,9 @@
 			y: -4.0d
 		}
 		{
+			icon: {
+				id: "waystones:waystone"
+			}
 			id: "0082C5BEB96B1114"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -330,6 +333,9 @@
 			rewards: [{
 				id: "65DFC099F3D2DA99"
 				item: {
+					components: {
+						"gateways:gateway": "gateways:basic/slime"
+					}
 					count: 1
 					id: "gateways:gate_pearl"
 				}
@@ -571,13 +577,11 @@
 			tasks: [
 				{
 					id: "6740DFF92A10E7E5"
-					item: { components: { "ftbquests:missing_item": "nethervinery:crimson_nether_bag" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
+					type: "checkmark"
 				}
 				{
 					id: "01EAECF63B5AFD09"
-					item: { components: { "ftbquests:missing_item": "nethervinery:warped_nether_bag" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 4.0d
@@ -614,6 +618,23 @@
 				type: "item"
 			}]
 			x: -3.5d
+			y: -2.5d
+		}
+
+		{
+			description: [
+				"木篮/竹篮：详情参见其思索内容"
+				"铜篮：相当于加了&b8B&r流体容量的前两者（最多可同时存储&e4种&r流体）"
+			]
+			icon: "farmersdelight:bamboo_basket"
+			id: "71096BEF520D422E"
+			subtitle: "篮子科技，震撼人心"
+			tasks: [{
+				id: "475CE7BE616DDB62"
+				item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:bamboo_basket)item(farmersdelight:wooden_basket)item(fluidlogistics:copper_basket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
 			y: -2.5d
 		}
 	]

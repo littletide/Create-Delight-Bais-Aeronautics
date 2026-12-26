@@ -195,11 +195,8 @@
 					count: 8
 					id: "271D86DFE8F5AF83"
 					item: {
-						components: {
-							"ftbquests:missing_item": "casualness_delight:green_tongue"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "casualness_delight:green_tongue"
 					}
 					random_bonus: 6
 					type: "item"
@@ -502,11 +499,8 @@
 					count: 2
 					id: "38D5ECC5AC68743F"
 					item: {
-						components: {
-							"ftbquests:missing_item": "createdelightcore:vegetable_pizza"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "createdelightcore:vegetable_pizza"
 					}
 					random_bonus: 2
 					type: "item"
@@ -515,11 +509,8 @@
 					count: 2
 					id: "52746A83CF58717F"
 					item: {
-						components: {
-							"ftbquests:missing_item": "miners_delight:pasta_with_veggieballs"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "miners_delight:pasta_with_veggieballs"
 					}
 					random_bonus: 2
 					type: "item"

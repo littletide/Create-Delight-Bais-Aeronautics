@@ -10,7 +10,6 @@ MoreJS.villagerTrades((e) => {
       [['32x minecraft:potato'], 'createdelightcore:copper_coin'],
       [['32x minecraft:carrot'], 'createdelightcore:copper_coin'],
       [['32x minecraft:beetroot'], 'createdelightcore:copper_coin'],
-      [['32x frycooks_delight:canola'], 'createdelightcore:copper_coin'],
       [['32x vintagedelight:peanut'], 'createdelightcore:copper_coin'],
       [['16x vintagedelight:cucumber'], 'createdelightcore:copper_coin'],
       [['16x culturaldelights:eggplant'], 'createdelightcore:copper_coin'],

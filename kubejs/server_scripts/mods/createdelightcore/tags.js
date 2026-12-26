@@ -39,19 +39,18 @@ if (global.hasMod('createdelightcore')) {
       'quark:egg_parrot_red_blue',
       'iceandfire:myrmex_desert_egg',
       'iceandfire:myrmex_jungle_egg',
-      'endertrigon:baby_dragon_egg',
     ]);
     event.add('c:eggs', extraEggs);
 
     const oversizedEggs = existingItems([
       'iceandfire:deathworm_egg_giant',
-      'alexscavesup:tremorsaurus_egg',
-      'alexscavesup:relicheirus_egg',
-      'alexscavesup:atlatitan_egg',
-      'alexsmobsup:emu_egg',
+      'alexscaves:tremorsaurus_egg',
+      'alexscaves:relicheirus_egg',
+      'alexscaves:atlatitan_egg',
+      'alexsmobs:emu_egg',
       '#c:dragon_eggs',
       'minecraft:sniffer_egg',
-      'alexscavesup:tremorzilla_egg',
+      'alexscaves:tremorzilla_egg',
     ]);
     event.add('c:bigger_eggs', oversizedEggs);
 
@@ -59,11 +58,11 @@ if (global.hasMod('createdelightcore')) {
       'c:eggs',
       existingItems([
         'iceandfire:deathworm_egg_giant',
-        'alexscavesup:tremorsaurus_egg',
-        'alexscavesup:relicheirus_egg',
-        'alexscavesup:atlatitan_egg',
-        'alexscavesup:tremorzilla_egg',
-        'alexsmobsup:emu_egg',
+        'alexscaves:tremorsaurus_egg',
+        'alexscaves:relicheirus_egg',
+        'alexscaves:atlatitan_egg',
+        'alexscaves:tremorzilla_egg',
+        'alexsmobs:emu_egg',
       ])
     );
     event.remove('c:moss', existingItems(['minecraft:moss_carpet']));
@@ -141,14 +140,8 @@ if (global.hasMod('createdelightcore')) {
 
 // 2026-12-12 从影子脚本 mods/Create Delight/_cdr_delta.js 合并过来的独有条目（其标签段已停用）
 ServerEvents.tags('item', (event) => {
-  event.add('c:ingots', [
-    'createdelightcore:forged_steel_ingot',
-  ]);
-  event.add('c:plates', [
-  ]);
-  event.add('c:plates/forged_steel', [
-  ]);
-  event.add('c:ingots/forged_steel', [
-    'createdelightcore:forged_steel_ingot',
-  ]);
+  event.add('c:ingots', ['createdelightcore:forged_steel_ingot']);
+  event.add('c:plates', []);
+  event.add('c:plates/forged_steel', []);
+  event.add('c:ingots/forged_steel', ['createdelightcore:forged_steel_ingot']);
 });

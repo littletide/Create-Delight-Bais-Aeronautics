@@ -36,10 +36,10 @@
 		{ id: "6AB918AE9EAF525C", item: { count: 1, id: "vintagedelight:cucumber_seeds" } }
 		{ id: "71DB6D7B3DDD8AF6", item: { count: 1, id: "culturaldelights:eggplant_seeds" } }
 		{ id: "4DA623409E49D312", item: { count: 1, id: "culturaldelights:eggplant_seeds" } }
-		{ id: "4B7E95F68AB772F0", item: { components: { "ftbquests:missing_item": "festival_delicacies:chinese_cabbage_seeds" }, count: 1, id: "ftbquests:missing_item" } }
-		{ id: "799BE8D03CD6ABAA", item: { components: { "ftbquests:missing_item": "festival_delicacies:eggplant_seeds" }, count: 1, id: "ftbquests:missing_item" } }
-		{ id: "75BD890A65289FEB", item: { components: { "ftbquests:missing_item": "festival_delicacies:garlic_chive_seeds" }, count: 1, id: "ftbquests:missing_item" } }
-		{ id: "69F77C86C072E0E0", item: { components: { "ftbquests:missing_item": "festival_delicacies:fennel_seeds" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "4B7E95F68AB772F0", item: { count: 1, id: "festival_delicacies:chinese_cabbage_seeds" } }
+		{ id: "799BE8D03CD6ABAA", item: { count: 1, id: "festival_delicacies:eggplant_seeds" } }
+		{ id: "75BD890A65289FEB", item: { count: 1, id: "festival_delicacies:garlic_chive_seeds" } }
+		{ id: "69F77C86C072E0E0", item: { count: 1, id: "festival_delicacies:fennel_seeds" } }
 		{ id: "60632CE5A9F87D9C", item: { count: 1, id: "quark:seed_pouch" } }
 		{ id: "7E09D69016EA9F32", item: { count: 1, id: "supplementaries:flax_seeds" } }
 	]

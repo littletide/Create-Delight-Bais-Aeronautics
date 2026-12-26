@@ -3,7 +3,7 @@
   "conditions": [
     {
       "condition": "neoforge:loot_table_id",
-      "loot_table_id": "createdelightcore:disabled/apotheosis_gems"
+      "loot_table_id": "createdelightcore:disabled/apotheosis_gem_loot_injection"
     }
   ]
 }

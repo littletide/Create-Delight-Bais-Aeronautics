@@ -56,32 +56,23 @@
 			count: 4
 			id: "1C16258975128C70"
 			item: {
-				components: {
-					"ftbquests:missing_item": "alexscaves:immortal_embryo"
-				}
 				count: 1
-				id: "ftbquests:missing_item"
+				id: "alexscaves:immortal_embryo"
 			}
 		}
 		{
 			id: "38F89131EC8D2C90"
 			item: {
-				components: {
-					"ftbquests:missing_item": "alexscaves:immortal_embryo"
-				}
 				count: 1
-				id: "ftbquests:missing_item"
+				id: "alexscaves:immortal_embryo"
 			}
 			weight: 0.2f
 		}
 		{
 			id: "59EC9B46FDBC2D85"
 			item: {
-				components: {
-					"ftbquests:missing_item": "alexscaves:pure_darkness"
-				}
 				count: 1
-				id: "ftbquests:missing_item"
+				id: "alexscaves:pure_darkness"
 			}
 			weight: 0.2f
 		}

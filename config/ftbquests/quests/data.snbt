@@ -13,6 +13,9 @@
 	grid_scale: 0.5d
 	hide_excluded_quests: false
 	icon: {
+		components: {
+			"ftbquests:icon": "createdelightcore:textures/gui/packicon64.png"
+		}
 		id: "ftbquests:custom_icon"
 	}
 	lock_message: ""

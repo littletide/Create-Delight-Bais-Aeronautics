@@ -121,17 +121,24 @@ if (global.hasAllMods(['createaddition', 'create', 'create_sa', 'vintageimprovem
       .turning('8x createaddition:spool', Ingredient.of('#c:ingots/iron'))
       .id(id('turning/spool'));
 
-    [
+    const spools = [
       ['createaddition:copper_spool', 'createaddition:copper_wire'],
       ['createaddition:gold_spool', 'createaddition:gold_wire'],
       ['createaddition:electrum_spool', 'createaddition:electrum_wire'],
-    ].forEach((spool) => {
+    ];
+    if (
+      global.itemExists('createaddition:superconducting_spool') &&
+      global.itemExists('createaddition:superconducting_wire')
+    ) {
+      spools.push(['createaddition:superconducting_spool', 'createaddition:superconducting_wire']);
+    }
+    spools.forEach((spool) => {
       create
         .sequenced_assembly(spool[0], 'createaddition:spool', [
           cd_deploy('createaddition:spool', ['createaddition:spool', spool[1]]),
         ])
         .transitionalItem('createaddition:spool')
-        .loops(2)
+        .loops(4)
         .id(id(`sequenced_assembly/${spool[0].split(':')[1]}`));
     });
   });

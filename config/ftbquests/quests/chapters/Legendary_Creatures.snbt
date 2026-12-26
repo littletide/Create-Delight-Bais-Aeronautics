@@ -59,6 +59,7 @@
 		}
 		{
 			dependencies: ["17D9DB61D8A8DC98"]
+			icon: "iceandfire:dragonscales_red"
 			id: "69CC188E28D83004"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.25d
@@ -150,6 +151,9 @@
 		{
 			dependencies: ["2AE0738C43D5A42B"]
 			icon: {
+				components: {
+					"ftbquests:icon": "northstar:textures/planet/solar_system/mars_sky.png"
+				}
 				id: "ftbquests:custom_icon"
 			}
 			id: "1BEE7AD2537F2428"
@@ -708,6 +712,7 @@
 		}
 		{
 			dependencies: ["7C9857F0DAD1E04E"]
+			icon: "iceandfire:dragonscales_electric"
 			id: "1231C11A3F017724"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.25d
@@ -958,6 +963,7 @@
 		}
 		{
 			dependencies: ["33AEA40FA5FE2CE3"]
+			icon: "iceandfire:sea_serpent_scales_blue"
 			id: "2A1F4B842B1E2BC9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -968,315 +974,3 @@
 			x: -5.5d
 			y: 1.5d
 		}
-		{
-			dependencies: ["33AEA40FA5FE2CE3"]
-			hide_dependency_lines: true
-			id: "58A54CEFDAD34F09"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "57C385AE64FAF929"
-				item: { count: 1, id: "iceandfire:seaserpent_skull" }
-				type: "item"
-			}]
-			x: -8.5d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"2A1F4B842B1E2BC9"
-				"77CA69069CEFB85C"
-			]
-			id: "5E9A8A49C031C736"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "40EBA487606F18F8"
-				item: { count: 1, id: "iceandfire:tide_trident" }
-				type: "item"
-			}]
-			x: -7.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["3A6EEE7BAE1ACB81"]
-			id: "14F9E4CD19758F87"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4BF3EE0CF7102A01"
-				item: { count: 1, id: "iceandfire:ghost_ingot" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["14F9E4CD19758F87"]
-			id: "76E204D2A7D2811A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7F9DC90802D39ACE"
-				item: { count: 1, id: "iceandfire:ghost_sword" }
-				type: "item"
-			}]
-			x: -7.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["569303FE1B0810A0"]
-			id: "400234CC8ED2B1BD"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "57FCC2243AFBB3BC"
-				item: { count: 1, id: "iceandfire:siren_tear" }
-				type: "item"
-			}]
-			x: -3.5d
-			y: 5.5d
-		}
-		{
-			dependencies: [
-				"400234CC8ED2B1BD"
-				"5C55AEC3BFC5F1ED"
-			]
-			id: "212D459A5C90D5B5"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "45F3A548B5A23287"
-				item: { count: 1, id: "iceandfire:siren_flute" }
-				type: "item"
-			}]
-			x: -4.0d
-			y: 6.5d
-		}
-		{
-			dependencies: [
-				"43A601DE6C882054"
-				"569303FE1B0810A0"
-			]
-			dependency_requirement: "one_completed"
-			id: "5C55AEC3BFC5F1ED"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "114B1E48353B115B"
-				item: { count: 1, id: "iceandfire:shiny_scales" }
-				type: "item"
-			}]
-			x: -4.5d
-			y: 5.5d
-		}
-		{
-			dependencies: ["43A601DE6C882054"]
-			id: "6958BE55BE855A43"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1787D4CAE2ACD1BB"
-				item: { count: 1, id: "iceandfire:hippocampus_fin" }
-				type: "item"
-			}]
-			x: -6.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["6958BE55BE855A43"]
-			id: "4FC16528BDCDA273"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6E4E4B9132C79642"
-				item: { count: 1, id: "iceandfire:hippocampus_slapper" }
-				type: "item"
-			}]
-			x: -7.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["6A73BFA1FD7B98A9"]
-			hide_dependency_lines: true
-			id: "7434CED99A7AED4C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0A968AF71015039E"
-				item: { count: 1, id: "iceandfire:troll_skull" }
-				type: "item"
-			}]
-			x: -2.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["6A73BFA1FD7B98A9"]
-			icon: {
-				id: "iceandfire:troll_weapon_axe"
-			}
-			id: "5A0E6C0E9936C499"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "05F30732AE5D45BA"
-					item: { count: 1, id: "iceandfire:troll_weapon_axe" }
-					type: "item"
-				}
-				{
-					id: "05AA16C94ABDDBE1"
-					item: { count: 1, id: "iceandfire:troll_weapon_column" }
-					type: "item"
-				}
-				{
-					id: "358284F599CECF70"
-					item: { count: 1, id: "iceandfire:troll_weapon_column_forest" }
-					type: "item"
-				}
-				{
-					id: "377A730401F5F575"
-					item: { count: 1, id: "iceandfire:troll_weapon_column_frost" }
-					type: "item"
-				}
-				{
-					id: "339981BE6B754677"
-					item: { count: 1, id: "iceandfire:troll_weapon_hammer" }
-					type: "item"
-				}
-				{
-					id: "4FE6142632926B8D"
-					item: { count: 1, id: "iceandfire:troll_weapon_trunk" }
-					type: "item"
-				}
-				{
-					id: "5F90D186D9C5D086"
-					item: { count: 1, id: "iceandfire:troll_weapon_trunk_frost" }
-					type: "item"
-				}
-			]
-			x: -2.5d
-			y: 5.5d
-		}
-		{
-			dependencies: ["06E9305FCDABCD28"]
-			id: "6736C76B71256499"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7DA5E2F5EBC4DA02"
-				type: "checkmark"
-			}]
-			x: -1.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["46059198877920C4"]
-			id: "1E7A7D06ACE02244"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0BDB223D2E7CA061"
-				item: { count: 1, id: "iceandfire:dread_shard" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["4CE42E34D9931CA1"]
-			id: "18D08F417A414BF1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "27A19E5DFC526EB8"
-				item: { components: { "ftbquests:missing_item": "iceandfire:myrmex_jungle_staff" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["6736C76B71256499"]
-			id: "4CE42E34D9931CA1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "0833407F833D9A77"
-					item: { components: { "ftbquests:missing_item": "iceandfire:myrmex_jungle_chitin" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "28B12AF3FAF0C7C3"
-					item: { components: { "ftbquests:missing_item": "iceandfire:myrmex_stinger" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: -1.5d
-			y: 5.5d
-		}
-		{
-			dependencies: ["2652F9C2A88605B3"]
-			id: "7160E3E42BFE313D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "6090F18BCC16D3E9"
-					item: { components: { "ftbquests:missing_item": "iceandfire:myrmex_desert_chitin" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "3D4481D7F4CC91A0"
-					item: { components: { "ftbquests:missing_item": "iceandfire:myrmex_stinger" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: -4.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["7160E3E42BFE313D"]
-			id: "5276902CE187FB55"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "69A3DD87C4CEF72B"
-				item: { components: { "ftbquests:missing_item": "iceandfire:myrmex_desert_staff" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: -5.5d
-		}
-		{
-			dependencies: ["17D9DB61D8A8DC98"]
-			id: "4AF5258EEB87544A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "49E82251AF1F79E4"
-				item: { count: 1, id: "iceandfire:fire_dragon_heart" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: -4.0d
-		}
-		{
-			dependencies: ["7C9857F0DAD1E04E"]
-			id: "5425A4C3DA6A9FA4"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "74527E7F74B4C460"
-				item: { count: 1, id: "iceandfire:lightning_dragon_heart" }
-				type: "item"
-			}]
-			x: 5.5d
-			y: -1.0d
-		}
-		{
-			dependencies: ["1D34EBFF1D60EA85"]
-			id: "47595C181772F96D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "21E7409264AD9980"
-				item: { count: 1, id: "iceandfire:ice_dragon_heart" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 6.0d
-		}
-		{
-			id: "32EA89B38D6BE059"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6DEAE035CAF46F6C"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -1.5d
-		}
-	]
-}

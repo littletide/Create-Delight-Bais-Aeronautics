@@ -88,7 +88,7 @@ ServerEvents.recipes((event) => {
     ['fruitsdelight:lemon_tart', ['bakeries:egg_tart', 'fruitsdelight:lemon_slice']],
     ['fruitsdelight:fig_tart', ['bakeries:egg_tart', 'fruitsdelight:fig']],
     ['create_deepfried:raw_donut', ['farmersdelight:wheat_dough', 'minecraft:stick']],
-    ['seasonals:sweet_berry_cake', ['neapolitan:chocolate_cake', '#alexscaves:sweet_berries']],
+    ['seasonals:sweet_berry_cake', ['neapolitan:chocolate_cake', '#alexscavesup:sweet_berries']],
     ['youkaishomecoming:roe_california_roll', ['youkaishomecoming:california_roll', '#c:roe']],
   ];
   deploys.forEach((d) => {
@@ -106,10 +106,7 @@ ServerEvents.recipes((event) => {
   // 4) 无序合成（刨冰 / 冰沙 / 咸可颂面团）
   // ============================================================
   const shapelessRecipes = [
-    [
-      'bakeries:salt_croissant_dough',
-      ['bakeries:croissant_dough', 'vintagedelight:salt_dust'],
-    ],
+    ['bakeries:salt_croissant_dough', ['bakeries:croissant_dough', 'vintagedelight:salt_dust']],
     [
       'collectorsreap:tropical_shaved_ice',
       [
@@ -122,7 +119,12 @@ ServerEvents.recipes((event) => {
     ],
     [
       'fruitsdelight:hamimelon_shaved_ice',
-      ['minecraft:glass_bottle', 'youkaishomecoming:ice_cube', '#c:milk', 'fruitsdelight:hamimelon_slice'],
+      [
+        'minecraft:glass_bottle',
+        'youkaishomecoming:ice_cube',
+        '#c:milk',
+        'fruitsdelight:hamimelon_slice',
+      ],
     ],
     [
       'neapolitan:strawberry_banana_smoothie',
@@ -140,9 +142,7 @@ ServerEvents.recipes((event) => {
     const ins = r[1];
     if (!allOk([out].concat(ins))) return;
     try {
-      event
-        .shapeless(out, ins)
-        .id('createdelight:cdr_shapeless/' + String(out).split(':')[1]);
+      event.shapeless(out, ins).id('createdelight:cdr_shapeless/' + String(out).split(':')[1]);
     } catch (err) {
       console.warn('[cdr-missing] shapeless 跳过 ' + out + ': ' + err);
     }
@@ -154,7 +154,10 @@ ServerEvents.recipes((event) => {
   if (allOk(['farmersrespite:green_tea_leaves', 'youkaishomecoming:tea_leaves'])) {
     try {
       create
-        .mixing('farmersrespite:green_tea_leaves', ['youkaishomecoming:tea_leaves', Fluid.water(100)])
+        .mixing('farmersrespite:green_tea_leaves', [
+          'youkaishomecoming:tea_leaves',
+          Fluid.water(100),
+        ])
         .id('createdelight:cdr_mixing/green_tea_leaves');
     } catch (err) {
       console.warn('[cdr-missing] mixing 跳过 green_tea_leaves: ' + err);

@@ -77,6 +77,8 @@ ServerEvents.recipes((event) => {
   let removed = 0;
   brokenRecipes.forEach((id) => {
     try {
+      // [KubeJS-fix] forEach 回调里不能用 continue（Rhino 报 "continue must be inside loop" 会让整个脚本加载失败），改 return
+      if (event.findRecipeIds(id).isEmpty()) return;
       event.remove({ id: id });
       removed++;
     } catch (err) {

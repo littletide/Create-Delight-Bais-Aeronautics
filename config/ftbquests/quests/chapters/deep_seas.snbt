@@ -139,6 +139,7 @@
 		}
 		{
 			dependencies: ["5461F9F4E4ECC010"]
+			icon: "minecraft:white_wool"
 			id: "69168E7AFBE372B1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

@@ -323,6 +323,7 @@
 				"298DCE38C0E0D5B9"
 				"1DD55129A6C4D355"
 			]
+			icon: "northstar:tungsten_sheetmetal"
 			id: "119E0BF4CFAA0B5F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

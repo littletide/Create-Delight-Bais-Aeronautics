@@ -736,6 +736,23 @@
             "Chain": "main",
             "type": "lightmanscurrency:coins"
           }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "farmersrespite:tea_seeds",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
         }
       ]
     },
@@ -1065,7 +1082,9 @@
               "Type": "lightmanscurrency:player_trade_limit"
             }
           ],
-          "IgnoreNBT": [3]
+          "IgnoreNBT": [
+            3
+          ]
         },
         {
           "TradeType": "BARTER",
@@ -1082,7 +1101,9 @@
             "id": "lightmanscurrency:wallet_copper",
             "count": 1
           },
-          "IgnoreNBT": [3]
+          "IgnoreNBT": [
+            3
+          ]
         },
         {
           "TradeType": "BARTER",
@@ -1106,7 +1127,9 @@
             "id": "lightmanscurrency:wallet_iron",
             "count": 1
           },
-          "IgnoreNBT": [3]
+          "IgnoreNBT": [
+            3
+          ]
         },
         {
           "TradeType": "BARTER",
@@ -1130,7 +1153,9 @@
             "id": "lightmanscurrency:wallet_gold",
             "count": 1
           },
-          "IgnoreNBT": [3]
+          "IgnoreNBT": [
+            3
+          ]
         },
         {
           "TradeType": "BARTER",
@@ -1154,7 +1179,9 @@
             "id": "lightmanscurrency:wallet_emerald",
             "count": 1
           },
-          "IgnoreNBT": [3]
+          "IgnoreNBT": [
+            3
+          ]
         },
         {
           "TradeType": "BARTER",
@@ -1178,7 +1205,9 @@
             "id": "lightmanscurrency:wallet_diamond",
             "count": 1
           },
-          "IgnoreNBT": [3]
+          "IgnoreNBT": [
+            3
+          ]
         }
       ]
     },
@@ -1217,8 +1246,15 @@
                 "intricate": false,
                 "material": 1,
                 "ribbon": "bcb8b5",
-                "glyphs": [3, 2, 2, 1],
-                "schematics": ["tetra:sword/sturdy_guard"]
+                "glyphs": [
+                  3,
+                  2,
+                  2,
+                  1
+                ],
+                "schematics": [
+                  "tetra:sword/sturdy_guard"
+                ]
               }
             }
           },
@@ -1244,8 +1280,15 @@
                 "intricate": false,
                 "material": 1,
                 "ribbon": "b8ced9",
-                "glyphs": [4, 1, 0, 5],
-                "schematics": ["tetra:sword/throwing_knife"]
+                "glyphs": [
+                  4,
+                  1,
+                  0,
+                  5
+                ],
+                "schematics": [
+                  "tetra:sword/throwing_knife"
+                ]
               }
             }
           },
@@ -1271,8 +1314,15 @@
                 "intricate": false,
                 "material": 1,
                 "ribbon": "faf396",
-                "glyphs": [8, 9, 10, 5],
-                "schematics": ["tetra:sword/howling"]
+                "glyphs": [
+                  8,
+                  9,
+                  10,
+                  5
+                ],
+                "schematics": [
+                  "tetra:sword/howling"
+                ]
               }
             }
           },
@@ -1919,6 +1969,281 @@
             "amount": 1000
           },
           "Quantity": 3,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "ratatouille:melon_juice_fluid",
+            "amount": 1000
+          },
+          "Quantity": 2,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:green_tea",
+            "amount": 1000
+          },
+          "Quantity": 5,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:yellow_tea",
+            "amount": 1000
+          },
+          "Quantity": 5,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:black_tea",
+            "amount": 1000
+          },
+          "Quantity": 5,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:rose_hip_tea",
+            "amount": 1000
+          },
+          "Quantity": 5,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:dandelion_tea",
+            "amount": 1000
+          },
+          "Quantity": 4,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:purulent_tea",
+            "amount": 1000
+          },
+          "Quantity": 3,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:gamblers_tea",
+            "amount": 1000
+          },
+          "Quantity": 3,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:iron_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:coffee",
+            "amount": 1000
+          },
+          "Quantity": 2,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:apple_cider",
+            "amount": 1000
+          },
+          "Quantity": 4,
+          "TradeRules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ]
+        },
+        {
+          "TradeType": "PURCHASE",
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Product": {
+            "id": "farmersrespite:hot_cocoa",
+            "amount": 1000
+          },
+          "Quantity": 5,
           "TradeRules": [
             {
               "Limit": 100,
@@ -3029,6 +3354,102 @@
             "Chain": "main",
             "type": "lightmanscurrency:coins"
           }
+        },
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "id": "createmetallurgy:raw_tungsten",
+            "count": 64
+          },
+          "Rules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ],
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "id": "createmetallurgy:crushed_raw_tungsten",
+            "count": 64
+          },
+          "Rules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ],
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 8
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "id": "createmetallurgy:dirty_tungsten_dust",
+            "count": 64
+          },
+          "Rules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ],
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 8
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "PURCHASE",
+          "SellItem": {
+            "id": "createmetallurgy:tungsten_dust",
+            "count": 64
+          },
+          "Rules": [
+            {
+              "Limit": 100,
+              "ForgetTime": 14400000,
+              "Type": "lightmanscurrency:player_trade_limit"
+            }
+          ],
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:copper_coin",
+                "Amount": 10
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
         }
       ]
     },
@@ -3281,6 +3702,116 @@
               "Type": "lightmanscurrency:player_list"
             }
           ]
+        }
+      ]
+    },
+    {
+      "Type": "lightmanscurrency:item_trader",
+      "ID": "order_guild_trader",
+      "Name": "订单商会",
+      "OwnerName": "JSI宇宙第一无敌公司",
+      "Trades": [
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:unopened_order",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 3
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_reputation_certificate",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_deliverer_item",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
         }
       ]
     }

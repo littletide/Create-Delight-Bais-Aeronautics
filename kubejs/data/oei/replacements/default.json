@@ -228,12 +228,6 @@
     },
     {
         "matchItems": [
-            "kinetic_pixel:graycottonseed"
-        ],
-        "resultItems": "createdelightcore:graycotton_seed"
-    },
-    {
-        "matchItems": [
             "neapolitan:ice_cubes"
         ],
         "resultItems": "youkaishomecoming:ice_cube"
@@ -556,54 +550,6 @@
     },
     {
         "matchItems": [
-            "refurbished_furniture:raw_vegetable_pizza"
-        ],
-        "resultItems": "createdelightcore:raw_vegetable_pizza"
-    },
-    {
-        "matchItems": [
-            "refurbished_furniture:raw_meatlovers_pizza"
-        ],
-        "resultItems": "createdelightcore:raw_meatlovers_pizza"
-    },
-    {
-        "matchItems": [
-            "netherexp:nether_pizza"
-        ],
-        "resultItems": "createdelightcore:nether_pizza"
-    },
-    {
-        "matchItems": [
-            "refurbished_furniture:cooked_vegetable_pizza"
-        ],
-        "resultItems": "createdelightcore:vegetable_pizza"
-    },
-    {
-        "matchItems": [
-            "refurbished_furniture:cooked_meatlovers_pizza"
-        ],
-        "resultItems": "createdelightcore:meatlovers_pizza"
-    },
-    {
-        "matchItems": [
-            "createdelightcore:vegetable_pizza_slice"
-        ],
-        "resultItems": "refurbished_furniture:vegetable_pizza_slice"
-    },
-    {
-        "matchItems": [
-            "createdelightcore:meatlovers_pizza_slice"
-        ],
-        "resultItems": "refurbished_furniture:meatlovers_pizza_slice"
-    },
-    {
-        "matchItems": [
-            "createdelightcore:nether_pizza_slice"
-        ],
-        "resultItems": "netherexp:nether_pizza_slice"
-    },
-    {
-        "matchItems": [
             "cavedelight:radgill_roll"
         ],
         "resultItems": "createdelightcore:radgill_sushi"
@@ -727,5 +673,59 @@
             "northeast_china_delight:blood_sausage"
         ],
         "resultItems": "butchercraft:blood_sausage"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:raw_vegetable_pizza"
+        ],
+        "resultItems": "refurbished_furniture:raw_vegetable_pizza"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:raw_meatlovers_pizza"
+        ],
+        "resultItems": "refurbished_furniture:raw_meatlovers_pizza"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:nether_pizza"
+        ],
+        "resultItems": "netherexp:nether_pizza"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:vegetable_pizza"
+        ],
+        "resultItems": "refurbished_furniture:cooked_vegetable_pizza"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:meatlovers_pizza"
+        ],
+        "resultItems": "refurbished_furniture:cooked_meatlovers_pizza"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:vegetable_pizza_slice"
+        ],
+        "resultItems": "refurbished_furniture:vegetable_pizza_slice"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:meatlovers_pizza_slice"
+        ],
+        "resultItems": "refurbished_furniture:meatlovers_pizza_slice"
+    },
+    {
+        "matchItems": [
+            "createdelightcore:nether_pizza_slice"
+        ],
+        "resultItems": "netherexp:nether_pizza_slice"
+    },
+    {
+        "matchItems": [
+            "kinetic_pixel:graycottonseed"
+        ],
+        "resultItems": "createdelightcore:graycotton_seed"
     }
 ]

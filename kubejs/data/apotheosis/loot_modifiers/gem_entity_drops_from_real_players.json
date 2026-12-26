@@ -3,7 +3,7 @@
   "conditions": [
     {
       "condition": "neoforge:loot_table_id",
-      "loot_table_id": "createdelightcore:disabled/apotheosis_warden_tendril"
+      "loot_table_id": "createdelightcore:disabled/apotheosis_gem_entity_drops_from_real_players"
     }
   ]
 }

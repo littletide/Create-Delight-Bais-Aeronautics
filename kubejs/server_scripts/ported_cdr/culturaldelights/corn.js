@@ -33,7 +33,7 @@ ServerEvents.recipes((e) => {
   ]);
   e.replaceInput(
     { id: 'vintagedelight:stuffed_burrito' },
-    '#c:bread',
+    '#c:foods/bread',
     'culturaldelights:tortilla'
   );
   e.replaceInput(
@@ -93,10 +93,7 @@ ServerEvents.recipes((e) => {
   );
   e.recipes.create
     .milling(
-      [
-        '2x createdelightcore:corn_flour',
-        '2x createdelightcore:corn_flour',
-      ],
+      ['2x createdelightcore:corn_flour', '2x createdelightcore:corn_flour'],
       'culturaldelights:corn_kernels'
     )
     .id('createdelightcore:milling/corn_flour');
@@ -116,7 +113,9 @@ ServerEvents.recipes((e) => {
     .shapeless('corn_delight:tortilla_raw', 'culturaldelights:corn_dough')
     .id('createdelightcore:crafting/tortilla_raw');
   e.recipes.farmersdelight
-    .cooking('meals', ['corn_delight:cornbread', '#c:vegetables', '#c:sausage', 'farmersdelight:onion'],
+    .cooking(
+      'meals',
+      ['corn_delight:cornbread', '#c:vegetables', '#c:sausage', 'farmersdelight:onion'],
       'corn_delight:cornbread_stuffing',
       1.0,
       200,

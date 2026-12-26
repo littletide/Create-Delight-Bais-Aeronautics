@@ -226,6 +226,7 @@
 		}
 		{
 			dependencies: ["588F6A55189D0FA8"]
+			icon: "the_bumblezone:essence_raging"
 			id: "3C2F7E48D064D706"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -286,7 +287,7 @@
 			}]
 			tasks: [{
 				id: "6059A82A861EF9CE"
-				item: { count: 1, id: "the_bumblezone:bee_cannon" }
+				item: { components: { "the_bumblezone:bee_cannon_data": { BeesStored: [ ], Damage: 0 } }, count: 1, id: "the_bumblezone:bee_cannon" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -477,6 +478,7 @@
 		}
 		{
 			dependencies: ["588F6A55189D0FA8"]
+			icon: "the_bumblezone:flower_headwear"
 			id: "6B51D7ED18958653"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

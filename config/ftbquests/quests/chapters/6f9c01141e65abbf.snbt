@@ -116,7 +116,7 @@
 				}
 				{
 					id: "6E3832444F243354"
-					item: { components: { "ftbquests:missing_item": "immersiveengineering:potion_bucket" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "immersiveengineering:potion_bucket" }
 					type: "item"
 				}
 			]
@@ -161,7 +161,7 @@
 				}
 				{
 					id: "307EFC8D526B22FD"
-					item: { components: { "ftbquests:missing_item": "immersiveengineering:potion_bucket" }, count: 1, id: "ftbquests:missing_item" }
+					item: { count: 1, id: "immersiveengineering:potion_bucket" }
 					type: "item"
 				}
 			]
