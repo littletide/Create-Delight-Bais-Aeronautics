@@ -13,4 +13,5 @@
 		{ id: "7F6D61C4AF048224", item: { count: 1, id: "youkaishomecoming:full_moons_eve" } }
 		{ id: "037E1CE169FEA750", item: { count: 1, id: "youkaishomecoming:sparrow_sake" } }
 	]
+	use_title: true
 }

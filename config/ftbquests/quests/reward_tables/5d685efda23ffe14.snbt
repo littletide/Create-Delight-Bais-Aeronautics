@@ -85,4 +85,5 @@
 		{ id: "018D20AB108C00A9", item: { count: 1, id: "create:millstone" } }
 		{ id: "433B22454C27FBB1", item: { count: 1, id: "create_pattern_schematics:empty_pattern_schematic" } }
 	]
+	use_title: true
 }

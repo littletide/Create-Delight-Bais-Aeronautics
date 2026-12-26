@@ -141,4 +141,5 @@
 		{ id: "69814B5F793A2FE1", item: { count: 1, id: "farmersdelight:steak_and_potatoes" } }
 		{ id: "395465AE175B99F5", item: { count: 1, id: "farmersdelight:vegetable_noodles" } }
 	]
+	use_title: true
 }

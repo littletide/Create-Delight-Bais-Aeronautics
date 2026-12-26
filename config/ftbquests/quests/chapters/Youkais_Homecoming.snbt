@@ -995,6 +995,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "5E47D43262E2DC7B"
+				table_id: 5077918012354645869L
 				type: "random"
 			}]
 			shape: "square"
@@ -1265,6 +1266,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "54F236AADC2C2968"
+					table_id: 8375300527209900268L
 					type: "random"
 				}
 				{
@@ -1714,6 +1716,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "655DE7FE7A8D6EEF"
+					table_id: 8375300527209900268L
 					type: "all_table"
 				}
 				{

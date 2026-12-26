@@ -70,4 +70,5 @@
 		}
 		{ id: "3F35A17E08E996F7", item: { count: 1, id: "create:steam_engine" } }
 	]
+	use_title: true
 }

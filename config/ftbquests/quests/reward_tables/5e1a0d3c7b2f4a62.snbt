@@ -1,0 +1,53 @@
+{
+	id: "5E1A0D3C7B2F4A62"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{
+			id: "68C4873DCF265E9C"
+			item: { count: 2, id: "create:andesite_alloy" }
+			weight: 10.0f
+		}
+		{
+			id: "13B1F8F0C630D420"
+			item: { count: 2, id: "create:zinc_ingot" }
+			weight: 10.0f
+		}
+		{
+			id: "A082693B74EF77AE"
+			item: { count: 1, id: "create:brass_ingot" }
+			weight: 8.0f
+		}
+		{
+			id: "32EFF01C78ECB9CE"
+			item: { count: 1, id: "create:iron_sheet" }
+			weight: 8.0f
+		}
+		{
+			id: "11FE52B9093BCE4F"
+			item: { count: 1, id: "create:golden_sheet" }
+			weight: 5.0f
+		}
+		{
+			id: "64D974D4F1064D66"
+			item: { count: 2, id: "minecraft:iron_ingot" }
+			weight: 10.0f
+		}
+		{
+			id: "38370545265ED882"
+			item: { count: 2, id: "minecraft:copper_ingot" }
+			weight: 10.0f
+		}
+		{
+			id: "699DF2D4091EF5E0"
+			item: { count: 4, id: "minecraft:gold_nugget" }
+			weight: 8.0f
+		}
+		{
+			id: "B0B3DA8712FB1659"
+			item: { count: 4, id: "minecraft:glass" }
+			weight: 8.0f
+		}
+	]
+	use_title: true
+}

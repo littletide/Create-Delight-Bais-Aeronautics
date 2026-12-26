@@ -21,11 +21,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "18902446D2103CAD"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "457D2F37AAFCF801"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
@@ -59,11 +61,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "712A4CB3C50EDE2B"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "70822031349ABAAB"
+					table_id: 6780746742375598693L
 					type: "random"
 				}
 				{
@@ -103,6 +107,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "525BC7EC90640466"
+					table_id: 6780746742375598693L
 					type: "random"
 				}
 				{
@@ -136,11 +141,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "4D9D676827338224"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "122E444C0CCAB2DC"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
@@ -173,11 +180,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "23311C4238B4CB8D"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "51BBC977CF1966AF"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
@@ -210,6 +219,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7B8EF05F45D4DF66"
+					table_id: 6780746742375598693L
 					type: "random"
 				}
 				{
@@ -242,11 +252,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "0FCE34446495FB45"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "77B169631EE8C709"
+					table_id: 6780746742375598693L
 					type: "random"
 				}
 				{
@@ -279,11 +291,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "5BDB338E70991900"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3B5903D4E32BE9A4"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
@@ -316,11 +330,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "0495B4E812237E6F"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4568BFA0FFB7B57C"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
@@ -360,11 +376,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "50A9F13F4B6747C3"
+					table_id: 6780746742375598693L
 					type: "loot"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "36E0BDEE70315D23"
+					table_id: 6780746742375598693L
 					type: "random"
 				}
 				{

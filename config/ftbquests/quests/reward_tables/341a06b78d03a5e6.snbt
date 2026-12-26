@@ -39,4 +39,5 @@
 		{ id: "60632CE5A9F87D9C", item: { count: 1, id: "quark:seed_pouch" } }
 		{ id: "7E09D69016EA9F32", item: { count: 1, id: "supplementaries:flax_seeds" } }
 	]
+	use_title: true
 }

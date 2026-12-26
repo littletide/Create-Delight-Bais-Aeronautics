@@ -59,4 +59,5 @@
 			type: "command"
 		}
 	]
+	use_title: true
 }

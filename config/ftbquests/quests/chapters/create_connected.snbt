@@ -125,6 +125,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3677E2277D16C7BA"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -157,6 +158,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4616BC5F1D6C81D6"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -251,6 +253,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2A7CE29829E79A32"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -283,6 +286,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "46AB0A5F0BA65BD7"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -315,6 +319,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "72C8A3D9078D5EE7"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -350,6 +355,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3B41ABE6254D14BB"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -382,6 +388,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7FBFD97BA0133384"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -414,6 +421,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "79BB48203221B204"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -446,6 +454,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "050A15B33DDA8445"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -478,6 +487,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6A7CC0E7E7268B83"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -510,6 +520,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3D7FCED0BA57B92B"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -545,6 +556,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4AA996721E81221B"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -613,6 +625,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7367CB8DFBA774FE"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -645,6 +658,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0270DCBCC2096059"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -677,6 +691,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "214A824FAB85EB1D"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -709,6 +724,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3F96F2D346AD2ED3"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -744,6 +760,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2E56C020EBACC4FD"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -779,6 +796,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5447CD5D9B8CA396"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -821,6 +839,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "76443144AFA76C15"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -860,6 +879,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0CEBF2F16B8842A1"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -892,6 +912,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0801E0F505519B30"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{
@@ -924,6 +945,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "48A64FB1926878F4"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -956,6 +978,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "336522D56B35E319"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -988,6 +1011,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "064ED60E7973DE1C"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -1020,6 +1044,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "440AC4DDEBA49CDE"
+					table_id: 6780746742375598692L
 					type: "loot"
 				}
 				{
@@ -1052,6 +1077,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5B92858C77A273D6"
+					table_id: 6780746742375598692L
 					type: "random"
 				}
 				{

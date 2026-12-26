@@ -19,4 +19,5 @@
 		{ id: "2FEFE7425933B671", item: { count: 1, id: "tetra:pristine_amethyst" } }
 		{ id: "1A645698C6F58354", item: { count: 1, id: "minecraft:ender_pearl" } }
 	]
+	use_title: true
 }

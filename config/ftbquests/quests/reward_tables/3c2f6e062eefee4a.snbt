@@ -7,4 +7,5 @@
 		{ id: "33C8630A78B2F7D1", item: { count: 1, id: "fluidlogistics:empty_fluid_schematic" } }
 	]
 	tags: ["1"]
+	use_title: true
 }

@@ -77,4 +77,5 @@
 			weight: 0.2f
 		}
 	]
+	use_title: true
 }

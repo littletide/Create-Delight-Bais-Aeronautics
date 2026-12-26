@@ -31,6 +31,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "70D737241E05B7F4"
+				table_id: 6780746742375598691L
 				type: "loot"
 			}]
 			shape: "gear"
@@ -49,6 +50,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "3885C44FEDD5C701"
+				table_id: 6780746742375598691L
 				type: "loot"
 			}]
 			tasks: [{
@@ -66,6 +68,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "198BE4EE9B04FCDD"
+				table_id: 6780746742375598691L
 				type: "loot"
 			}]
 			tasks: [{

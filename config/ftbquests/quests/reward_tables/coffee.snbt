@@ -34,4 +34,5 @@
 		{ id: "1E5DAB68491676DD", item: { count: 1, id: "youkaishomecoming:macchiato" } }
 		{ id: "4D0A755A406D77B4", item: { count: 1, id: "youkaishomecoming:mocha" } }
 	]
+	use_title: true
 }

@@ -1,0 +1,56 @@
+{
+	id: "28FED68B293AAC2F"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{
+			id: "E117A484C4A64DE0"
+			item: { components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "C160E56AA258F768"
+			item: { components: { "gateways:gateway": "createdelightcore:dream_no_more" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "666FB99E967D5D89"
+			item: { components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "EAF29B29079F4577"
+			item: { components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "48429FB7537B2513"
+			item: { components: { "gateways:gateway": "createdelightcore:oath_of_fierce_blade_ouel" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "AC7874998D191960"
+			item: { components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "ECB019002FA57B52"
+			item: { components: { "gateways:gateway": "createdelightcore:shattered_past" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "989AD92EDE63E91F"
+			item: { components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "1C61DA744015CFAF"
+			item: { components: { "gateways:gateway": "createdelightcore:the_ancient_end" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "5962E57C3D75038C"
+			item: { components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "AA98E2A582E40A61"
+			item: { components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "F3159BED77F2ACBB"
+			item: { components: { "gateways:gateway": "createdelightcore:wind_mist_and_thunder_strike" }, count: 1, id: "gateways:gate_pearl" }
+		}
+	]
+	use_title: true
+}

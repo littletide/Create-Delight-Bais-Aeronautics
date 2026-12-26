@@ -15,4 +15,5 @@
 		{ id: "16DA82F50AD58259", item: { count: 1, id: "vinery:chorus_wine" } }
 		{ id: "2218FF1DD0F21574", item: { count: 1, id: "vinery:aegis_wine" } }
 	]
+	use_title: true
 }

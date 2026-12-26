@@ -22,6 +22,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "4A2E899F05046D94"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			size: 1.5d
@@ -42,6 +43,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "50FEC657E3D7C1E8"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			shape: "square"
@@ -62,6 +64,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "41B722EEA4830F96"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			size: 1.5d
@@ -178,11 +181,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "73DE09174A0E4C7C"
+					table_id: 367842927525151968L
 					type: "random"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "1EA803F622F9B7F4"
+					table_id: 367842927525151968L
 					type: "random"
 				}
 			]
@@ -201,6 +206,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "0C507653D2AE76DA"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			tasks: [{
@@ -218,6 +224,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "4D76A189AF4272FD"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			tasks: [{
@@ -235,6 +242,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "2EF814E4CC6FC22A"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			tasks: [{
@@ -253,6 +261,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0D16F50CB66BC58E"
+					table_id: 367842927525151968L
 					type: "random"
 				}
 				{
@@ -280,6 +289,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5D59181AE064F154"
+					table_id: 367842927525151968L
 					type: "random"
 				}
 				{
@@ -307,6 +317,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3F276E74157CECAD"
+					table_id: 367842927525151968L
 					type: "random"
 				}
 				{

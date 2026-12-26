@@ -2958,11 +2958,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "4C8D1BEE40369E42"
+					table_id: 5347970608351672481L
 					type: "choice"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E4016BA9521933C"
+					table_id: 5347970608351672481L
 					type: "choice"
 				}
 				{

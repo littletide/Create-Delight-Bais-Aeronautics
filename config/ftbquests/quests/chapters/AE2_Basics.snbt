@@ -460,6 +460,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "3530B9CDE8C65570"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			tasks: [{
@@ -477,6 +478,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "0DBD923B30E5C108"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			tasks: [{
@@ -898,6 +900,7 @@
 			rewards: [{
 				exclude_from_claim_all: true
 				id: "7A02CED65D0EB709"
+				table_id: 367842927525151968L
 				type: "random"
 			}]
 			shape: "square"

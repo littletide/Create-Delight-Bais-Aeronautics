@@ -66,4 +66,5 @@
 		}
 		{ id: "603AA2E9262BACE4", item: { count: 1, id: "ends_delight:grilled_shulker" } }
 	]
+	use_title: true
 }

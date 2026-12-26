@@ -12,4 +12,5 @@
 		{ id: "4CFA4825E5E5C998", item: { count: 1, id: "createcafe:apple_milk_tea" } }
 		{ id: "61D1843DB8F87716", item: { count: 1, id: "createcafe:strawberry_milk_tea" } }
 	]
+	use_title: true
 }

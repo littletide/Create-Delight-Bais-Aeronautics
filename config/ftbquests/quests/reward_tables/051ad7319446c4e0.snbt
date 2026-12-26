@@ -13,4 +13,5 @@
 		{ id: "331D1A367430F426", item: { count: 1, id: "megacells:accumulation_processor" } }
 		{ id: "6122E9A070418557", item: { count: 1, id: "megacells:printed_accumulation_processor" } }
 	]
+	use_title: true
 }

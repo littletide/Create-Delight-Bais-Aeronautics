@@ -36,4 +36,5 @@
 			}
 		}
 	]
+	use_title: true
 }

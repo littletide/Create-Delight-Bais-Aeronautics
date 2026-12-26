@@ -8,4 +8,5 @@
 		{ id: "1664E035BC7D4D82", item: { count: 1, id: "farmersrespite:black_tea" } }
 		{ id: "526FD3BD7A2247C8", item: { count: 1, id: "youkaishomecoming:white_tea" } }
 	]
+	use_title: true
 }

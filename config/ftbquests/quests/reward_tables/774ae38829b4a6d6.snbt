@@ -33,4 +33,5 @@
 			}
 		}
 	]
+	use_title: true
 }

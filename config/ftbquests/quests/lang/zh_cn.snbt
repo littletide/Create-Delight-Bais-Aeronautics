@@ -2033,7 +2033,7 @@
 	]
 	quest.166E91F5D0498A1C.quest_subtitle: "§8安山合金系列 · 初代工业外壳"
 	quest.166E91F5D0498A1C.title: "§b§l安山合金 · 舱壁板"
-	quest.168836201ED24533.quest_subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
+	quest.168836201ED24533.quest_subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": true, \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
 	quest.168836201ED24533.title: "枪械制作！"
 	quest.168963EBE8235BEA.quest_desc: [
 		"&e用途：短靴鞋面。"
@@ -4000,7 +4000,7 @@
 	]
 	quest.2AF48889E54C8B3F.quest_subtitle: "§d强制目标系统全面崩溃"
 	quest.2AF48889E54C8B3F.title: "§d系统崩溃"
-	quest.2B0BD06F1DA084FF.quest_subtitle: "{ \"text\": \"进入 仓储如此简单章节\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"34EC8C9716956C8E\"} }"
+	quest.2B0BD06F1DA084FF.quest_subtitle: "{ \"text\": \"进入 仓储如此简单章节\", \"underlined\": true, \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"34EC8C9716956C8E\"} }"
 	quest.2B0BD06F1DA084FF.title: "也许我能够搭建更复杂的仓库？"
 	quest.2B1610516DEADDB3.quest_desc: [
 		"&e用途：汇总“纯白”槽位的当前可用模块。"
@@ -6142,7 +6142,7 @@
 	quest.40C3CA64ACD3B189.quest_desc: ["         一场突如其来的磁暴灾难席卷了这片维度，扭曲的磁场形成了一个危险的试炼场——“磁暴领域”。这里，强大的磁力乱流肆虐，金属物体悬浮翻滚，电磁脉冲不断干扰我们的行动。唯有真正的冒险者，才能穿越这片混沌，稳定这场试炼的核心。用你的智慧，防止他们利用磁力增强力量，这是胜利的关键！（推荐在没有太多强磁力方块的区域战斗，防止磁暴机兵直接铠↑甲↓合↑体↑）"]
 	quest.40C3CA64ACD3B189.quest_subtitle: "要么驾驭磁暴，要么被它吞噬！（这明明是高达吧......）"
 	quest.40C3CA64ACD3B189.title: "磁暴领域"
-	quest.40CED76D0007BA90.quest_desc: ["[ \"暂时还做不了，需要先\", { \"text\": \"炼出钢\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A9275459C333CF8\" } }, \"哦。\" ]"]
+	quest.40CED76D0007BA90.quest_desc: ["[ \"暂时还做不了，需要先\", { \"text\": \"炼出钢\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A9275459C333CF8\" } }, \"哦。\" ]"]
 	quest.40CED76D0007BA90.quest_subtitle: "更省空间的蒸汽引擎"
 	quest.40D0657E9DDB5663.quest_subtitle: "激光激发！"
 	quest.40DE31F53D2C424C.quest_subtitle: "真的，列车系统是整个机械动力里面&e最美最浪漫&r的系统了&e(✧◡✧)"
@@ -6471,7 +6471,7 @@
 		""
 		"可以使用糖渍圆石或糖渍石头进行修理"
 	]
-	quest.44751C952966AE58.quest_subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
+	quest.44751C952966AE58.quest_subtitle: "{ \"text\": \"打枪biubiu！\", \"underlined\": true, \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"168836201ED24533\" } }"
 	quest.44751C952966AE58.title: "枪械制作！"
 	quest.44843C213D06BCDF.quest_subtitle: "没啥特殊的,没烤糊都能吃"
 	quest.4492593A688BA447.quest_subtitle: "用于制作弹簧"
@@ -7425,7 +7425,7 @@
 	quest.4E91F3B0C9186CF4.quest_subtitle: "发光浆果生成于&e繁茂洞穴&r中"
 	quest.4EA5D70C56931162.quest_desc: ["        本章节试炼难度较低，推荐获得成型的太空时期前的装备后再挑战，例如下界合金装备等。"]
 	quest.4EA5D70C56931162.title: "提醒"
-	quest.4EC043194AF40AC4.quest_desc: ["{ \"text\": \"点此查看存储元件的具体合成方式\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2CAE49FE48790F23\" } }"]
+	quest.4EC043194AF40AC4.quest_desc: ["{ \"text\": \"点此查看存储元件的具体合成方式\", \"underlined\": true, \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2CAE49FE48790F23\" } }"]
 	quest.4EC043194AF40AC4.quest_subtitle: "其实我更习惯叫磁盘"
 	quest.4EC043194AF40AC4.title: "各类存储元件"
 	quest.4ED30BB3B015BE83.quest_subtitle: "压缩抽屉的两类的版本"
@@ -11003,7 +11003,7 @@
 	]
 	quest.776CD960DD534AE1.quest_subtitle: "让部件更锋利"
 	quest.776CD960DD534AE1.title: "打磨"
-	quest.7777519D3A23C2C7.quest_desc: ["{ \"text\": \"点此查看元件外壳的具体合成方式\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2CAE49FE48790F23\" } }"]
+	quest.7777519D3A23C2C7.quest_desc: ["{ \"text\": \"点此查看元件外壳的具体合成方式\", \"underlined\": true, \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2CAE49FE48790F23\" } }"]
 	quest.7777519D3A23C2C7.title: "ME元件外壳"
 	quest.7793DF575058F689.quest_desc: [
 		"&e用途：钉形鞋底。"
@@ -13623,4 +13623,36 @@
 	quest.46D7C79A8B55AD5A.title: "凯门鳄"
 	quest.6D72CB6D7B41B593.title: "鲎虫"
 	quest.7195BC0A641C0540.title: "海熊"
+	reward_table.051AD7319446C4E0.title: "处理器"
+	reward_table.150802B9EFFFEDCA.title: "锻造大师奖励"
+	reward_table.18AC3290C255142F.title: "战斗补给"
+	reward_table.1CD4E0DD3154FC5C.title: "宝石"
+	reward_table.2AFC4E1002D1C32D.title: "妖怪们的归家基础茶饮"
+	reward_table.2CC3EC4FCDFB4E3E.title: "葡萄种子补给"
+	reward_table.2E496A964591D32D.title: "红葡萄种子"
+	reward_table.341A06B78D03A5E6.title: "种子"
+	reward_table.3C9B3FC1B9184FBC.title: "白葡萄种子"
+	reward_table.3CFA242B030A509B.title: "妖怪们的归家 无法召唤的生物"
+	reward_table.52F54D2F62F1CE5E.title: "妖怪们的归家作物要求土壤"
+	reward_table.5597BC3AB4EED459.title: "酒饮补给"
+	reward_table.65186445C11E1F21.title: "妖怪们的归家酒饮"
+	reward_table.66579587DC87FAA2.title: "茶叶"
+	reward_table.68C0C21E2EE6FB93.title: "药水福袋！"
+	reward_table.727701800F2CDE21.title: "果莱姆"
+	reward_table.774AE38829B4A6D6.title: "杂项补给"
+	reward_table.778E7B910C4FCFF7.title: "硬币"
+	reward_table.7C7F5EC61AC97C50.title: "远古恶意"
+	reward_table.743B0B748B7CE8EC.title: "COFFEE"
+	reward_table.467863873CF4CF6D.title: "刀具奖励"
+	reward_table.07353B900F4DA13F.title: "TEA"
+	reward_table.4A37CEEEFC07F8A1.title: "福袋"
+	reward_table.3C245C81C249772B.title: "裂隙提取"
+	reward_table.2538494FC6E89C28.title: "深度提取"
+	reward_table.28FED68B293AAC2F.title: "定向提取"
+	reward_table.5E1A0D3C7B2F4A61.title: "室内装饰补给"
+	reward_table.5E1A0D3C7B2F4A62.title: "装饰建材补给"
+	reward_table.5E1A0D3C7B2F4A63.title: "航空零件补给"
+	reward_table.5E1A0D3C7B2F4A64.title: "连接机构补给"
+	reward_table.5E1A0D3C7B2F4A65.title: "附魔工业补给"
+	reward_table.5E1A0D3C7B2F4A66.title: "推进器补给"
 }

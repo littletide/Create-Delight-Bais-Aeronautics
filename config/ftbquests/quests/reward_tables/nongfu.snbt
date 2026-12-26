@@ -103,4 +103,5 @@
 			weight: 0.01f
 		}
 	]
+	use_title: true
 }

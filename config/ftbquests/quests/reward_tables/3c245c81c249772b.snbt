@@ -1,0 +1,120 @@
+{
+	id: "3C245C81C249772B"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{
+			id: "EAB1AE57E41E4CEB"
+			item: { components: { "gateways:gateway": "gateways:basic/slime" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 2.0f
+		}
+		{
+			id: "916E58BFC89A075B"
+			item: { components: { "gateways:gateway": "gateways:basic/enderman" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 2.0f
+		}
+		{
+			id: "CED29EBFE9EC388B"
+			item: { components: { "gateways:gateway": "gateways:basic/blaze" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 2.0f
+		}
+		{
+			id: "8E5F8F6B31A97D74"
+			item: { components: { "gateways:gateway": "createdelightcore:ghast_trial" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 2.0f
+		}
+		{
+			id: "1B01B2D2D1997FF6"
+			item: { components: { "gateways:gateway": "gateways:overworldian_nights" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "5EA2787CF89D221A"
+			item: { components: { "gateways:gateway": "gateways:emerald_grove" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "EF8F3F06F42D514F"
+			item: { components: { "gateways:gateway": "gateways:endless/blaze" }, count: 1, id: "gateways:gate_pearl" }
+		}
+		{
+			id: "7886AED91585CAB3"
+			item: { components: { "gateways:gateway": "createdelightcore:ice_dragon" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "D190882A2B9F3054"
+			item: { components: { "gateways:gateway": "createdelightcore:lightning_dragon" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "E3188AC53CF8943A"
+			item: { components: { "gateways:gateway": "createdelightcore:fire_dragon_eyes" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "F85A49427EC239DE"
+			item: { components: { "gateways:gateway": "gateways:hellish_fortress" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "755B9153F1790EA1"
+			item: { components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "4E3F29DA88CBA295"
+			item: { components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "6B892C905C0C4BCC"
+			item: { components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.1f
+		}
+		{
+			id: "7A4D7141E90909A0"
+			item: { components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.1f
+		}
+		{
+			id: "D6DD54EE98DE1297"
+			item: { components: { "gateways:gateway": "createdelightcore:dream_no_more" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.1f
+		}
+		{
+			id: "3734C586C6D77758"
+			item: { components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "A9DC92856D992CBC"
+			item: { components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "A63B4F399A46A994"
+			item: { components: { "gateways:gateway": "createdelightcore:shattered_past" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.2f
+		}
+		{
+			id: "348B4601A3E70142"
+			item: { components: { "gateways:gateway": "createdelightcore:oath_of_fierce_blade_ouel" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.2f
+		}
+		{
+			id: "64AD24EC56BFBED5"
+			item: { components: { "gateways:gateway": "createdelightcore:wind_mist_and_thunder_strike" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.2f
+		}
+		{
+			id: "B90BC2626E20A757"
+			item: { components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+		{
+			id: "43717C3A54E8BB08"
+			item: { components: { "gateways:gateway": "createdelightcore:the_ancient_end" }, count: 1, id: "gateways:gate_pearl" }
+			weight: 0.5f
+		}
+	]
+	use_title: true
+}

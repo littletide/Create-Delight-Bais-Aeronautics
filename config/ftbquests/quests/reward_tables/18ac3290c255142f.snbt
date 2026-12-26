@@ -40,4 +40,5 @@
 			random_bonus: 8
 		}
 	]
+	use_title: true
 }
