@@ -118,10 +118,10 @@ const cdKnownTags = new Set([
   'ae2:quartz_wrench',
   'ae2:smart_cable',
   'ae2:smart_dense_cable',
-  'alexscavesup:sweet_berries',
+  'alexscaves:sweet_berries',
   'alexsdelight:cooked_bunfungus',
   'alexsdelight:cooked_kangaroo',
-  'alexsmobsup:shoebill_foodstuffs',
+  'alexsmobs:shoebill_foodstuffs',
   'brewinandchewin:raw_meats',
   'butchercraft:big_carcass',
   'c:ash',
@@ -392,13 +392,31 @@ function cd_fluid_ok(x) {
 }
 function cd_stack_ok(x) {
   try {
-    // Item.of(缺失id) 会先打一条 ERROR 再抛异常，日志里照样算错误；
-    // 有 itemExists 就先用它做无日志判断。
-    const sStackId = String(x).replace(/^\d+x\s+/, '');
-    if (typeof global.itemExists === 'function') return global.itemExists(sStackId);
-    return Item.of(sStackId).isEmpty() === false;
+    if (x == null) return false;
+    // Ingredient/ItemStack 等对象形态直接视为有效（符号化对象），不要转成字符串查注册表。
+    if (typeof x !== 'string') return true;
+    var sStackId = String(x)
+      .replace(/^\d+x?\s+/, '')
+      .trim();
+    if (!sStackId) return false;
+    if (sStackId.charAt(0) === '#') return cd_tag_ok(sStackId);
+    // 直接查注册表（类在本脚本上下文加载）；避免依赖 startup 闭包里的 global.itemExists。
+    var rlClass = Java.loadClass('net.minecraft.resources.ResourceLocation');
+    var rl = rlClass.tryParse(sStackId);
+    if (rl == null) return false;
+    return Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM.containsKey(rl);
   } catch (e) {
-    return false;
+    try {
+      return (
+        Item.of(
+          String(x)
+            .replace(/^\d+x?\s+/, '')
+            .trim()
+        ).isEmpty() === false
+      );
+    } catch (e2) {
+      return false;
+    }
   }
 }
 // create:sequenced_assembly 的每一步必须是「真 recipe 对象」或能被 KubeJS 正确反序列化的 json。
@@ -467,13 +485,17 @@ function cd_deploy(result, items) {
           ' | 缺失: ' +
           list.filter((x, i) => conv[i] == null).join(', ')
       );
-    } catch (e) {}
+    } catch (e) {
+      /* 仅日志格式化失败，不影响后续退化逻辑，属预期忽略 */
+    }
     let anchor = cd_step_ing(list[0]);
     if (anchor == null) anchor = result;
     if (cdCreateRecipes && cdCreateRecipes.pressing) {
       try {
         return cdCreateRecipes.pressing(anchor, anchor);
-      } catch (e) {}
+      } catch (e) {
+        /* 生成器失败时回退到等价的手写 JSON 压制配方，属预期回退 */
+      }
     }
     return {
       type: 'create:pressing',
@@ -612,7 +634,9 @@ function cd_cutting_result(o) {
     }
     if (o && typeof o.getChance === 'function') ch = o.getChance();
     else if (o && typeof o.chance === 'number') ch = o.chance;
-  } catch (e) {}
+  } catch (e) {
+    /* 非对象/无 id 字段：属预期回退到下方 String(o) 解析 */
+  }
   if (id == null) {
     var strO = String(o);
     var mO = strO.match(/^(\d+)x\s+(.+)$/);

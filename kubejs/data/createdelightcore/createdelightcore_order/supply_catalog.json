@@ -17,7 +17,7 @@
 
   "the_bumblezone:honey_crystal_shards": { "race": "elven", "count": 32, "tickets": 1, "money": 80, "days": 1 },
   "the_bumblezone:royal_jelly_bottle": { "race": "elven", "count": 4, "tickets": 1, "money": 140, "days": 1 },
-  "alexscavesup:radiant_essence": { "race": "elven", "count": 4, "tickets": 2, "money": 220, "days": 2 },
+  "alexscaves:radiant_essence": { "race": "elven", "count": 4, "tickets": 2, "money": 220, "days": 2 },
 
   "cataclysm:koboleton_bone": { "race": "monster", "count": 16, "tickets": 1, "money": 100, "days": 1 },
   "cataclysm:crystallized_coral_fragments": { "race": "monster", "count": 16, "tickets": 1, "money": 120, "days": 1 },

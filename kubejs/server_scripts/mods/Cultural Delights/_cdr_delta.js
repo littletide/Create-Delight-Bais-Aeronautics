@@ -72,7 +72,7 @@ ServerEvents.recipes((event) => {
         'minecraft:dried_kelp',
         'createdelightcore:empty_riceball',
         'createdelightcore:empty_riceball',
-        '#alexscavesup:sweet_berries',
+        '#alexscaves:sweet_berries',
         '#c:foods/raw_salmon',
       ])
       .id('culturaldelights:rice_ball');

@@ -1,9 +1,9 @@
 name = "Collector's Reap"
-filename = "collectorsreap-1.21.1-1.5.5.jar"
+filename = "collectorsreap-1.21.1-1.5.20.jar"
 side = "both"
 
 [download]
 url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/collectorsreap-1.21.1-1.5.5.jar"
 hash-format = "sha256"
-hash = "14161565b25ab57453945f5df904bdfdac14ea79f6af72807e7f2c279ea12fd0"
+hash = "349626b8f5065142948c3944821e5d9f35936e386248385fe9a9c385b3b91de6"
 mode = "url"

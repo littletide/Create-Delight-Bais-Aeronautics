@@ -284,5 +284,106 @@ if (global.hasMod('quality_food')) {
         'createdelightcore:quality_harvest_calibrator_tier_3',
       ])
     );
+
+    // ---- [四期 A5-2] 旧版 CDR Quality Food/tags.js 对齐合并（createdelight: → createdelightcore:，带存在性守卫） ----
+    const mergedChocolateMolds = existingItems([
+      'ratatouille:chocolate_mold_filled',
+      'ratatouille:chocolate_mold_solid',
+      'createdelightcore:black_chocolate_mold_filled',
+      'createdelightcore:black_chocolate_mold_solid',
+      'createdelightcore:white_chocolate_mold_filled',
+      'createdelightcore:white_chocolate_mold_solid',
+      'createdelightcore:ruby_chocolate_mold_filled',
+      'createdelightcore:ruby_chocolate_mold_solid',
+      'bakeries:pizza_flatbread',
+      'bakeries:egg_tart_shell',
+      'bakeries:raw_egg_tart',
+      'createdelightcore:raw_pie_crust',
+    ]);
+    event.add('quality_food:material_whitelist', mergedChocolateMolds);
+
+    // 旧版用 Ingredient.of(["@alexscaves", "@createdelightcore"]) 收集的冰淇淋球
+    const BuiltInRegistriesItem = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
+    const iceCreamScoops = [];
+    BuiltInRegistriesItem.ITEM.keySet().forEach((key) => {
+      const id = String(key);
+      const ns = id.split(':')[0];
+      if ((ns === 'alexscaves' || ns === 'createdelightcore') && id.endsWith('_ice_cream_scoop')) {
+        iceCreamScoops.push(id);
+      }
+    });
+    event.add('quality_food:material_whitelist', iceCreamScoops);
+
+    // 酒水物品也可作为品质原料（旧版行为）
+    if (global.CDAlcoholDrinks) {
+      event.add(
+        'quality_food:material_whitelist',
+        global.CDAlcoholDrinks.map((drink) => drink.item).filter((id) => Item.exists(id))
+      );
+    }
+
+    // 旧版原料来源列表（生命物质来源）
+    event.add(
+      'createdelightcore:life_matter_sources',
+      existingItems([
+        'minecraft:wheat',
+        'minecraft:carrot',
+        'minecraft:potato',
+        'minecraft:beetroot',
+        'minecraft:sugar_cane',
+        'minecraft:cocoa_beans',
+        'minecraft:sweet_berries',
+        'minecraft:apple',
+        'minecraft:brown_mushroom',
+        'minecraft:red_mushroom',
+        'minecraft:crimson_fungus',
+        'minecraft:warped_fungus',
+        'farmersdelight:cabbage',
+        'farmersdelight:onion',
+        'farmersdelight:rice',
+        'farmersdelight:tomato',
+        'farmersdelight:brown_mushroom_colony',
+        'farmersdelight:red_mushroom_colony',
+        'mynethersdelight:crimson_fungus_colony',
+        'mynethersdelight:warped_fungus_colony',
+        'mynethersdelight:bullet_pepper',
+        'culturaldelights:corn_cob',
+        'neapolitan:banana',
+        'neapolitan:mint_leaves',
+        'neapolitan:vanilla_pods',
+        'neapolitan:strawberries',
+        'neapolitan:white_strawberries',
+        'fruitsdelight:bayberry',
+        'fruitsdelight:blueberry',
+        'fruitsdelight:cranberry',
+        'fruitsdelight:durian',
+        'fruitsdelight:fig',
+        'fruitsdelight:hawberry',
+        'fruitsdelight:kiwi',
+        'fruitsdelight:lemon',
+        'fruitsdelight:lychee',
+        'fruitsdelight:mango',
+        'fruitsdelight:mangosteen',
+        'fruitsdelight:orange',
+        'fruitsdelight:peach',
+        'fruitsdelight:pear',
+        'fruitsdelight:persimmon',
+        'collectorsreap:pomegranate',
+        'collectorsreap:lime',
+        'collectorsreap:portobello',
+        'collectorsreap:portobello_colony',
+        'trailandtales_delight:pitcher_plant',
+        'trailandtales_delight:lantern_fruit',
+        'youkaishomecoming:mandrake_root',
+        'youkaishomecoming:pods',
+        'youkaishomecoming:udumbara_flower',
+        'createcafe:coffee_fruit',
+        'vintagedelight:cucumber',
+        'minersdelight:cave_carrot',
+        'cosmopolitan:arbutus_berries',
+        'cosmopolitan:wildberry',
+        'youkaishomecoming:soybean',
+      ])
+    );
   });
 }

@@ -163,7 +163,7 @@ if (global.hasAllMods(['create_bic_bit', 'create', 'createdelightcore'])) {
     ].forEach((recipe) => filling(recipe[0], recipe[1], recipe[2], 'create_bic_bit:ketchup'));
 
     event.recipes.create
-      .mixing(Fluid.of('create_bic_bit:curdled_milk', 1000), [
+      .mixing(Fluid.of('brewinandchewin:flaxen_cheese', 1000), [
         Fluid.of('createdelightcore:vinegar', 250),
         Fluid.of('minecraft:milk', 1000),
         'createdelightcore:dry_yeast',
@@ -172,7 +172,7 @@ if (global.hasAllMods(['create_bic_bit', 'create', 'createdelightcore'])) {
       .id(id('mixing/curdled_milk'));
 
     event.recipes.create
-      .compacting('vintagedelight:cheese_curds', Fluid.of('create_bic_bit:curdled_milk', 250))
+      .compacting('vintagedelight:cheese_curds', Fluid.of('brewinandchewin:flaxen_cheese', 250))
       .id(id('compacting/cheese_curds'));
 
     if (global.hasAllMods(['bakeries', 'trailandtales_delight'])) {

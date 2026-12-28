@@ -354,8 +354,11 @@ if (global.hasMod('create')) {
     event
       .stonecutting(Item.of('create:industrial_iron_block', 6), 'createmetallurgy:steel_ingot')
       .id(id('stonecutting/industrial_iron_block_from_steel_ingot'));
+    event
+      .stonecutting(Item.of('create:weathered_iron_block', 6), 'createmetallurgy:steel_ingot')
+      .id(id('stonecutting/weathered_iron_block_from_steel_ingot'));
 
-    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore']).id(
+    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscaves:telecore']).id(
       id('deploying/precision_mechanism_from_telecore')
     );
 
@@ -412,7 +415,7 @@ if (global.hasMod('create')) {
     create
       .compacting('2x minecraft:sponge', [
         'minecraft:sponge',
-        '4x alexscavesup:ping_pong_sponge',
+        '4x alexscaves:ping_pong_sponge',
         Fluid.water(50),
       ])
       .heated()

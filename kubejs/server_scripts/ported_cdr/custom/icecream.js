@@ -1,22 +1,22 @@
 ServerEvents.recipes((e) => {
   const { create, kubejs } = e.recipes;
   remove_recipes_id(e, [
-    'alexscavesup:vanilla_ice_cream',
-    'alexscavesup:chocolate_ice_cream',
-    'alexscavesup:sweetberry_ice_cream',
+    'alexscaves:vanilla_ice_cream',
+    'alexscaves:chocolate_ice_cream',
+    'alexscaves:sweetberry_ice_cream',
   ]);
   function make_snowman_cooler_ice_cream(e, ingredient, outputFluidIcecream, icecreamscoop) {
     e.custom({
-        type: 'create:mixing',
-        heat_requirement: 'cooled',
-        ingredients: [
-          cd_item_in(ingredient),
-          cd_fluid_in('cosmopolitan:cream', 500),
-          cd_fluid_in('createdelightcore:base_syrup', 250),
-        ],
-        results: [cd_fluid_out(outputFluidIcecream, 750)],
-        processing_time: 200,
-      }).id(`createdelightcore:cooling_mixing/${outputFluidIcecream.split(':')[1]}`);
+      type: 'create:mixing',
+      heat_requirement: 'cooled',
+      ingredients: [
+        cd_item_in(ingredient),
+        cd_fluid_in('cosmopolitan:cream', 500),
+        cd_fluid_in('createdelightcore:base_syrup', 250),
+      ],
+      results: [cd_fluid_out(outputFluidIcecream, 750)],
+      processing_time: 200,
+    }).id(`createdelightcore:cooling_mixing/${outputFluidIcecream.split(':')[1]}`);
     e.recipes.create
       .mixing(icecreamscoop, Fluid.of(outputFluidIcecream, 250))
       .heatRequirement('frozen')
@@ -76,7 +76,6 @@ ServerEvents.recipes((e) => {
       .heated()
       .id(`createdelightcore:empty_mixing/${icecream.split(':')[1]}`);
     if (cd_fluid_ok(outputFluidMilkshake)) {
-
       e.recipes.createdelightcore
 
         .big_centrifugation()
@@ -89,8 +88,9 @@ ServerEvents.recipes((e) => {
 
         .duration(100)
 
-        .id(`createdelightcore:big_centrifugation/separation/${outputFluidMilkshake.split(':')[1]}`);
-
+        .id(
+          `createdelightcore:big_centrifugation/separation/${outputFluidMilkshake.split(':')[1]}`
+        );
     }
 
     create
@@ -108,14 +108,16 @@ ServerEvents.recipes((e) => {
       .shapeless(`4x ${icecreamscoop}`, [icecreamblock])
       .id(`createdelightcore:shapeless/${icecreamblock.split(':')[1]}`);
 
-    cd_deploy(icecream, ['minecraft:bowl', icecreamscoop])
-      .id(`createdelightcore:deploying/${icecream.split(':')[1]}`);
+    cd_deploy(icecream, ['minecraft:bowl', icecreamscoop]).id(
+      `createdelightcore:deploying/${icecream.split(':')[1]}`
+    );
     kubejs
       .shapeless(icecream, ['minecraft:bowl', icecreamscoop])
       .id(`createdelightcore:shapeless/${icecream.split(':')[1]}`);
 
-    cd_deploy(icecreamcone, ['cosmopolitan:wafer_cone', icecreamscoop])
-      .id(`createdelightcore:deploying/${icecreamcone.split(':')[1]}`);
+    cd_deploy(icecreamcone, ['cosmopolitan:wafer_cone', icecreamscoop]).id(
+      `createdelightcore:deploying/${icecreamcone.split(':')[1]}`
+    );
     e.recipes.kubejs
       .shapeless(icecreamcone, ['cosmopolitan:wafer_cone', icecreamscoop])
       .id(`createdelightcore:shapeless/${icecreamcone.split(':')[1]}_manual_only`);
@@ -131,8 +133,9 @@ ServerEvents.recipes((e) => {
     create
       .filling(milkshake, ['minecraft:glass_bottle', Fluid.of(outputFluidMilkshake, 250)])
       .id(`createdelightcore:filling/${milkshake.split(':')[1]}`);
-    cd_deploy(milkshake, ['farmersdelight:milk_bottle', icecreamscoop])
-      .id(`createdelightcore:deploying/${milkshake.split(':')[1]}_form_milk`);
+    cd_deploy(milkshake, ['farmersdelight:milk_bottle', icecreamscoop]).id(
+      `createdelightcore:deploying/${milkshake.split(':')[1]}_form_milk`
+    );
 
     e.recipes.kubejs
       .shaped(icecreamblock, ['AA', 'AA'], {
@@ -145,7 +148,7 @@ ServerEvents.recipes((e) => {
     '#c:bars/chocolate',
     'cosmopolitan:chocolate_ice_cream',
     'create_central_kitchen:chocolate_milkshake',
-    'alexscavesup:chocolate_ice_cream_scoop',
+    'alexscaves:chocolate_ice_cream_scoop',
     'neapolitan:chocolate_ice_cream',
     'neapolitan:chocolate_milkshake',
     'cosmopolitan:chocolate_ice_cream_cone',
@@ -169,7 +172,7 @@ ServerEvents.recipes((e) => {
     'neapolitan:dried_vanilla_pods',
     'cosmopolitan:vanilla_ice_cream',
     'create_central_kitchen:vanilla_milkshake',
-    'alexscavesup:vanilla_ice_cream_scoop',
+    'alexscaves:vanilla_ice_cream_scoop',
     'neapolitan:vanilla_ice_cream',
     'neapolitan:vanilla_milkshake',
     'cosmopolitan:vanilla_ice_cream_cone',
@@ -262,10 +265,10 @@ ServerEvents.recipes((e) => {
 
   make_ice_cream(
     e,
-    '#alexscavesup:sweet_berries',
+    '#alexscaves:sweet_berries',
     'cosmopolitan:sweet_berry_ice_cream',
     'create_central_kitchen:sweet_berry_milkshake',
-    'alexscavesup:sweetberry_ice_cream_scoop',
+    'alexscaves:sweetberry_ice_cream_scoop',
     'seasonals:sweet_berry_ice_cream',
     'seasonals:sweet_berry_milkshake',
     'cosmopolitan:sweet_berry_ice_cream_cone',
@@ -344,3 +347,37 @@ ServerEvents.recipes((e) => {
     'cosmopolitan:glow_berry_ice_cream_block'
   );
 });
+/**
+ * Ported from 1.20.1 Custom/food/icecream.js. Play Neapolitan eat SFX on the
+ * server when right-clicking the incomplete ice cream; skip if the sound is absent.
+ */
+(() => {
+  if (!global.hasAllMods(['createdelightcore', 'neapolitan'])) {
+    return;
+  }
+
+  const SoundRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
+  const SoundResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
+  const PlayersSoundSource = Java.loadClass('net.minecraft.sounds.SoundSource');
+  const eatSoundId = SoundResourceLocation.parse('neapolitan:item.ice_cream.eat');
+
+  ItemEvents.rightClicked('createdelightcore:incomplete_neapolitan_ice_cream', (event) => {
+    if (!SoundRegistries.SOUND_EVENT.containsKey(eatSoundId)) {
+      return;
+    }
+
+    const soundEvent = SoundRegistries.SOUND_EVENT.getOptional(eatSoundId);
+    if (!soundEvent.isPresent()) {
+      return;
+    }
+
+    event.level.playSound(
+      null,
+      event.player.blockPosition(),
+      soundEvent.get(),
+      PlayersSoundSource.PLAYERS,
+      1.0,
+      1.0
+    );
+  });
+})();

@@ -25,22 +25,18 @@ ServerEvents.tags('item', (e) => {
   add('eclipticseasons:crops/all_seasons', [
     'neapolitan:vanilla_pods',
     'minersdelight:cave_carrot',
-    'alexscavesup:fiddlehead',
+    'alexscaves:fiddlehead',
   ]);
+  // [K6] 已移除未安装的 frycooks_delight / festival_delicacies 条目
   add('eclipticseasons:crops/spring_autumn', [
     'dumplings_delight:greenonion_seeds',
-    'frycooks_delight:canola_seeds',
     'vintagedelight:cucumber_seeds',
-    'festival_delicacies:eggplant_seeds',
     'culturaldelights:eggplant_seeds',
     'neapolitan:strawberry_pips',
     'createdelightcore:adzuki_beans_seed',
   ]);
   add('eclipticseasons:crops/spring_autumn_winter', ['dumplings_delight:chinese_cabbage_seeds']);
-  add('eclipticseasons:crops/spring_summer_autumn', [
-    'festival_delicacies:garlic_chive_seeds',
-    'createdelightcore:artemisia_argyi_seed',
-  ]);
+  add('eclipticseasons:crops/spring_summer_autumn', ['createdelightcore:artemisia_argyi_seed']);
   add('eclipticseasons:crops/spring_summer', [
     'vinery:savanna_grape_seeds_red',
     'vinery:savanna_grape_seeds_white',
@@ -59,10 +55,7 @@ ServerEvents.tags('item', (e) => {
     'vinery:white_grape_seeds',
     'oceanic_delight:sea_grape',
   ]);
-  add('eclipticseasons:crops/summer', [
-    'festival_delicacies:fennel_seeds',
-    'youkaishomecoming:mandrake_root',
-  ]);
+  add('eclipticseasons:crops/summer', ['youkaishomecoming:mandrake_root']);
   add('eclipticseasons:crops/autumn', [
     'vintagedelight:peanut',
     'culturaldelights:corn_kernels',
@@ -74,16 +67,12 @@ ServerEvents.tags('item', (e) => {
   add('eclipticseasons:crops/autumn_winter', ['createcafe:cassava_seeds']);
   add('eclipticseasons:crops/winter', ['createcafe:coffee_beans']);
   add('eclipticseasons:crops/average_moist', [
-    'frycooks_delight:canola_seeds',
     'collectorsreap:pomegranate_seeds',
     'culturaldelights:corn_kernels',
     'culturaldelights:eggplant_seeds',
     'vintagedelight:cucumber_seeds',
     'dumplings_delight:chinese_cabbage_seeds',
-    'festival_delicacies:garlic',
     'dumplings_delight:greenonion_seeds',
-    'festival_delicacies:eggplant_seeds',
-    'festival_delicacies:fennel_seeds',
     'createdelightcore:artemisia_argyi_seed',
     'createdelightcore:adzuki_beans_seed',
     'fruitsdelight:pear_leaves',
@@ -105,7 +94,6 @@ ServerEvents.tags('item', (e) => {
     'vinery:dark_cherry_leaves',
     'farmersdelight:onion',
     'farmersdelight:cabbage_seeds',
-    'festival_delicacies:garlic_chive_seeds',
     'fruitsdelight:fig_leaves',
     'fruitsdelight:fig_sapling',
     'fruitsdelight:blueberry_bush',
@@ -131,7 +119,7 @@ ServerEvents.tags('item', (e) => {
     'vinery:dark_cherry_sapling',
     'createcafe:coffee_beans',
     'minersdelight:cave_carrot',
-    'alexscavesup:fiddlehead',
+    'alexscaves:fiddlehead',
   ]);
   add('eclipticseasons:crops/average_humid', [
     'farmersrespite:tea_seeds',

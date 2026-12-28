@@ -5,87 +5,93 @@
 	rewards: [
 		{
 			id: "176BAF1888C32844"
-			item: { components: { "gateways:gateway": "gateways:emerald_grove" }, count: 1, id: "gateways:gate_pearl" }
+			item: {
+				components: {
+					"gateways:gateway": "gateways:emerald_grove"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 2.0f
 		}
 		{
 			id: "659577C0521DBB19"
-			item: { components: { "gateways:gateway": "gateways:overworldian_nights" }, count: 1, id: "gateways:gate_pearl" }
+			item: {
+				components: {
+					"gateways:gateway": "gateways:overworldian_nights"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 2.0f
 		}
 		{
-			id: "C9115A1842FD4F9C"
-			item: { components: { "gateways:gateway": "gateways:endless/blaze" }, count: 1, id: "gateways:gate_pearl" }
+			id: "49115A1842FD4F9C"
+			item: {
+				components: {
+					"gateways:gateway": "gateways:endless/blaze"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 2.0f
 		}
 		{
 			id: "1F7AC4E5CB6BA636"
-			item: { components: { "gateways:gateway": "createdelightcore:ice_dragon" }, count: 1, id: "gateways:gate_pearl" }
+			item: {
+				components: {
+					"gateways:gateway": "createdelightcore:ice_dragon"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 1.5f
 		}
 		{
-			id: "9009FEDCABB562E2"
-			item: { components: { "gateways:gateway": "createdelightcore:lightning_dragon" }, count: 1, id: "gateways:gate_pearl" }
+			id: "1009FEDCABB562E2"
+			item: {
+				components: {
+					"gateways:gateway": "createdelightcore:lightning_dragon"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 1.5f
 		}
 		{
-			id: "CBE0B6463C8B274D"
-			item: { components: { "gateways:gateway": "createdelightcore:fire_dragon_eyes" }, count: 1, id: "gateways:gate_pearl" }
+			id: "4BE0B6463C8B274D"
+			item: {
+				components: {
+					"gateways:gateway": "createdelightcore:fire_dragon_eyes"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 1.5f
 		}
 		{
-			id: "FBB5EE722E3E0BAC"
-			item: { components: { "gateways:gateway": "gateways:hellish_fortress" }, count: 1, id: "gateways:gate_pearl" }
+			id: "7BB5EE722E3E0BAC"
+			item: {
+				components: {
+					"gateways:gateway": "gateways:hellish_fortress"
+				}
+				count: 1
+				id: "gateways:gate_pearl"
+			}
 			weight: 1.5f
 		}
-		{
-			id: "224A20D5152C5906"
-			item: { components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "9649DA5D2369FE64"
-			item: { components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "6A3E12DA430EDCDF"
-			item: { components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "C91E31873B836111"
-			item: { components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "17860BF5C6A45C47"
-			item: { components: { "gateways:gateway": "createdelightcore:dream_no_more" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "A22E22AAD4063CF9"
-			item: { components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "B7BB8BFDBC1D37C9"
-			item: { components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "46B09BC20025AC73"
-			item: { components: { "gateways:gateway": "createdelightcore:shattered_past" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "1CF4AE0FDA9AAF18"
-			item: { components: { "gateways:gateway": "createdelightcore:oath_of_fierce_blade_ouel" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "B67BF20872AD3229"
-			item: { components: { "gateways:gateway": "createdelightcore:wind_mist_and_thunder_strike" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "8D3E255FA42E341F"
-			item: { components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }, count: 1, id: "gateways:gate_pearl" }
-		}
-		{
-			id: "E75E8552CF7E2179"
-			item: { components: { "gateways:gateway": "createdelightcore:the_ancient_end" }, count: 1, id: "gateways:gate_pearl" }
-		}
+		{ id: "224A20D5152C5906", item: { components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "1649DA5D2369FE64", item: { components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "6A3E12DA430EDCDF", item: { components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "491E31873B836111", item: { components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "17860BF5C6A45C47", item: { components: { "gateways:gateway": "createdelightcore:dream_no_more" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "222E22AAD4063CF9", item: { components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "37BB8BFDBC1D37C9", item: { components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "46B09BC20025AC73", item: { components: { "gateways:gateway": "createdelightcore:shattered_past" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "1CF4AE0FDA9AAF18", item: { components: { "gateways:gateway": "createdelightcore:oath_of_fierce_blade_ouel" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "367BF20872AD3229", item: { components: { "gateways:gateway": "createdelightcore:wind_mist_and_thunder_strike" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "0D3E255FA42E341F", item: { components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }, count: 1, id: "gateways:gate_pearl" } }
+		{ id: "675E8552CF7E2179", item: { components: { "gateways:gateway": "createdelightcore:the_ancient_end" }, count: 1, id: "gateways:gate_pearl" } }
 	]
 	use_title: true
 }

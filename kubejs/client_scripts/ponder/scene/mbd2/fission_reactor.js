@@ -6,9 +6,9 @@ Ponder.registry((event) => {
       'createdelightcore:fission_reactor_controller',
     ])
     .scene(
-      'createdelightcore:fission_reactor',
+      'createdelight:fission_reactor',
       '裂变反应堆的搭建',
-      'createdelightcore:ponder_fission_reactor',
+      'createdelight:ponder_fission_reactor',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
@@ -225,11 +225,11 @@ Ponder.registry((event) => {
         scene.idle(40);
         scene.text(40, '☢️§4注意§r☢️! §4温度过高时核反应堆会爆炸！').attachKeyFrame();
         scene.idle(40);
-        // scene.playSound("alexscavesup:nuclear_explosion", 1, 1)
-        // scene.playSound("alexscavesup:nuclear_explosion_ringing", 1, 1)
-        // scene.playSound("alexscavesup:nuclear_explosion_rumble", 1, 1)
+        // scene.playSound("alexscaves:nuclear_explosion", 1, 1)
+        // scene.playSound("alexscaves:nuclear_explosion_ringing", 1, 1)
+        // scene.playSound("alexscaves:nuclear_explosion_rumble", 1, 1)
         // scene.world.createEntity(level => {
-        //     return level.playLocalSound([6, 3, 6], "alexscavesup:nuclear_explosion", "ambient", 1, 1, true)
+        //     return level.playLocalSound([6, 3, 6], "alexscaves:nuclear_explosion", "ambient", 1, 1, true)
         // })
         scene.effects.emitParticles(
           [6, 3, 6],

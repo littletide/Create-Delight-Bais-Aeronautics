@@ -1,4 +1,4 @@
-BlockEvents.rightClicked('alexsmobsup:capsid', (e) => {
+BlockEvents.rightClicked('alexsmobs:capsid', (e) => {
   const { block, player, level } = e;
   let mainHandItem = player.mainHandItem;
   let entityData = block.entityData;

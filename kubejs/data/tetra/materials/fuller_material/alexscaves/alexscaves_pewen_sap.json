@@ -24,10 +24,11 @@
   ],
   "material": {
     "items": [
-      "alexscavesup:pewen_sap"
+      "alexscaves:pewen_sap"
     ]
   },
   "requiredTools": {
     "hammer_dig": 2
-  }
+  },
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"alexscaves"}]
 }

@@ -20,7 +20,8 @@
   },
   "material": {
     "items": [
-      "alexsmobsup:soul_heart"
+      "alexsmobs:soul_heart"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"alexsmobs"}]
 }

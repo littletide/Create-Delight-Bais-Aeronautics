@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "createdelightcore:sprinkler"
-            ]
+            "items": "createdelightcore:sprinkler"
           }
         ]
       },
@@ -17,9 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "createdelightcore:dryer"
-            ]
+            "items": "createdelightcore:dryer"
           }
         ]
       },
@@ -34,7 +30,7 @@
     "frame": "task",
     "hidden": false,
     "icon": {
-      "item": "createdelightcore:sprinkler"
+      "id": "createdelightcore:sprinkler"
     },
     "show_toast": false,
     "title": {

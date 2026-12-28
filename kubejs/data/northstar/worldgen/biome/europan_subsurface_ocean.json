@@ -38,7 +38,7 @@
     "underground_water_creature": [],
     "water_ambient": [
       {
-        "type": "alexscavesup:lanternfish",
+        "type": "alexscaves:lanternfish",
         "maxCount": 8,
         "minCount": 3,
         "weight": 30

@@ -25,7 +25,7 @@
   "captureRate": 5,
   "tickCulling": true,
   "tickCullingWhitelist": [
-    "alexscavesup:gum_worm",
+    "alexscaves:gum_worm",
     "minecraft:jungle_boat",
     "minecraft:spruce_boat",
     "mts:builder_rendering",
@@ -41,7 +41,7 @@
     "mts:builder_seat",
     "minecraft:cherry_boat",
     "minecraft:spruce_chest_boat",
-    "alexscavesup:gum_worm_segment",
+    "alexscaves:gum_worm_segment",
     "minecraft:dark_oak_boat",
     "minecraft:oak_chest_boat",
     "avm_staff:campfire_flame",

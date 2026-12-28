@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "vintagedelight_deconstruct_disabled" }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": { "item": "minecraft:glass_bottle" },
+    "X": { "item": "vintagedelight:vinegar_mason_jar" }
+  },
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:glass_bottle"
+  }
+}

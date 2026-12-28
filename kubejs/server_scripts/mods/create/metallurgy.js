@@ -6,7 +6,7 @@ if (global.hasAllMods(['create', 'createmetallurgy', 'vintageimprovements', 'cre
       block: 'create:andesite_alloy_block',
       ingot: 'create:andesite_alloy',
       nugget: 'createdelightcore:andesite_alloy_nugget',
-      sheet: 'vintageimprovements:andesite_sheet',
+      sheet: 'createdeco:andesite_sheet',
       rod: 'vintageimprovements:andesite_rod',
       wire: 'vintageimprovements:andesite_wire',
       fluid: 'createdelightcore:molten_andesite',
@@ -50,7 +50,7 @@ if (global.hasAllMods(['create', 'createmetallurgy', 'vintageimprovements', 'cre
       .id(id('casting_in_basin/andesite_alloy_block'));
 
     create
-      .sequenced_assembly('9x vintageimprovements:andesite_sheet', andesite.block, [
+      .sequenced_assembly('9x createdeco:andesite_sheet', andesite.block, [
         vintageimprovements.hammering(andesite.block, andesite.block),
         create.cutting(andesite.block, andesite.block),
       ])

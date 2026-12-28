@@ -145,7 +145,7 @@ const COLOR_FOLD_SAMPLES = [
   'interiors:white_floor_chair',
   'interiors:white_chair',
   'interiors:white_cushion',
-  'alexscavesup:radon_lamp_orange',
+  'alexscaves:radon_lamp_orange',
   'create_dragons_plus:white_dye_bucket',
   'create:white_postbox',
 ];
@@ -232,7 +232,7 @@ if (Platform.isLoaded('emi')) {
     const fold = (key, filter) => event.fold(groupId(key), groupName(key), filter, options);
     const foldIds = (key, paths) => event.foldId(groupId(key), groupName(key), ids(paths), options);
 
-    fold('test', '#alexscavesup:rock_candies');
+    fold('test', '#alexscaves:rock_candies');
     fold('glass_cables', '#ae2:glass_cable');
     fold('potions_drinkable', 'minecraft:potion');
     fold('potions_splash', 'minecraft:splash_potion');
@@ -252,7 +252,7 @@ if (Platform.isLoaded('emi')) {
     foldIds('enchanted_books', ['enchanted_book']);
     foldIds('seed_pouches', 'quark:seed_pouch');
     event.foldSpawnEggs(groupId('spawn_eggs'), groupName('spawn_eggs'), options);
-    event.foldMod(groupId('citadelup'), groupName('citadelup'), '@citadelup', options);
+    event.foldMod(groupId('citadel'), groupName('citadel'), '@citadel', options);
     event.foldMod(
       groupId('kaleidoscope_doll'),
       groupName('kaleidoscope_doll'),
@@ -267,9 +267,9 @@ if (Platform.isLoaded('emi')) {
     fold('trader_shelves', '#lightmanscurrency:traders/shelf');
     fold('trader_shelves_2x2', '#lightmanscurrency:traders/shelf_2x2');
     fold('trader_bookshelves', '#lightmanscurrency:traders/special/bookshelf');
-    fold('cave_paintings', { blockTag: '#alexscavesup:cave_paintings' });
+    fold('cave_paintings', { blockTag: '#alexscaves:cave_paintings' });
     fold('hanging_canvas_signs', '#farmersdelight:hanging_canvas_signs');
-    fold('jelly_bean', 'alexscavesup:jelly_bean');
+    fold('jelly_bean', 'alexscaves:jelly_bean');
     fold('jam', '#fruitsdelight:jam');
     fold('jam_bread', 'fruitsdelight:jam_bread');
     foldIds('music_cd', 'netmusic:music_cd');

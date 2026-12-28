@@ -1,7 +1,7 @@
 // CDR「基因种子 / 机械刷怪笼」整套移植（create_mob_spawners 1.21 版）。
 //
 // CDR(1.20.1) -> CDPR(1.21.1) 关键差异：
-// 1) 实体/物品命名空间：CDPR 装的是 alexsmobsup / alexscavesup 分支，
+// 1) 实体/物品命名空间：CDPR 装的是 alexsmobs / alexscaves 分支，
 //    原 alexsmobs:* / alexscaves:* 需要整体换名；cataclysm:*、minecraft:* 不动。
 // 2) 1.21 的 SpawningRecipe 字段：spawnable_entity_whitelist -> whitelist，
 //    input 变成 SizedFluidIngredient（amount + ingredient）。
@@ -16,8 +16,8 @@ const $SpawnerRL = Java.loadClass('net.minecraft.resources.ResourceLocation');
 
 function cdSpawnerEntityId(id) {
   const s = String(id);
-  if (s.startsWith('alexsmobs:')) return 'alexsmobsup:' + s.substring('alexsmobs:'.length);
-  if (s.startsWith('alexscaves:')) return 'alexscavesup:' + s.substring('alexscaves:'.length);
+  if (s.startsWith('alexsmobs:')) return 'alexsmobs:' + s.substring('alexsmobs:'.length);
+  if (s.startsWith('alexscaves:')) return 'alexscaves:' + s.substring('alexscaves:'.length);
   return s;
 }
 
@@ -87,7 +87,7 @@ ServerEvents.recipes((e) => {
       A: 'vintageimprovements:bronze_sheet',
       B: 'minecraft:shulker_shell',
       C: 'create:precision_mechanism',
-      D: 'alexscavesup:amber_monolith',
+      D: 'alexscaves:amber_monolith',
       E: 'createdelightcore:refined_genetic_seed',
     })
     .id('createdelightcore:empty_soul_catcher');
@@ -103,7 +103,7 @@ ServerEvents.recipes((e) => {
         D: 'minecraft:chain',
         E: 'createdelightcore:bronze_ingot',
         F: 'minecraft:end_crystal',
-        G: 'alexscavesup:amber_monolith',
+        G: 'alexscaves:amber_monolith',
         H: 'createdelightcore:pure_genetic_seed',
       }
     )
@@ -115,7 +115,10 @@ ServerEvents.recipes((e) => {
   inferiorInput.push('ae2:singularity');
   if (global.hasMod('vintageimprovements') && cdSpawnerFluidExists('netherexp:ectoplasm')) {
     vintageimprovements
-      .vacuumizing('16x createdelightcore:inferior_genetic_seed', inferiorInput.concat(Fluid.of('netherexp:ectoplasm', 250)))
+      .vacuumizing(
+        '16x createdelightcore:inferior_genetic_seed',
+        inferiorInput.concat(Fluid.of('netherexp:ectoplasm', 250))
+      )
       .id('createdelightcore:vacuumizing/inferior_genetic_seed');
   }
 
@@ -138,7 +141,10 @@ ServerEvents.recipes((e) => {
       .id(`createdelightcore:mixing/${outputTier}_genetic_seed`);
   });
 
-  if (cdSpawnerFluidExists('create_dragons_plus:dragon_breath') && cdSpawnerFluidExists('netherexp:ectoplasm')) {
+  if (
+    cdSpawnerFluidExists('create_dragons_plus:dragon_breath') &&
+    cdSpawnerFluidExists('netherexp:ectoplasm')
+  ) {
     create
       .mixing(
         'createdelightcore:flawless_genetic_seed',
@@ -167,7 +173,13 @@ ServerEvents.recipes((e) => {
       lineage: 'livestock',
       marker: 'minecraft:wheat',
       color: '#78A95A',
-      entities: ['minecraft:chicken', 'minecraft:cow', 'minecraft:pig', 'minecraft:rabbit', 'minecraft:sheep'],
+      entities: [
+        'minecraft:chicken',
+        'minecraft:cow',
+        'minecraft:pig',
+        'minecraft:rabbit',
+        'minecraft:sheep',
+      ],
     },
     {
       grade: 'inferior',
@@ -192,14 +204,28 @@ ServerEvents.recipes((e) => {
       lineage: 'surface_hostile',
       marker: 'minecraft:gunpowder',
       color: '#6E8A5A',
-      entities: ['minecraft:cave_spider', 'minecraft:creeper', 'minecraft:silverfish', 'minecraft:slime', 'minecraft:spider', 'minecraft:witch'],
+      entities: [
+        'minecraft:cave_spider',
+        'minecraft:creeper',
+        'minecraft:silverfish',
+        'minecraft:slime',
+        'minecraft:spider',
+        'minecraft:witch',
+      ],
     },
     {
       grade: 'normal',
       lineage: 'undead',
       marker: 'minecraft:bone',
       color: '#8A8A78',
-      entities: ['minecraft:drowned', 'minecraft:husk', 'minecraft:phantom', 'minecraft:skeleton', 'minecraft:stray', 'minecraft:zombie'],
+      entities: [
+        'minecraft:drowned',
+        'minecraft:husk',
+        'minecraft:phantom',
+        'minecraft:skeleton',
+        'minecraft:stray',
+        'minecraft:zombie',
+      ],
     },
     {
       grade: 'normal',
@@ -269,7 +295,12 @@ ServerEvents.recipes((e) => {
       lineage: 'rare',
       marker: 'minecraft:emerald',
       color: '#63B7D6',
-      entities: ['minecraft:evoker', 'minecraft:guardian', 'minecraft:shulker', 'minecraft:vindicator'],
+      entities: [
+        'minecraft:evoker',
+        'minecraft:guardian',
+        'minecraft:shulker',
+        'minecraft:vindicator',
+      ],
     },
     {
       grade: 'pure',
@@ -308,7 +339,12 @@ ServerEvents.recipes((e) => {
       lineage: 'rare',
       marker: 'minecraft:emerald',
       color: '#9BE5FF',
-      entities: ['minecraft:evoker', 'minecraft:guardian', 'minecraft:shulker', 'minecraft:vindicator'],
+      entities: [
+        'minecraft:evoker',
+        'minecraft:guardian',
+        'minecraft:shulker',
+        'minecraft:vindicator',
+      ],
     },
     {
       grade: 'flawless',

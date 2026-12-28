@@ -23,10 +23,7 @@ ServerEvents.tags('item', (e) => {
   // 茄子兼容
   e.add('culturaldelights:all_eggplants', ['festival_delicacies:eggplant']);
   e.add('culturaldelights:regular_eggplants', ['festival_delicacies:eggplant']);
-  e.add('c:vegetables/eggplant', [
-    'culturaldelights:eggplant',
-    'culturaldelights:cut_eggplant',
-  ]);
+  e.add('c:vegetables/eggplant', ['culturaldelights:eggplant', 'culturaldelights:cut_eggplant']);
   e.add('c:crops/eggplant', ['culturaldelights:eggplant', 'culturaldelights:cut_eggplant']);
   // 肉类标签
   e.add('c:meat/raw', [
@@ -38,7 +35,7 @@ ServerEvents.tags('item', (e) => {
     'minecraft:chicken',
     'minecraft:rabbit',
     'alexsdelight:bison_mince',
-    'alexsmobsup:kangaroo_meat',
+    'alexsmobs:kangaroo_meat',
     'alexsdelight:kangaroo_shank',
     'alexsdelight:loose_moose_rib',
     'alexsdelight:raw_bunfungus_drumstick',

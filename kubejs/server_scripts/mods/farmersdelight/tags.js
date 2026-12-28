@@ -36,7 +36,7 @@ if (global.hasMod('farmersdelight')) {
         'minecraft:chicken',
         'minecraft:rabbit',
         'alexsdelight:bison_mince',
-        'alexsmobsup:kangaroo_meat',
+        'alexsmobs:kangaroo_meat',
         'alexsdelight:kangaroo_shank',
         'alexsdelight:loose_moose_rib',
         'alexsdelight:raw_bunfungus_drumstick',

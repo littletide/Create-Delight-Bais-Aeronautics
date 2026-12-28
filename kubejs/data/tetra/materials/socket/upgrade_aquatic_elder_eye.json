@@ -33,5 +33,6 @@
     "items": [
       "upgrade_aquatic:elder_eye"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"upgrade_aquatic"}]
 }

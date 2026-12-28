@@ -1,9 +1,9 @@
 name = "Vintage Delight"
-filename = "vintagedelight-1.21.1-0.1.6.jar"
+filename = "vintagedelight-0.2.9.jar"
 side = "both"
 
 [download]
 url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/vintagedelight-1.21.1-0.1.6.jar"
 hash-format = "sha256"
-hash = "078899ad688fd590eaedada6a0ba9b3235d7ce74b5c460cae705b8a06ba01b2c"
+hash = "e55f3bbb158e3bccfb92b479c355959bd4559348a186bbad40906fa7bffd959d"
 mode = "url"

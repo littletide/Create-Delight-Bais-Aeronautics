@@ -23,6 +23,6 @@ ServerEvents.tags('item', (e) => {
     }
   };
   add('c:cooked_fishes/squid', ['culturaldelights:cooked_squid']);
-  add('minersdelight:bat_wing', ['alexscavesup:vesper_wing']);
+  add('minersdelight:bat_wing', ['alexscaves:vesper_wing']);
   add('c:squid', ['culturaldelights:squid', 'culturaldelights:glow_squid']);
 });

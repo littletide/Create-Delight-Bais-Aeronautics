@@ -20,7 +20,8 @@
   },
   "material": {
     "items": [
-      "alexscavesup:lanternfish"
+      "alexscaves:lanternfish"
     ]
-  }
+  },
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"alexscaves"}]
 }

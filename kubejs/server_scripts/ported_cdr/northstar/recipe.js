@@ -156,7 +156,7 @@ ServerEvents.recipes((e) => {
   {
     let iner = 'northstar:unfinished_circuit';
     create
-      .sequenced_assembly('northstar:circuit', 'alexscavesup:polymer_plate', [
+      .sequenced_assembly('northstar:circuit', 'alexscaves:polymer_plate', [
         cd_deploy(iner, [iner, 'northstar:polished_amethyst']),
         cd_deploy(iner, [iner, 'create:copper_sheet']),
         cd_deploy(iner, [iner, 'ae2:logic_processor']),

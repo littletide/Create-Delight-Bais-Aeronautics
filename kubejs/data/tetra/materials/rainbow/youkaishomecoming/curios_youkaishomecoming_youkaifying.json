@@ -22,5 +22,6 @@
     "items": [
       "youkaishomecoming:flesh"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"youkaishomecoming"}]
 }

@@ -22,16 +22,20 @@ function combination(event, inputs, output, count) {
   event.custom(recipe).id(`refurbished_furniture:combining/${output.split(':')[1]}`);
   //增加机动兼容
   if (inputs.length == 2)
-    cd_deploy(output, inputs)
-      .id(`createdelightcore:deploying/${output.split(':')[1]}`);
+    cd_deploy(output, inputs).id(`createdelightcore:deploying/${output.split(':')[1]}`);
   else if (inputs.length > 2) {
     let deploy_list = [];
     for (let index = 1; index < inputs.length; index++) {
       let ingr = inputs[index];
       deploy_list.push(cd_deploy(inputs[0], [inputs[0], ingr]));
     }
-    let trans = Item.of(`createdelightcore:incomplete_${output.split(':')[1]}`);
-    if (trans.isEmpty()) trans = inputs[0];
+    let transId = `createdelightcore:incomplete_${output.split(':')[1]}`;
+    let trans = cd_stack_ok(transId)
+      ? Item.of(transId)
+      : cd_ing_ok(inputs[0])
+        ? Item.of(inputs[0])
+        : null;
+    if (trans == null) return;
     event.recipes.create
       .sequenced_assembly(output, inputs[0], deploy_list)
       .loops(1)

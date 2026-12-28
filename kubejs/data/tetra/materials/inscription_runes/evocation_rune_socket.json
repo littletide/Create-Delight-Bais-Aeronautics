@@ -28,5 +28,6 @@
     "items": [
       "irons_spellbooks:evocation_rune"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"irons_spellbooks"}]
 }

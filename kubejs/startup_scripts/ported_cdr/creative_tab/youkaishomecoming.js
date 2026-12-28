@@ -1,5 +1,6 @@
 StartupEvents.modifyCreativeTab('youkaishomecoming:youkais_homecoming', (e) => {
   global.cdTabRemove(e, [
+    'youkaishomecoming:tea_leaves',
     'youkaishomecoming:tea_leaf_bag',
     'youkaishomecoming:black_tea',
     'youkaishomecoming:green_tea',

@@ -5,7 +5,7 @@ if (global.hasAllMods(['neapolitan', 'farmersdelight'])) {
     const properties = block.properties;
     const level = Number(properties.get('level'));
 
-    if (heldItem.is('minecraft:glass_bottle')) {
+    if (String(heldItem.id) == 'minecraft:glass_bottle') {
       const nextLevel = level - 1;
       if (nextLevel > 0) {
         properties.put('level', String(nextLevel));
@@ -20,7 +20,7 @@ if (global.hasAllMods(['neapolitan', 'farmersdelight'])) {
       return;
     }
 
-    if (heldItem.is('farmersdelight:milk_bottle') && level < 3) {
+    if (String(heldItem.id) == 'farmersdelight:milk_bottle' && level < 3) {
       properties.put('level', String(level + 1));
       block.set('neapolitan:milk_cauldron', properties);
 
@@ -34,7 +34,7 @@ if (global.hasAllMods(['neapolitan', 'farmersdelight'])) {
     const { player, block, hand } = event;
     const heldItem = player.getItemInHand(hand);
 
-    if (!heldItem.is('farmersdelight:milk_bottle')) {
+    if (String(heldItem.id) != 'farmersdelight:milk_bottle') {
       return;
     }
 

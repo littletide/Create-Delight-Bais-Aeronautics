@@ -104,7 +104,7 @@
         "if_true": {
           "type": "minecraft:biome",
           "biome_is": [
-            "alexscavesup:abyssal_chasm"
+            "alexscaves:abyssal_chasm"
           ]
         },
         "then_run": {
@@ -188,7 +188,7 @@
             {
               "type": "minecraft:block",
               "result_state": {
-                "Name": "alexscavesup:abyssmarine"
+                "Name": "alexscaves:abyssmarine"
               }
             }
           ]

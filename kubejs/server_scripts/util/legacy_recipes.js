@@ -329,7 +329,9 @@ function cd_any_out(x) {
   if (x && typeof x.getFluid === 'function') {
     try {
       return { id: String(x.getFluid()), amount: x.getAmount() };
-    } catch (e) {}
+    } catch (e) {
+      /* 不是流体输出（getFluid 返回 null 等）：属预期回退到物品分支，不记录 */
+    }
   }
   // Create 的 ProcessingOutput / ItemStack：1.21 里只能通过 getStack() 取，
   // 直接 String() 会得到 com.simibubi...ProcessingOutput@hash 这种垃圾 id。
@@ -342,7 +344,9 @@ function cd_any_out(x) {
       if (typeof x.getChance === 'function') out.chance = x.getChance();
       return out;
     }
-  } catch (e) {}
+  } catch (e) {
+    /* 不是 ProcessingOutput/ItemStack：属预期回退到字符串解析 */
+  }
   const sAnyOutV = String(x);
   const mAnyOutV = sAnyOutV.match(/^(\d+)\s*x?\s+(.+)$/);
   if (mAnyOutV) {
@@ -354,7 +358,9 @@ function cd_any_in(x) {
   if (x && typeof x.getFluid === 'function') {
     try {
       return { type: 'neoforge:single', fluid: String(x.getFluid()), amount: x.getAmount() };
-    } catch (e) {}
+    } catch (e) {
+      /* 不是流体输入：属预期回退到物品/标签解析 */
+    }
   }
   const sAnyInV = String(x);
   if (sAnyInV.charAt(0) === '#') return { tag: sAnyInV.slice(1) };

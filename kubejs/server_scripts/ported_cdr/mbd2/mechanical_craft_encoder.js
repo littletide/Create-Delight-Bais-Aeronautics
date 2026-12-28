@@ -36,7 +36,8 @@ function handleChanged(machine, level) {
     .getAllRecipesFor('create:mechanical_crafting')
     .filter((recipe) => {
       if (filter.getStackInSlot(0).empty) return true;
-      else return recipe.getResultItem(level.registryAccess()).is(filter.getStackInSlot(0));
+      let filterStack = filter.getStackInSlot(0);
+      return String(recipe.getResultItem(level.registryAccess()).id) == String(filterStack.id);
     })
     .filter((recipe) => {
       let snapshot = input.createSnapshot(); // 保存当前状态
@@ -54,7 +55,7 @@ function handleChanged(machine, level) {
         for (let j = 0; j < input.slots; j++) {
           let inputStack = input.getStackInSlot(j);
 
-          if (!inputStack.empty && ingr.test(inputStack.id)) {
+          if (!inputStack.empty && ingr.test(inputStack)) {
             // 获取食材的数量
             let countToExtract = ingr.getFirst().getCount();
             let res = input.extractItem(j, countToExtract, false, false);
@@ -151,11 +152,15 @@ function handleChanged(machine, level) {
     //         }
     //     }
     // });
-    let pack =
-      global.CDServerJavaClasses.$PackageItem[
-        'containing(net.minecraftforge.items.ItemStackHandler)'
-      ](resultItemHandler);
-    pack.nbt.put('Fragment', { OrderContext: order.write() });
+    // 1.21.1 Create：containing(ItemStackHandler) 在 Rhino 下与 containing(List) 重载二义，
+    // 改走 containing(List<ItemStack>)（内部同样是收集非空堆叠生成包裹内容），订单数据用 addOrderContext 写入组件。
+    let packageContents = Utils.newList();
+    for (let slot = 0; slot < resultItemHandler.getSlots(); slot++) {
+      let content = resultItemHandler.getStackInSlot(slot);
+      if (!content.empty) packageContents.add(content.copy());
+    }
+    let pack = global.CDServerJavaClasses.$PackageItem.containing(packageContents);
+    global.CDServerJavaClasses.$PackageItem.addOrderContext(pack, order);
     ItemTransferHelper.insertItemStacked(output, pack, false);
   }
 }

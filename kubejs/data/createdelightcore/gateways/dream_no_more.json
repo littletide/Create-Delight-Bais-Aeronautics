@@ -65,11 +65,11 @@
     {
       "entities": [
         {
-          "entity": "alexsmobsup:crimson_mosquito",
+          "entity": "alexsmobs:crimson_mosquito",
           "count": 12
         },
         {
-          "entity": "alexsmobsup:warped_mosco",
+          "entity": "alexsmobs:warped_mosco",
           "count": 2
         }
       ],
@@ -103,26 +103,26 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexsmobsup:crimson_mosquito",
+          "entity": "alexsmobs:crimson_mosquito",
           "rolls": 16
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexsmobsup:warped_mosco",
+          "entity": "alexsmobs:warped_mosco",
           "rolls": 8
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexsmobsup:mosquito_repellent_stew"
+            "id": "alexsmobs:mosquito_repellent_stew"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexsmobsup:hemolymph_blaster"
+            "id": "alexsmobs:hemolymph_blaster"
           }
         }
       ],
@@ -201,7 +201,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:gum_worm",
+          "entity": "alexscaves:gum_worm",
           "count": 1
         },
         {
@@ -239,12 +239,12 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexsmobsup:centipede_head",
+          "entity": "alexsmobs:centipede_head",
           "rolls": 12
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:gum_worm",
+          "entity": "alexscaves:gum_worm",
           "rolls": 12
         },
         {
@@ -256,7 +256,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexsmobsup:centipede_leggings"
+            "id": "alexsmobs:centipede_leggings"
           }
         },
         {
@@ -338,7 +338,7 @@
     {
       "entities": [
         {
-          "entity": "alexsmobsup:void_worm",
+          "entity": "alexsmobs:void_worm",
           "count": 1
         }
       ],
@@ -372,7 +372,7 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexsmobsup:void_worm",
+          "entity": "alexsmobs:void_worm",
           "rolls": 4
         },
         {

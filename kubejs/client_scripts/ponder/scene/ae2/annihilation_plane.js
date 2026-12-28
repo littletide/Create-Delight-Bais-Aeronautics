@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create('ae2:annihilation_plane')
     .scene(
-      'createdelightcore:annihilation_plane',
+      'createdelight:annihilation_plane',
       '破坏面板的使用',
-      'createdelightcore:ponder_annihilation_plane',
+      'createdelight:ponder_annihilation_plane',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();
@@ -38,9 +38,9 @@ Ponder.registry((event) => {
       }
     )
     .scene(
-      'createdelightcore:annihilation_plane_filter',
+      'createdelight:annihilation_plane_filter',
       '使破坏面板破坏/收集特定的物品',
-      'createdelightcore:ponder_annihilation_plane_filter',
+      'createdelight:ponder_annihilation_plane_filter',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

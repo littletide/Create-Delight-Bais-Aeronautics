@@ -10,45 +10,31 @@ ServerEvents.recipes((event) => {
       console.warn('[CDR增量跳过] ' + err);
     }
   };
-  run(
-    ['alexsmobsup:mosquito_repellent_stew', 'minecraft:bowl', 'festival_delicacies:mugwort'],
-    () => {
-      e.recipes.kubejs
-        .shapeless('alexsmobsup:mosquito_repellent_stew', [
-          'minecraft:bowl',
-          'festival_delicacies:mugwort',
-          '2x neapolitan:roasted_adzuki_beans',
-        ])
-        .id('createdelightcore:mosquito_repellent_stew_from_artemisia_argyi');
-    }
-  );
+  // [K6] festival_delicacies 未安装：原「艾草驱蚊炖菜」增量配方已清理
   run(
     [
       'createdelightcore:fragment_of_border',
-      'alexsmobsup:shattered_dimensional_carver',
+      'alexsmobs:shattered_dimensional_carver',
       'ae2:singularity',
     ],
     () => {
       e.recipes.kubejs
         .shapeless('createdelightcore:fragment_of_border', [
-          'alexsmobsup:shattered_dimensional_carver',
+          'alexsmobs:shattered_dimensional_carver',
           'ae2:singularity',
         ])
-        .keepIngredient('alexsmobsup:shattered_dimensional_carver')
+        .keepIngredient('alexsmobs:shattered_dimensional_carver')
         .id('createdelightcore:fragment_of_border_from_shattered_dimensional_carver');
     }
   );
-  run(
-    ['alexsmobsup:kangaroo_burger', 'someassemblyrequired:burger_bun', 'minecraft:carrot'],
-    () => {
-      e.recipes.kubejs
-        .shapeless('alexsmobsup:kangaroo_burger', [
-          'someassemblyrequired:burger_bun',
-          '2x #alexsdelight:cooked_kangaroo',
-          '#c:salad_ingredients/cabbage',
-          'minecraft:carrot',
-        ])
-        .id('createdelightcore:kangaroo_burger');
-    }
-  );
+  run(['alexsmobs:kangaroo_burger', 'someassemblyrequired:burger_bun', 'minecraft:carrot'], () => {
+    e.recipes.kubejs
+      .shapeless('alexsmobs:kangaroo_burger', [
+        'someassemblyrequired:burger_bun',
+        '2x #alexsdelight:cooked_kangaroo',
+        '#c:salad_ingredients/cabbage',
+        'minecraft:carrot',
+      ])
+      .id('createdelightcore:kangaroo_burger');
+  });
 });

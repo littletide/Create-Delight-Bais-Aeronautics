@@ -5,5 +5,5 @@ side = "both"
 [download]
 url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-community-mods/smsn.jar"
 hash-format = "sha256"
-hash = "7e8b550baafe3546390b83a251ff777451f9a28678e2e9bbb6ca2bcb594a9200"
+hash = "e23bf0645b35ec70020e3c1646b4828f8ff5754d1d122d0ac2bed26e1158cbae"
 mode = "url"

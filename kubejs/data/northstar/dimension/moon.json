@@ -208,7 +208,7 @@
           }
         },
         {
-          "biome": "alexscavesup:magnetic_caves",
+          "biome": "alexscaves:magnetic_caves",
           "parameters": {
             "temperature": [
               -1.15,

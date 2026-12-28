@@ -5,10 +5,10 @@
     "ore_veins_enabled": true,
     "legacy_random_source": false,
     "default_block": {
-      "Name": "alexscavesup:radrock"
+      "Name": "alexscaves:radrock"
     },
     "default_fluid": {
-      "Name": "alexscavesup:acid",
+      "Name": "alexscaves:acid",
       "Properties": {
         "level": "0"
       }

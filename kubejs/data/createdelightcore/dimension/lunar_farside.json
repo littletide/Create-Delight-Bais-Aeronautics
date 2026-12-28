@@ -67,7 +67,7 @@
           }
         },
         {
-          "biome": "alexscavesup:forlorn_hollows",
+          "biome": "alexscaves:forlorn_hollows",
           "parameters": {
             "temperature": [0, 2],
             "humidity": [-2, 2],

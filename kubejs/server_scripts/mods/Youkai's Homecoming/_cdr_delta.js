@@ -10,22 +10,7 @@ ServerEvents.recipes((event) => {
       console.warn('[CDR增量跳过] ' + err);
     }
   };
-  run(['youkaishomecoming:mio', 'createdelightcore:vinegar', 'vintagedelight:organic_mash'], () => {
-    e.recipes.youkaishomecoming
-      .simple_fermentation(
-        ['#c:mushrooms'],
-        Fluid.of('youkaishomecoming:mio', 1000),
-        Fluid.of('createdelightcore:vinegar', 1000),
-        [
-          'vintagedelight:organic_mash',
-          'vintagedelight:organic_mash',
-          'vintagedelight:organic_mash',
-          'vintagedelight:organic_mash',
-        ],
-        2400
-      )
-      .id('createdelightcore:vinegar');
-  });
+  // [CDPRCA 3B] 旧 mio 制醋已迁移到统一制醋配方，此处停用。
   run(['minecraft:sugar', 'minecraft:water', 'createdelightcore:yeast'], () => {
     e.recipes.youkaishomecoming
       .simple_fermentation(
@@ -51,32 +36,7 @@ ServerEvents.recipes((event) => {
   run(['brewinandchewin:jerky'], () => {
     e.recipes.youkaishomecoming.drying_rack('brewinandchewin:jerky', '#c:meat/raw', 9600);
   });
-  run(
-    [
-      'minecraft:rose_bush',
-      'minecraft:poppy',
-      'youkaishomecoming:red_circle_danmaku',
-      'butchercraft:blood_fluid',
-      'youkaishomecoming:scarlet_mist',
-    ],
-    () => {
-      e.recipes.youkaishomecoming
-        .simple_fermentation(
-          [
-            'minecraft:rose_bush',
-            'minecraft:rose_bush',
-            'minecraft:poppy',
-            'youkaishomecoming:red_circle_danmaku',
-            'youkaishomecoming:red_circle_danmaku',
-          ],
-          Fluid.of('butchercraft:blood_fluid', 1000),
-          Fluid.of('youkaishomecoming:scarlet_mist', 1000),
-          [],
-          3600
-        )
-        .id('youkaishomecoming:scarlet_mist');
-    }
-  );
+  // [CDPRCA 3B] 新配方改为酒桶体系（scarlet_mist_wort 混合），此处停用旧简单发酵。
   run(['vintagedelight:cucumber_noodles'], () => {
     e.recipes.farmersdelight.cutting('vintagedelight:cucumber_noodles', '#c:tools/knives', [
       '2x youkaishomecoming:cucumber_slice',
@@ -155,12 +115,12 @@ ServerEvents.tags('item', (e) => {
     'youkaishomecoming:raw_tuna',
     'youkaishomecoming:raw_tuna_slice',
     'youkaishomecoming:otoro',
-    'alexsmobsup:raw_catfish',
+    'alexsmobs:raw_catfish',
     'alexsdelight:raw_catfish_slice',
-    'alexsmobsup:flying_fish',
-    'alexscavesup:tripodfish',
-    'alexscavesup:lanternfish',
+    'alexsmobs:flying_fish',
+    'alexscaves:tripodfish',
+    'alexscaves:lanternfish',
   ]);
   add('c:pufferfish', ['minecraft:pufferfish', 'crabbersdelight:pufferfish_slice']);
-  add('createdelightcore:raw_radgill', ['alexscavesup:radgill']);
+  add('createdelightcore:raw_radgill', ['alexscaves:radgill']);
 });

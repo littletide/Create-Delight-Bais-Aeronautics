@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "tag": "lightmanscurrency:coins"
+            "items": "#lightmanscurrency:coins"
           }
         ]
       },
@@ -13,16 +13,12 @@
     }
   },
   "display": {
-    "announce_to_chat": true,
     "description": {
       "translate": "advancements.lightmanscurrency.myfirstpenny.description"
     },
-    "frame": "task",
-    "hidden": false,
     "icon": {
-      "item": "createdelightcore:iron_coin"
+      "id": "createdelightcore:iron_coin"
     },
-    "show_toast": true,
     "title": {
       "translate": "advancements.lightmanscurrency.myfirstpenny.title"
     }

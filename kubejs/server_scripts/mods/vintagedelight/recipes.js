@@ -188,11 +188,11 @@ if (global.hasMod('vintagedelight')) {
       72000
     );
 
-    if (global.hasMod('alexsmobsup')) {
+    if (global.hasMod('alexsmobs')) {
       fermenting(
         'century_egg_from_emu_egg',
         'vintagedelight:century_egg',
-        ['alexsmobsup:emu_egg', Ingredient.of('#c:dusts/ash'), Ingredient.of('#c:dusts/salt')],
+        ['alexsmobs:emu_egg', Ingredient.of('#c:dusts/ash'), Ingredient.of('#c:dusts/salt')],
         72000
       );
     }

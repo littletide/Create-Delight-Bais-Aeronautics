@@ -1,16 +1,3 @@
 // priority: 800
-// 由 CDR 创造标签移植
-try {
-  StartupEvents.modifyCreativeTab('festival_delicacies:festival_delicacies', (e) => {
-    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
-    add(['createdelightcore:adzuki_beans_seed', 'createdelightcore:artemisia_argyi_seed']);
-    global.cdTabRemove(e, [
-      'festival_delicacies:boiled_dumpling',
-      'festival_delicacies:steamed_dumpling',
-      'festival_delicacies:steamed_dumpling',
-      'festival_delicacies:wonton',
-    ]);
-  });
-} catch (err) {
-  console.warn('[创造标签跳过] ' + err);
-}
+// [K6] festival_delicacies 未安装（CDPRCA mods 中无此模组），原「向 festival_delicacies 创造页补入
+// createdelightcore 种子并移除 4 个饺子类物品」的逻辑全部是死条目，已清理。

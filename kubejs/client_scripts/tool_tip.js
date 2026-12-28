@@ -28,15 +28,15 @@ ItemEvents.modifyTooltips((e) => {
     'create_enchantment_industry:printer',
     'createdieselgenerators:distillation_controller',
     'createmetallurgy:wolframite_ore',
-    'alexscavesup:pure_darkness',
+    'alexscaves:pure_darkness',
     'minecraft:echo_shard',
-    'alexsmobsup:void_worm_eye',
+    'alexsmobs:void_worm_eye',
     'minecraft:fire_charge',
-    'alexscavesup:pure_darkness',
-    'alexscavesup:immortal_embryo',
+    'alexscaves:pure_darkness',
+    'alexscaves:immortal_embryo',
     'createdelightcore:dread_heart',
     'minecraft:soul_lantern',
-    'alexscavesup:enigmatic_engine',
+    'alexscaves:enigmatic_engine',
     'createdelightcore:dread_heart',
     'createdelightcore:prospector',
     'vintagedelight:cheese_curds',
@@ -98,12 +98,12 @@ ItemEvents.modifyTooltips((e) => {
 });
 let tooltips = [
   [
-    'alexscavesup:cave_map',
+    'alexscaves:cave_map',
     '§l§4该物品已无实际用处，且不可按照显示的配方合成',
     '§l§4This item is no longer useful and cannot be crafted using the displayed recipe',
   ],
   [
-    'alexsmobsup:shattered_dimensional_carver',
+    'alexsmobs:shattered_dimensional_carver',
     '§4边界存在崩溃问题， 查看§4边境碎块§rJEI了解如何召唤瞻远者',
     "§4There is a crash issue with the BORDER. Please Check the §4Fragment of Border's§r JEI entry to learn how to summon the Farseer.",
   ],
@@ -138,15 +138,15 @@ tooltips.forEach(([key, zh_cn, en_us]) => {
 ItemEvents.modifyTooltips((e) => {
   // 磁铁
   e.add(
-    'alexscavesup:block_of_azure_neodymium',
+    'alexscaves:block_of_azure_neodymium',
     Text.translate('tooltip.createdelight.magnetic_flux_density')
   );
   e.add(
-    'alexscavesup:block_of_scarlet_neodymium',
+    'alexscaves:block_of_scarlet_neodymium',
     Text.translate('tooltip.createdelight.magnetic_flux_density')
   );
-  e.add('alexscavesup:block_of_azure_neodymium', '§b 16');
-  e.add('alexscavesup:block_of_scarlet_neodymium', '§b 16');
+  e.add('alexscaves:block_of_azure_neodymium', '§b 16');
+  e.add('alexscaves:block_of_scarlet_neodymium', '§b 16');
   // ATM卡
   e.modify('lightmanscurrency:atm_card', (tooltip) => {
     tooltip.removeLine(1);
@@ -223,8 +223,8 @@ ItemEvents.dynamicTooltips('createdelightcore:sequenced_assembly', (e) => {
   let hit = false;
   try {
     hit =
-      item.hasNBT() &&
-      item.nbt.contains('SequencedAssembly') &&
+      global.CDClientJavaClasses.$AllDataComponents != null &&
+      item.has(global.CDClientJavaClasses.$AllDataComponents.SEQUENCED_ASSEMBLY) &&
       !(item.item instanceof global.CDClientJavaClasses.$SequencedAssemblyItem);
   } catch (err) {
     hit = false;

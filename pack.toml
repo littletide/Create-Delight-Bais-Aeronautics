@@ -1,0 +1,13 @@
+name = "Create-Delight-Project-Rebirth-Aeronautics"
+author = "JSI"
+version = "v0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "647a837f3e5ddf393c0c19d2e2e9cf46f72ce615049c2dd652ea86e62abb614e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

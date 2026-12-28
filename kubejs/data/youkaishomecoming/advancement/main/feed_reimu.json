@@ -855,7 +855,7 @@
   "display": {
     "announce_to_chat": true,
     "description": {
-      "translate": "advancements.youkaishomecoming.advancements.main.feed_reimu.description"
+      "translate": "advancements.youkaishomecoming.main.feed_reimu.description"
     },
     "frame": "task",
     "hidden": false,
@@ -865,7 +865,7 @@
     },
     "show_toast": true,
     "title": {
-      "translate": "advancements.youkaishomecoming.advancements.main.feed_reimu.title"
+      "translate": "advancements.youkaishomecoming.main.feed_reimu.title"
     }
   },
   "requirements": [

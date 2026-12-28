@@ -53,7 +53,10 @@ if (global.hasAllMods(['tacz', 'ae2', 'megacells', 'createdelightcore'])) {
       });
     // F21：AE 不再当加工机器——原 ae2:inscriber 压印与 ae2:transform 灌注统一改走枪械工作台
     // （tacz:gun_smith_table_crafting；结果用 custom ItemStack 原样保留 NBT 组件）
-    const tableMat = (value, count) => ({ item: ingredient(value), count: count == null ? 1 : count });
+    const tableMat = (value, count) => ({
+      item: ingredient(value),
+      count: count == null ? 1 : count,
+    });
     const addTable = (name, result, materials) => {
       // 同一原料重复出现时合并计数（TACZ 扣料按原料条目逐条扫描，分散写会只扣一份）
       const merged = [];
@@ -351,7 +354,7 @@ if (global.hasAllMods(['tacz', 'ae2', 'megacells', 'createdelightcore'])) {
     inscribe(
       'bracelet_magma_wristband',
       output('applied_armorer:bracelet_magma_wristband', 'attachment', 1),
-      'alexscavesup:tectonic_shard',
+      'alexscaves:tectonic_shard',
       part('applied_armorer:bracelet_niklas', 'attachment', false),
       'minecraft:magma_block'
     );
@@ -467,25 +470,53 @@ if (global.hasAllMods(['tacz', 'ae2', 'megacells', 'createdelightcore'])) {
       part('applied_armorer:niklas_lever_vigenere', 'gun', true),
       'ae2:energy_card'
     );
-    shapeless('cluster_quartz_bullet', output('applied_armorer:cluster_quartz_bullet', 'ammo', 1), ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('tacz:12g', 'ammo', false)]);
-    shapeless('hard_core_quartz_bullet', output('applied_armorer:hard_core_quartz_bullet', 'ammo', 1), [ '#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('create_armorer:slap', 'ammo', false)]);
-    shapeless('etched_quartz_bullet', output('applied_armorer:etched_quartz_bullet', 'ammo', 1), [ '#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('create_armorer:rbapb', 'ammo', false)]);
-    shapeless('fluix_infused_grenade', output('applied_armorer:fluix_infused_grenade', 'ammo', 1), ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', 'ae2:tiny_tnt']);
-    addTable('niklas_pistol_semi_union', output('applied_armorer:niklas_pistol_semi_union', 'gun', 1, 'SEMI', false), [
-      tableMat('#c:storage_blocks/sky_steel', 1),
-      tableMat('#c:storage_blocks/iron', 1),
-      tableMat('ae2:singularity', 1),
-      tableMat(part('create_armorer:pistol_auto_stress', 'gun', true), 1),
+    shapeless('cluster_quartz_bullet', output('applied_armorer:cluster_quartz_bullet', 'ammo', 1), [
+      '#c:dusts/ender_pearl',
+      '#c:dusts/certus_quartz',
+      part('tacz:12g', 'ammo', false),
     ]);
-    addTable('niklas_smg_freedom', output('applied_armorer:niklas_smg_freedom', 'gun', 1, 'SEMI', false), [
-      tableMat('#c:storage_blocks/sky_steel', 1),
-      tableMat('#c:storage_blocks/iron', 1),
-      tableMat('ae2:singularity', 1),
-      tableMat(part('create_armorer:smg_auto_crank', 'gun', true), 1),
+    shapeless(
+      'hard_core_quartz_bullet',
+      output('applied_armorer:hard_core_quartz_bullet', 'ammo', 1),
+      ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('create_armorer:slap', 'ammo', false)]
+    );
+    shapeless('etched_quartz_bullet', output('applied_armorer:etched_quartz_bullet', 'ammo', 1), [
+      '#c:dusts/ender_pearl',
+      '#c:dusts/certus_quartz',
+      part('create_armorer:rbapb', 'ammo', false),
     ]);
-    addTable('moritz_mg_emg_prototype', output('applied_armorer:moritz_mg_emg_prototype', 'gun', 1, 'AUTO', false), [
-      tableMat(part('applied_armorer:moritz_mg_hmg22', 'gun', true), 4),
-      tableMat('ae2:quantum_link', 1),
+    shapeless('fluix_infused_grenade', output('applied_armorer:fluix_infused_grenade', 'ammo', 1), [
+      '#c:dusts/ender_pearl',
+      '#c:dusts/certus_quartz',
+      'ae2:tiny_tnt',
     ]);
+    addTable(
+      'niklas_pistol_semi_union',
+      output('applied_armorer:niklas_pistol_semi_union', 'gun', 1, 'SEMI', false),
+      [
+        tableMat('#c:storage_blocks/sky_steel', 1),
+        tableMat('#c:storage_blocks/iron', 1),
+        tableMat('ae2:singularity', 1),
+        tableMat(part('create_armorer:pistol_auto_stress', 'gun', true), 1),
+      ]
+    );
+    addTable(
+      'niklas_smg_freedom',
+      output('applied_armorer:niklas_smg_freedom', 'gun', 1, 'SEMI', false),
+      [
+        tableMat('#c:storage_blocks/sky_steel', 1),
+        tableMat('#c:storage_blocks/iron', 1),
+        tableMat('ae2:singularity', 1),
+        tableMat(part('create_armorer:smg_auto_crank', 'gun', true), 1),
+      ]
+    );
+    addTable(
+      'moritz_mg_emg_prototype',
+      output('applied_armorer:moritz_mg_emg_prototype', 'gun', 1, 'AUTO', false),
+      [
+        tableMat(part('applied_armorer:moritz_mg_hmg22', 'gun', true), 4),
+        tableMat('ae2:quantum_link', 1),
+      ]
+    );
   });
 }

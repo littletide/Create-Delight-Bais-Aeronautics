@@ -2,9 +2,9 @@
 Ponder.registry((event) => {
   // 序列装配
   event.create('create:precision_mechanism').scene(
-    'createdelightcore:sequenced_assembly',
+    'createdelight:sequenced_assembly',
     '序列装配',
-    'createdelightcore:ponder_sequenced_assembly',
+    'createdelight:ponder_sequenced_assembly',
 
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

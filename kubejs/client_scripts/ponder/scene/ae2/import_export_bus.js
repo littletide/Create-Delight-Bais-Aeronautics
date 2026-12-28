@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create(['ae2:import_bus', 'ae2:export_bus'])
     .scene(
-      'createdelightcore:import_export_bus',
+      'createdelight:import_export_bus',
       '输入总线与输出总线的使用',
-      'createdelightcore:ponder_import_export_bus',
+      'createdelight:ponder_import_export_bus',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();
@@ -85,9 +85,9 @@ Ponder.registry((event) => {
       }
     )
     .scene(
-      'createdelightcore:bus_transport',
+      'createdelight:bus_transport',
       '使用输入/输出总线配合存储总线进行物流',
-      'createdelightcore:ponder_bus_transport',
+      'createdelight:ponder_bus_transport',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

@@ -4,7 +4,7 @@
 
 	[systems.energy]
 		#Enable/disable the energy system
-		enable = true
+		enable = false
 		#The number of ticks between updates for the energy system
 		# Default: 4
 		# Range: > 1
@@ -161,22 +161,21 @@
 		[systems.energy.energy_shield_effects]
 			#Configure how energy behaves when blocking with a shield. Applies to items that can perform the shield block action.
 			#Include all blockable items by default. The energy_shield_exclude tag excludes items when this is true, the energy_shield_include tag includes items when this is false.
-			energy_shield_include_all_items = true
+			energy_shield_include_all_items = false
 			#Energy drained per tick while actively raising a shield, set to 0 to disable
 			# Default: 0.01
 			# Range: 0.0 ~ 1.7976931348623157E308
-			energy_shield_tick_cost = 0.01
+			energy_shield_tick_cost = 0.0
 			#Energy drained per point of damage blocked when blocking an attack with a shield, set to 0 to disable
 			# Default: 0.05
 			# Range: 0.0 ~ 1.7976931348623157E308
-			energy_shield_block_cost_factor = 0.05
+			energy_shield_block_cost_factor = 0.0
 			#Flat energy drained each time an attack is blocked with a shield, in addition to the per-damage cost
 			# Default: 0.0
 			# Range: 0.0 ~ 1.7976931348623157E308
 			energy_shield_block_cost_flat = 0.0
 			#Trigger energy regeneration cooldown while raising a shield regardless of whether it drains energy
-			energy_shield_always_prevent_regen = true
-
+			energy_shield_always_prevent_regen = false
 		[systems.energy.energy_instant_use_effects]
 			#Configure how energy behaves when instant-using items (e.g. jab, scraping, tilling). Bows/crossbows are handled by the bow effects, shields by the shield effects.
 			#Whether the instant use energy effect is active when using an item on a block (e.g. scraping copper, tilling): ON (always), OFF (never), REQUIRES_ATTRIBUTE (only when the player has the energy attack damage attribute and the used item has the attack damage attribute)

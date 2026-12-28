@@ -3,8 +3,9 @@
 global.INFINITE_SOURCE_FLUIDS = [
   'minecraft:water',
   'minecraft:lava',
-  'alexscavesup:acid',
-  'alexscavesup:purple_soda',
+  'alexscaves:acid',
+  'alexscaves:purple_soda',
+  'vintageimprovements:sulfuric_acid',
   'ratatouille:cocoa_liquor',
   'create:honey',
   'createmetallurgy:molten_iron',

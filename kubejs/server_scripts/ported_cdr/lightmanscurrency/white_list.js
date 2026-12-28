@@ -1,9 +1,12 @@
 function cdTraderUnlockStackMatches(stack, target) {
   if (stack == null || stack.isEmpty()) return false;
   let targetStack = Item.of(target);
-  if (!stack.is(targetStack.id)) return false;
-  if (!targetStack.hasNBT()) return true;
-  return stack.hasNBT() && stack.nbt.equals(targetStack.nbt);
+  // 1.21.1：ItemStack.is(String) 在 Rhino 里与原版 is(Item)/is(TagKey) 重载二义，改用 KubeJS 的物品 id 字符串比较
+  if (stack.id != targetStack.id) return false;
+  // 1.21.1：NBT 换成数据组件补丁；getComponentsPatch() 等价于旧版「与默认物品不同的 NBT」那一层
+  let targetPatch = targetStack.getComponentsPatch();
+  if (targetPatch.isEmpty()) return true;
+  return stack.getComponentsPatch().equals(targetPatch);
 }
 
 /** @param {Internal.ServerPlayer} player */
@@ -102,7 +105,9 @@ let order_clause_trade_unlocks = [
 ];
 
 function cdOrderClauseTradeStack(clause) {
-  return Item.of('createdelightcore:order_clause', 1, { 'minecraft:custom_data': { OrderClause: clause } });
+  return Item.of('createdelightcore:order_clause', 1, {
+    'minecraft:custom_data': { OrderClause: clause },
+  });
 }
 
 function cdUnlockOrderClauseTrades(player, minimumExclusiveLevel, currentLevel, notify) {

@@ -148,7 +148,7 @@
           }
         },
         {
-          "biome": "alexscavesup:toxic_caves",
+          "biome": "alexscaves:toxic_caves",
           "parameters": {
             "temperature": [
               -1.1,

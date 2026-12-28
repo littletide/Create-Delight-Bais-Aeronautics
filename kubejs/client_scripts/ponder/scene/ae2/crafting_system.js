@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create(['ae2:pattern_provider', 'ae2:crafting_unit', 'ae2:molecular_assembler'])
     .scene(
-      'createdelightcore:ae_crafting_system',
+      'createdelight:ae_crafting_system',
       'AE的自动合成系统',
-      'createdelightcore:ponder_ae_crafting_system',
+      'createdelight:ponder_ae_crafting_system',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();

@@ -13,9 +13,9 @@
       "ae2omnicells",
       "ae2wtlib",
       "ae2wtlib_api",
-      "alexscavesup",
+      "alexscaves",
       "alexsdelight",
-      "alexsmobsup",
+      "alexsmobs",
       "always_eat",
       "amendments",
       "anvilcore",
@@ -68,7 +68,7 @@
       "cerulean",
       "charmofundying",
       "chefsdelight",
-      "citadelup",
+      "citadel",
       "cloth_config",
       "clumps",
       "cmr",
@@ -1012,9 +1012,9 @@
     {
       "side": "common",
       "metadata": "mods/common/alexs-caves-up.pw.toml",
-      "filename": "alexscavesup-0.1.1.jar",
+      "filename": "alexscaves-up-0.1.5.jar",
       "modIds": [
-        "alexscavesup"
+        "alexscaves"
       ]
     },
     {
@@ -1028,9 +1028,9 @@
     {
       "side": "common",
       "metadata": "mods/common/alexs-mobs-up.pw.toml",
-      "filename": "alexsmobsup-0.2.8.jar",
+      "filename": "alexsmobs-up-0.3.4.jar",
       "modIds": [
-        "alexsmobsup"
+        "alexsmobs"
       ]
     },
     {
@@ -1285,9 +1285,9 @@
     {
       "side": "common",
       "metadata": "mods/common/citadel-up.pw.toml",
-      "filename": "citadelup-0.1.9.jar",
+      "filename": "citadel-up-0.2.2.jar",
       "modIds": [
-        "citadelup"
+        "citadel"
       ]
     },
     {
@@ -2694,7 +2694,7 @@
     {
       "side": "common",
       "metadata": "mods/common/silents-delight.pw.toml",
-      "filename": "silentsdelight-1.21.1-1.0.1.jar",
+      "filename": "silentsdelight-1.21.1-1.0.13.jar",
       "modIds": [
         "silentsdelight"
       ]

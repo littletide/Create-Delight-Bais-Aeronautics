@@ -18,8 +18,8 @@ ServerEvents.recipes((event) => {
     ],
     [
       'azure_neodymium',
-      ['2x #c:ingots/iron', '2x alexscavesup:raw_azure_neodymium'],
-      'alexscavesup:azure_neodymium_ingot',
+      ['2x #c:ingots/iron', '2x alexscaves:raw_azure_neodymium'],
+      'alexscaves:azure_neodymium_ingot',
       2000,
     ],
     ['brass', ['#c:ingots/copper', '#c:ingots/zinc'], '2x create:brass_ingot', 2500],
@@ -43,8 +43,8 @@ ServerEvents.recipes((event) => {
     ['obdurium', ['3x #c:ingots/steel', '2x #c:ingots/tungsten'], '5x #c:ingots/obdurium', 4000],
     [
       'scarlet_neodymium',
-      ['2x #c:ingots/iron', '2x alexscavesup:raw_scarlet_neodymium'],
-      'alexscavesup:scarlet_neodymium_ingot',
+      ['2x #c:ingots/iron', '2x alexscaves:raw_scarlet_neodymium'],
+      'alexscaves:scarlet_neodymium_ingot',
       2000,
     ],
     ['silver', ['#c:dusts/silver'], 'iceandfire:silver_ingot', 1000],

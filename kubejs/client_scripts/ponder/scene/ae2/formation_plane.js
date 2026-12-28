@@ -1,8 +1,8 @@
 Ponder.registry((e) => {
   e.create('ae2:formation_plane').scene(
-    'createdelightcore:formation_plane',
+    'createdelight:formation_plane',
     '成型面板的使用',
-    'createdelightcore:ponder_formation_plane',
+    'createdelight:ponder_formation_plane',
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
       scene.showBasePlate();

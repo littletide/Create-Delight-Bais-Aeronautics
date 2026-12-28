@@ -6,7 +6,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:corrodent",
+          "entity": "alexscaves:corrodent",
           "count": 12
         }
       ],
@@ -40,21 +40,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:corrodent",
+          "entity": "alexscaves:corrodent",
           "rolls": 16
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:hood_of_darkness"
+            "id": "alexscaves:hood_of_darkness"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:cloak_of_darkness"
+            "id": "alexscaves:cloak_of_darkness"
           }
         }
       ],
@@ -64,11 +64,11 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:underzealot",
+          "entity": "alexscaves:underzealot",
           "count": 14
         },
         {
-          "entity": "alexscavesup:gloomoth",
+          "entity": "alexscaves:gloomoth",
           "count": 4
         }
       ],
@@ -102,21 +102,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:underzealot",
+          "entity": "alexscaves:underzealot",
           "rolls": 14
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 8,
-            "id": "alexscavesup:darkened_apple"
+            "id": "alexscaves:darkened_apple"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:desolate_dagger"
+            "id": "alexscaves:desolate_dagger"
           }
         }
       ],
@@ -126,7 +126,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:vesper",
+          "entity": "alexscaves:vesper",
           "count": 8
         }
       ],
@@ -160,21 +160,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:vesper",
+          "entity": "alexscaves:vesper",
           "rolls": 16
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:vesper_stew"
+            "id": "alexscaves:vesper_stew"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:totem_of_possession"
+            "id": "alexscaves:totem_of_possession"
           }
         }
       ],
@@ -184,7 +184,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:watcher",
+          "entity": "alexscaves:watcher",
           "count": 18
         }
       ],
@@ -218,21 +218,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:watcher",
+          "entity": "alexscaves:watcher",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:occult_gem"
+            "id": "alexscaves:occult_gem"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:dreadbow"
+            "id": "alexscaves:dreadbow"
           }
         }
       ],
@@ -242,7 +242,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:forsaken",
+          "entity": "alexscaves:forsaken",
           "count": 1
         }
       ],
@@ -278,12 +278,12 @@
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:pure_darkness"
+            "id": "alexscaves:pure_darkness"
           }
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:forsaken",
+          "entity": "alexscaves:forsaken",
           "rolls": 4
         },
         {

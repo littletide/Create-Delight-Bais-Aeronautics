@@ -3,6 +3,8 @@
 // KubeJS 7 不允许在 server_scripts 里对 global 顶层赋值，因此容器与工具函数都在这里预置。
 
 global.OrderDeliverySettlement = global.OrderDeliverySettlement || {};
+// [K4] 订单声望状态容器：预置后 client_scripts\order\order.js 才能在收到同步包时写入
+global.CDOrderSupplyStatus = global.CDOrderSupplyStatus || null;
 
 // 判断某个物品 ID 是否真的注册在注册表里（用于跳过 CDPR 尚未实现的 CDC 内容）
 global.cdrHasItem = (id) => {

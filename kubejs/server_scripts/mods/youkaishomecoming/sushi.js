@@ -141,21 +141,21 @@ if (global.hasMod('youkaishomecoming')) {
       );
     }
 
-    if (global.hasMod('alexscavesup')) {
+    if (global.hasMod('alexscaves')) {
       cuisineOrdered(
         '2x createdelightcore:radgill_sushi',
         'youkaishomecoming:sushi',
-        ['alexscavesup:radgill'],
+        ['alexscaves:radgill'],
         'cuisine/radgill_sushi'
       );
       cuisineMixed(
-        'alexscavesup:deep_sea_sushi_roll',
+        'alexscaves:deep_sea_sushi_roll',
         'youkaishomecoming:futomaki',
         'youkaishomecoming:soy_sauce_bottle',
         [
-          'alexscavesup:tripodfish',
-          'alexscavesup:sea_pig',
-          'alexscavesup:lanternfish',
+          'alexscaves:tripodfish',
+          'alexscaves:sea_pig',
+          'alexscaves:lanternfish',
           'youkaishomecoming:cucumber_slice',
         ],
         'cuisine/deep_sea_sushi_roll'

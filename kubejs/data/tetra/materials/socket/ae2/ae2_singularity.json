@@ -27,5 +27,6 @@
     "items": [
       "ae2:singularity"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"ae2"}]
 }

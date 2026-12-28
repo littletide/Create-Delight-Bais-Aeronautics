@@ -200,7 +200,9 @@ Order.toArray = function (value) {
       for (let index = 0; index < size; index++) result.push(this.toTextValue(value.get(index)));
       return result;
     }
-  } catch (ignored) {}
+  } catch (ignored) {
+    /* 非 Java List（普通 JS 数组等）没有 size()/get()：属预期分支，交给下面的数组兜底 */
+  }
   if (Array.isArray(value)) {
     for (let index = 0; index < value.length; index++) result.push(this.toTextValue(value[index]));
     return result;
@@ -217,7 +219,9 @@ Order.toObjectArray = function (value) {
       for (let index = 0; index < size; index++) result.push(value.get(index));
       return result;
     }
-  } catch (ignored) {}
+  } catch (ignored) {
+    /* 同上：非 Java List 时走数组兜底，属预期分支 */
+  }
   if (Array.isArray(value)) {
     for (let index = 0; index < value.length; index++) result.push(value[index]);
     return result;
@@ -308,8 +312,14 @@ Order.mergeSpec = function (base, addition) {
 };
 
 Order.getClauseKey = function (stack) {
-  if (stack == null || !stack.is('createdelightcore:order_clause')) return null;
-  return stack.nbt == null || stack.nbt.OrderClause == null ? null : `${stack.nbt.OrderClause}`;
+  if (stack == null) return null;
+  let helper = global.CDServerJavaClasses.$OrderDraftHelper;
+  if (helper != null) return helper.getClauseKey(stack);
+  if (String(stack.id) != 'createdelightcore:order_clause') return null;
+  let data = stack.getCustomData();
+  if (data == null) return null;
+  let value = data.getString('OrderClause');
+  return value == null || `${value}`.length <= 0 ? null : `${value}`;
 };
 
 Order.getClause = function (stackOrKey) {
@@ -344,27 +354,13 @@ Order.validateDraftClause = function (draft, clauseKey) {
 };
 
 Order.applyDraftClause = function (orderStack, clauseStack) {
-  if (
-    orderStack == null ||
-    clauseStack == null ||
-    !orderStack.is('createdelightcore:unopened_order')
-  )
+  if (orderStack == null || clauseStack == null) return false;
+  let helper = global.CDServerJavaClasses.$OrderDraftHelper;
+  if (helper == null) {
+    console.warn('[CDPRCA] OrderDraftHelper 不可用，applyDraftClause 跳过');
     return false;
-
-  let clauseKey = this.getClauseKey(clauseStack);
-  if (clauseKey == null) return false;
-
-  let nbt = orderStack.nbt || {};
-  let draft = nbt.OrderDraft || {};
-  if (this.validateDraftClause(draft, clauseKey) != null) return false;
-
-  draft.Clauses = this.toArray(draft.Clauses)
-    .map((value) => `${value}`)
-    .concat([clauseKey]);
-  this.clearDraftPreview(draft);
-  nbt.OrderDraft = draft;
-  orderStack.nbt = nbt;
-  return true;
+  }
+  return helper.applyDraftClause(orderStack, clauseStack);
 };
 
 Order.createSpecFromDraft = function (draft) {
@@ -421,26 +417,13 @@ Order.createSpecFromDraft = function (draft) {
 };
 
 Order.applyDraftSeal = function (orderStack, sealStack) {
-  this.ensureDataLoaded();
-  if (orderStack == null || sealStack == null || !orderStack.is('createdelightcore:unopened_order'))
+  if (orderStack == null || sealStack == null) return false;
+  let helper = global.CDServerJavaClasses.$OrderDraftHelper;
+  if (helper == null) {
+    console.warn('[CDPRCA] OrderDraftHelper 不可用，applyDraftSeal 跳过');
     return false;
-  if (!sealStack.is('createdelightcore:order_seal')) return false;
-
-  let sealKey =
-    sealStack.nbt == null || sealStack.nbt.OrderSeal == null ? null : `${sealStack.nbt.OrderSeal}`;
-  let seal = sealKey == null ? null : this.orderDraftSeals[sealKey];
-  if (seal == null) return false;
-
-  let nbt = orderStack.nbt || {};
-  let draft = nbt.OrderDraft || {};
-  if (seal.type == 'customer') draft.customerSeal = seal.key;
-  else if (seal.type == 'category') draft.categorySeal = seal.key;
-  else return false;
-
-  this.clearDraftPreview(draft);
-  nbt.OrderDraft = draft;
-  orderStack.nbt = nbt;
-  return true;
+  }
+  return helper.applyDraftSeal(orderStack, sealStack);
 };
 
 Order.removeDraftField = function (draft, key) {
@@ -529,64 +512,23 @@ Order.generateDraftOrder = function (player, draft) {
 };
 
 Order.resetDraftDirections = function (orderStack) {
-  if (orderStack == null || !orderStack.is('createdelightcore:unopened_order')) return false;
-
-  let nbt = orderStack.nbt || {};
-  let draft = nbt.OrderDraft;
-  if (draft == null) return false;
-
-  let requiredCategories = this.toArray(draft.requiredCategories);
-  let hasDirection =
-    draft.customerSeal != null ||
-    draft.categorySeal != null ||
-    draft.requiredCategory != null ||
-    requiredCategories.length > 0 ||
-    draft.BoardKind != null;
-  if (!hasDirection) return false;
-
-  this.removeDraftField(draft, 'customerSeal');
-  this.removeDraftField(draft, 'categorySeal');
-  this.removeDraftField(draft, 'requiredCategory');
-  this.removeDraftField(draft, 'requiredCategories');
-  this.removeDraftField(draft, 'BoardKind');
-  this.removeDraftField(draft, 'BoardMarketMultiplier');
-  this.clearDraftPreview(draft);
-  nbt.OrderDraft = draft;
-  orderStack.nbt = nbt;
-  return true;
+  if (orderStack == null) return false;
+  let helper = global.CDServerJavaClasses.$OrderDraftHelper;
+  if (helper == null) {
+    console.warn('[CDPRCA] OrderDraftHelper 不可用，resetDraftDirections 跳过');
+    return false;
+  }
+  return helper.resetDraftDirections(orderStack);
 };
 
 Order.openDraft = function (player, draftStack) {
-  if (player == null || draftStack == null || !draftStack.is('createdelightcore:unopened_order'))
+  if (player == null || draftStack == null) return null;
+  let helper = global.CDServerJavaClasses.$OrderDraftHelper;
+  if (helper == null) {
+    console.warn('[CDPRCA] OrderDraftHelper 不可用，openDraft 跳过');
     return null;
-
-  this.ensureDataLoaded();
-  let nbt = draftStack.nbt || {};
-  let draft = nbt.OrderDraft || {};
-  this.clearDraftPreview(draft);
-  this.ensureDraftSeed(player, draft);
-  nbt.OrderDraft = draft;
-  draftStack.nbt = nbt;
-
-  let generatedOrder = this.generateDraftOrder(player, draft);
-  if (generatedOrder == null || this.toObjectArray(generatedOrder.entries).length == 0) return null;
-  let orderStack = Item.of('createdelightcore:order', 1, {
-    createdelightOrderInfo: generatedOrder,
-  });
-  let orderInfo = orderStack.nbt.createdelightOrderInfo;
-  orderInfo.acceptedGameTime = this.getTimeRewardGameTime(player);
-  orderInfo.ownerName = `${player.username}`;
-  orderInfo.ownerUUID = `${player.uuid}`;
-  orderStack.nbt.createdelightOrderInfo = orderInfo;
-
-  draftStack.shrink(1);
-  if (!draftStack.isEmpty()) {
-    draft.GenerationIndex = Math.max(0, Math.floor(Number(draft.GenerationIndex) || 0)) + 1;
-    nbt.OrderDraft = draft;
-    draftStack.nbt = nbt;
   }
-  player.give(orderStack);
-  return orderStack;
+  return helper.openDraft(player, draftStack);
 };
 
 Order.timeRewardConfig = {
@@ -1675,20 +1617,44 @@ Order.reputation.createCertificateNbt = function (player) {
 };
 
 Order.reputation.createCertificate = function (player) {
-  return Item.of(this.certificateItem, 1, { 'minecraft:custom_data': this.createCertificateNbt(player) });
+  let mgr = global.CDServerJavaClasses.$OrderReputationManager;
+  if (mgr != null) {
+    try {
+      let cert = mgr.createCertificate(player);
+      if (cert != null) return cert;
+    } catch (err) {
+      console.warn('[CDPRCA] createCertificate Java 委托失败，回退 JS: ' + err);
+    }
+  }
+  return Item.of(this.certificateItem, 1, {
+    'minecraft:custom_data': this.createCertificateNbt(player),
+  });
 };
 
 Order.reputation.isOwnedCertificate = function (player, stack) {
-  return (
-    player != null &&
-    stack != null &&
-    stack.is(this.certificateItem) &&
-    stack.nbt != null &&
-    `${stack.nbt.OrderCertificateOwner}` == `${player.uuid}`
-  );
+  if (player == null || stack == null) return false;
+  let mgr = global.CDServerJavaClasses.$OrderReputationManager;
+  if (mgr != null) {
+    try {
+      return mgr.isOwnedCertificate(player, stack);
+    } catch (err) {
+      console.warn('[CDPRCA] isOwnedCertificate Java 委托失败，回退 JS: ' + err);
+    }
+  }
+  if (String(stack.id) != this.certificateItem) return false;
+  let data = stack.getCustomData();
+  return data != null && `${data.getString('OrderCertificateOwner')}` == `${player.uuid}`;
 };
 
 Order.reputation.findCertificate = function (player) {
+  let mgr = global.CDServerJavaClasses.$OrderReputationManager;
+  if (mgr != null && player != null) {
+    try {
+      return mgr.findCertificate(player);
+    } catch (err) {
+      console.warn('[CDPRCA] findCertificate Java 委托失败，回退 JS: ' + err);
+    }
+  }
   let found = null;
   player.inventory.allItems.forEach((stack) => {
     if (found == null && this.isOwnedCertificate(player, stack)) found = stack;
@@ -1698,7 +1664,21 @@ Order.reputation.findCertificate = function (player) {
 
 Order.reputation.refreshCertificate = function (player, stack) {
   if (!this.isOwnedCertificate(player, stack)) return false;
-  stack.nbt = this.createCertificateNbt(player);
+  let mgr = global.CDServerJavaClasses.$OrderReputationManager;
+  if (mgr != null) {
+    try {
+      if (mgr.refreshCertificate(player, stack)) {
+        player.getInventory().setChanged();
+        return true;
+      }
+    } catch (err) {
+      console.warn('[CDPRCA] refreshCertificate Java 委托失败，回退 JS: ' + err);
+    }
+  }
+  let refreshed = this.createCertificate(player);
+  let data = refreshed.getCustomData();
+  if (data == null) return false;
+  stack.setCustomData(data);
   player.getInventory().setChanged();
   return true;
 };

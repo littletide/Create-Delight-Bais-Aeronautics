@@ -41,14 +41,16 @@ ServerEvents.recipes((e) => {
     .shapeless('9x iceandfire:wither_shard', 'netherexp:wither_bone_block')
     .id('createdelightcore:compat/wither_shard');
   create
-    .mixing(Fluid.of('create_bic_bit:curdled_milk', 1000), [
+    .mixing(Fluid.of('brewinandchewin:flaxen_cheese', 1000), [
       '2x #netherexp:glowspores',
       Fluid.of('minecraft:milk', 1000),
     ])
     .id('createdelightcore:compat/curdled_milk');
 
   farmersdelight
-    .cooking('meals', ['netherexp:cerebrage', 'warped_fungus', '#netherexp:cooked_hogham'],
+    .cooking(
+      'meals',
+      ['netherexp:cerebrage', 'warped_fungus', '#netherexp:cooked_hogham'],
       'netherexp:roasted_bone',
       5.0,
       200,

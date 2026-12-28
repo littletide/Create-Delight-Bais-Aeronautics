@@ -53,7 +53,9 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       e.recipes.farmersdelight
-        .cooking('meals', [
+        .cooking(
+          'meals',
+          [
             'minecraft:blaze_powder',
             '#mynethersdelight:hot_spice',
             'minecraft:nether_wart',
@@ -206,9 +208,9 @@ ServerEvents.recipes((event) => {
       .fermenting('vintagedelight:century_egg', ['#c:dragonegg', '#c:ash', '#c:salt'], 72000)
       .id('createdelightcore:fermenting/century_egg_from_dragonegg');
   });
-  run(['vintagedelight:century_egg', 'alexsmobsup:emu_egg'], () => {
+  run(['vintagedelight:century_egg', 'alexsmobs:emu_egg'], () => {
     e.recipes.vintagedelight
-      .fermenting('vintagedelight:century_egg', ['alexsmobsup:emu_egg', '#c:ash', '#c:salt'], 72000)
+      .fermenting('vintagedelight:century_egg', ['alexsmobs:emu_egg', '#c:ash', '#c:salt'], 72000)
       .id('createdelightcore:fermenting/century_egg_from_emu_egg');
   });
   run(['vintagedelight:pickled_pepper'], () => {
@@ -342,15 +344,15 @@ ServerEvents.recipes((event) => {
   run(
     [
       'minecraft:slime_block',
-      'alexscavesup:amber_curiosity',
+      'alexscaves:amber_curiosity',
       'vintagedelight:salt_block',
       'vintagedelight:vinegar_bottle',
     ],
     () => {
-      e.recipes.vintagedelight.fermenting('3x alexscavesup:carmine_froglight', [
+      e.recipes.vintagedelight.fermenting('3x alexscaves:carmine_froglight', [
         'minecraft:slime_block',
         'minecraft:slime_block',
-        'alexscavesup:amber_curiosity',
+        'alexscaves:amber_curiosity',
         '#c:dusts/redstone',
         'vintagedelight:salt_block',
         'vintagedelight:vinegar_bottle',

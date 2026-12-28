@@ -1,15 +1,15 @@
 name = "Alex's Caves Up"
-filename = "alexscavesup-0.1.1.jar"
+filename = "alexscaves-up-0.1.5.jar"
 side = "both"
 
 pin = true
 
 [download]
 hash-format = "sha1"
-hash = "f378b64a8713ed5da38d34f13b2a88f253df0118"
+hash = "62cc18f6abd458f543c8f0c70a6565c67f3ea404"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8600906
+file-id = 9162661
 project-id = 1611643

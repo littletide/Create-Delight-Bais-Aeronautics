@@ -27,5 +27,6 @@
     "items": [
       "eeeabsmobs:heart_of_pagan"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"eeeabsmobs"}]
 }

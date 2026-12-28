@@ -59,7 +59,9 @@ BlockEvents.rightClicked((e) => {
           .hover(`NBT ${key} (Click to Copy)`);
         player.tell(message);
       }
-    } catch (error) {}
+    } catch (error) {
+      console.warn('[Or_debug_boss] 读取方块实体 NBT 失败: ' + error);
+    }
     e.cancel();
   }
 });

@@ -27,10 +27,11 @@
   ],
   "material": {
     "items": [
-      "alexscavesup:ferrouslime_ball"
+      "alexscaves:ferrouslime_ball"
     ]
   },
   "requiredTools": {
     "hammer_dig": 2
-  }
+  },
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"alexscaves"}]
 }

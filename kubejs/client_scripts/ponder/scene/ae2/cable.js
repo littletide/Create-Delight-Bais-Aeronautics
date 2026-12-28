@@ -7,35 +7,30 @@ Ponder.registry((event) => {
       'ae2:fluix_smart_cable',
       'ae2:fluix_smart_dense_cable',
     ])
-    .scene(
-      'createdelightcore:cable',
-      'AE中的线缆',
-      'createdelightcore:ponder_cable',
-      (builder, util) => {
-        let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
-        scene.showBasePlate();
-        scene.idle(20);
-        scene.world.showSection([0, 1, 0, 4, 1, 1], Direction.DOWN);
-        scene.idle(20);
-        scene.text(60, '这些是AE的线缆……').attachKeyFrame();
-        scene.idle(80);
-        scene.text(60, '所有同色的线缆都可以互相连接').attachKeyFrame();
-        scene.idle(80);
-        scene.world.showSection([0, 1, 2, 4, 1, 2], Direction.DOWN);
-        scene.idle(20);
-        scene.text(60, '所有颜色的线缆都可以和福鲁伊克斯线缆相连接');
-        scene.idle(80);
-        scene.world.showSection([0, 1, 3, 4, 1, 3], Direction.DOWN);
-        scene.text(60, '染色后不同颜色的线缆都不会连接').attachKeyFrame();
-        scene.idle(60);
-      }
-    );
+    .scene('createdelight:cable', 'AE中的线缆', 'createdelight:ponder_cable', (builder, util) => {
+      let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
+      scene.showBasePlate();
+      scene.idle(20);
+      scene.world.showSection([0, 1, 0, 4, 1, 1], Direction.DOWN);
+      scene.idle(20);
+      scene.text(60, '这些是AE的线缆……').attachKeyFrame();
+      scene.idle(80);
+      scene.text(60, '所有同色的线缆都可以互相连接').attachKeyFrame();
+      scene.idle(80);
+      scene.world.showSection([0, 1, 2, 4, 1, 2], Direction.DOWN);
+      scene.idle(20);
+      scene.text(60, '所有颜色的线缆都可以和福鲁伊克斯线缆相连接');
+      scene.idle(80);
+      scene.world.showSection([0, 1, 3, 4, 1, 3], Direction.DOWN);
+      scene.text(60, '染色后不同颜色的线缆都不会连接').attachKeyFrame();
+      scene.idle(60);
+    });
   event
     .create(['ae2:fluix_glass_cable', 'ae2:fluix_covered_cable'])
     .scene(
-      'createdelightcore:small_cable',
+      'createdelight:small_cable',
       '玻璃线缆与包层线缆',
-      'createdelightcore:ponder_small_cable',
+      'createdelight:ponder_small_cable',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();
@@ -59,9 +54,9 @@ Ponder.registry((event) => {
       }
     );
   event.create('ae2:fluix_covered_dense_cable').scene(
-    'createdelightcore:covered_dense_cable',
+    'createdelight:covered_dense_cable',
     '致密包层线缆',
-    'createdelightcore:ponder_covered_dense_cable',
+    'createdelight:ponder_covered_dense_cable',
 
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

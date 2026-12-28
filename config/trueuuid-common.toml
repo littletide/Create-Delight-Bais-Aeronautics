@@ -1,5 +1,5 @@
 [auth]
-	# Default: 10000
+	# Default: 30000
 	# Range: 1000 ~ 600000
 	timeoutMs = 10000
 	#false:超时踢出(默认)true:超时放行为离线
@@ -16,14 +16,17 @@
 	allowOfflineForUnknownOnly = true
 	#启用调试日志输出
 	debug = false
+	#mojang的反代地址,专门为那些不想给服务器开代理的人使用,默认为mojang地址
+	mojangReverseProxy = "https://sessionserver.mojang.com"
+	"yggdrasil.apiRootWhitelist" = []
 
 	[auth.recentIpGrace]
-		#启用“近期同 IP 成功”容错，在 TTL 内失败时临时按正版处理。
+		#启用“退出后同 IP 短时重连”容错，只在玩家退出后的 TTL 秒内临时沿用上次认证来源。
 		enabled = true
-		#“近期同 IP 成功”容错的 TTL 秒数。建议 60~600。
-		# Default: 300
-		# Range: 30 ~ 3600
-		ttlSeconds = 300
+		#退出游戏后允许同 IP 容错重连的秒数。默认 10 秒，避免长期误导为皮肤站/正版登录。
+		# Default: 10
+		# Range: 1 ~ 60
+		ttlSeconds = 60
 
 	[auth.nomojang]
 		#开启后关闭对 Mojang 会话服务的在线校验逻辑；同 IP 且近期有正版成功的名称按正版 UUID 处理，其余直接按离线进入处理。

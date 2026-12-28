@@ -32,6 +32,7 @@ ServerEvents.recipes((e) => {
     'cosmopolitan:general/block/iron_frozen_dessert_tub',
     'cosmopolitan:general/smithing/netherite_frozen_dessert_tub_from_copper',
     'cosmopolitan:general/smithing/netherite_frozen_dessert_tub_from_iron',
+    'cosmopolitan:brewinandchewin/fermenting/cream',
   ]);
   remove_recipes_type(e, ['cosmopolitan:tub_injecting']);
 
@@ -140,7 +141,7 @@ ServerEvents.recipes((e) => {
     e,
     'cosmopolitan:seasonal_ice_cream',
     'cosmopolitan:seasonal_ice_cream_sandwich',
-    'alexscavesup:sweetberry_ice_cream_scoop',
+    'alexscaves:sweetberry_ice_cream_scoop',
     'createdelightcore:pumpkin_ice_cream_scoop',
     'createdelightcore:beetroot_ice_cream_scoop'
   );
@@ -148,16 +149,16 @@ ServerEvents.recipes((e) => {
     e,
     'neapolitan:neapolitan_ice_cream',
     'cosmopolitan:neapolitan_ice_cream_sandwich',
-    'alexscavesup:vanilla_ice_cream_scoop',
+    'alexscaves:vanilla_ice_cream_scoop',
     'createdelightcore:strawberry_ice_cream_scoop',
-    'alexscavesup:chocolate_ice_cream_scoop'
+    'alexscaves:chocolate_ice_cream_scoop'
   );
   make_mixed_ice_cream(
     e,
     'collectorsreap:sunny_ice_cream',
     'cosmopolitan:sunny_ice_cream_sandwich',
     'createdelightcore:strawberry_ice_cream_scoop',
-    'alexscavesup:vanilla_ice_cream_scoop',
+    'alexscaves:vanilla_ice_cream_scoop',
     'collectorsreap:lucuma_ice_cream'
   );
   make_mixed_ice_cream(
@@ -267,12 +268,12 @@ ServerEvents.recipes((e) => {
 
   create
     .sequenced_assembly('cosmopolitan:neapolitan_ice_cream_bagel', 'bakeries:bagel', [
-      cd_deploy('bakeries:bagel', ['bakeries:bagel', 'alexscavesup:vanilla_ice_cream_scoop']),
+      cd_deploy('bakeries:bagel', ['bakeries:bagel', 'alexscaves:vanilla_ice_cream_scoop']),
       cd_deploy('bakeries:bagel', [
         'bakeries:bagel',
         'createdelightcore:strawberry_ice_cream_scoop',
       ]),
-      cd_deploy('bakeries:bagel', ['bakeries:bagel', 'alexscavesup:chocolate_ice_cream_scoop']),
+      cd_deploy('bakeries:bagel', ['bakeries:bagel', 'alexscaves:chocolate_ice_cream_scoop']),
       cd_deploy('bakeries:bagel', ['bakeries:bagel', 'bakeries:bagel']),
     ])
     .loops(1)
@@ -282,9 +283,9 @@ ServerEvents.recipes((e) => {
     .shapeless('cosmopolitan:neapolitan_ice_cream_bagel', [
       'bakeries:bagel',
       'bakeries:bagel',
-      'alexscavesup:vanilla_ice_cream_scoop',
+      'alexscaves:vanilla_ice_cream_scoop',
       'createdelightcore:strawberry_ice_cream_scoop',
-      'alexscavesup:chocolate_ice_cream_scoop',
+      'alexscaves:chocolate_ice_cream_scoop',
     ])
     .id('createdelightcore:shapeless/neapolitan_ice_cream_bagel');
 
@@ -478,18 +479,18 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:filling/golden_arbutus_berries');
   cutting(e, 'minecraft:fern', [
     'minecraft:wheat_seeds',
-    CreateItem.of('alexscavesup:fiddlehead', 0.75),
-    CreateItem.of('alexscavesup:fiddlehead', 0.25),
+    CreateItem.of('alexscaves:fiddlehead', 0.75),
+    CreateItem.of('alexscaves:fiddlehead', 0.25),
   ]);
   cutting(e, 'minecraft:large_fern', [
     'minecraft:wheat_seeds',
-    'alexscavesup:fiddlehead',
-    CreateItem.of('alexscavesup:fiddlehead', 0.25),
+    'alexscaves:fiddlehead',
+    CreateItem.of('alexscaves:fiddlehead', 0.25),
   ]);
-  cutting(e, 'alexscavesup:curly_fern', [
+  cutting(e, 'alexscaves:curly_fern', [
     'minecraft:wheat_seeds',
-    'alexscavesup:fiddlehead',
-    CreateItem.of('alexscavesup:fiddlehead', 0.25),
+    'alexscaves:fiddlehead',
+    CreateItem.of('alexscaves:fiddlehead', 0.25),
   ]);
 
   e.recipes.minecraft
@@ -554,7 +555,7 @@ ServerEvents.recipes((e) => {
     ])
     .id('createdelightcore:filling/tuber_puree_cone_with_confiture');
   kubejs
-    .shaped('alexscavesup:wafer_cookie_block', ['AA', 'AA'], {
+    .shaped('alexscaves:wafer_cookie_block', ['AA', 'AA'], {
       A: 'cosmopolitan:wafer',
     })
     .id('createdelightcore:wafer_cookie_block');
@@ -591,7 +592,7 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:shapeless/ice_cream_float');
   cd_deploy('cosmopolitan:ice_cream_float', [
     'cosmopolitan:spring_soda',
-    'alexscavesup:vanilla_ice_cream_scoop',
+    'alexscaves:vanilla_ice_cream_scoop',
   ]).id('createdelightcore:filling/ice_cream_float');
   kubejs
     .shapeless('cosmopolitan:snow_cone', [

@@ -15,7 +15,7 @@ sectionRenderDistance = 16
 #Default is based on CPU core count.
 # Default: 9
 # Range: 1 ~ 14
-serviceThreads = 9
+serviceThreads = 1
 #Subdivision size for LOD rendering (28-256)
 #Lower = more detailed LODs but more GPU load
 # Default: 28.0

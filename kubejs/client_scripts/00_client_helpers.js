@@ -42,14 +42,41 @@ function cdViewerAdd(type, cb) {
 function cdViewerRemove(type, cb) {
   // KubeJS 7 的 RemoveEntriesKubeEvent 只有 remove(Context, Object)，一次只能吃一个原料。
   // 旧写法把整批 JS 数组当单个原料传进去，会抛 Failed to read ingredient from NativeArray。
+  // [K15] 字符串 id 先查注册表是否存在（不存在的直接跳过并 info 一次），避免 e.remove 抛异常刷 WARN。
+  const missingLogged = {};
   try {
     RecipeViewerEvents.removeEntries(type, (e) => {
       const one = (x) => {
         try {
           if (x === null || x === undefined) return;
-          if (typeof x !== 'string' && typeof x.getItem !== 'function' && typeof x.length === 'number') {
+          if (
+            typeof x !== 'string' &&
+            typeof x.getItem !== 'function' &&
+            typeof x.length === 'number'
+          ) {
             for (let i = 0; i < x.length; i++) one(x[i]);
             return;
+          }
+          if (typeof x === 'string') {
+            const raw = x.trim();
+            if (raw.length === 0) return;
+            if (raw.charAt(0) !== '#') {
+              let reg = null;
+              if (type === 'item') reg = BuiltInRegistries.ITEM;
+              else if (type === 'fluid') reg = BuiltInRegistries.FLUID;
+              else if (type === 'block') reg = BuiltInRegistries.BLOCK;
+              if (reg != null) {
+                const rl = Java.loadClass('net.minecraft.resources.ResourceLocation').tryParse(raw);
+                if (rl == null || !reg.containsKey(rl)) {
+                  const key = type + ':' + raw;
+                  if (!missingLogged[key]) {
+                    missingLogged[key] = true;
+                    console.info('[RecipeViewer] remove 跳过不存在的 ' + key);
+                  }
+                  return;
+                }
+              }
+            }
           }
           e.remove(x);
         } catch (err) {

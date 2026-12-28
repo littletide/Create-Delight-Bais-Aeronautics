@@ -12,5 +12,5 @@ ServerEvents.tags('minecraft:item', (e) => {
     'vintagedelight:cucumber_seeds',
     'vintagedelight:ghost_pepper_seeds'
   );
-  e.add('vintagedelight:sweet_jam_bottles', '#fruitsdelight:jelly');
+  e.add('vintagedelight:sweet_jam_bottles', '#fruitsdelight:jam');
 });

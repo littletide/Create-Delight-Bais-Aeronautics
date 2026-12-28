@@ -3774,7 +3774,12 @@
           "TradeType": "SALE",
           "SellItem": {
             "id": "createdelightcore:order_seal",
-            "count": 1
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "human"
+              }
+            }
           },
           "Price": {
             "Value": [
@@ -3790,8 +3795,221 @@
         {
           "TradeType": "SALE",
           "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "elven"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "dwarven"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "monster"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "drink"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "dessert"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "staple"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 2
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "feast"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
             "id": "createdelightcore:order_clause",
-            "count": 1
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "specialty_supply"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 4
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "banquet_assortment"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "small_premium"
+              }
+            }
           },
           "Price": {
             "Value": [
@@ -3802,7 +4020,120 @@
             ],
             "Chain": "main",
             "type": "lightmanscurrency:coins"
-          }
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "bulk_purchase"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 8
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "quality_inspection"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 7
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "reputation_priority"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createdelightcore:order_clause",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderClause": "cash_settlement"
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 6
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          },
+          "Rules": [
+            {
+              "Type": "lightmanscurrency:player_list"
+            }
+          ]
         },
         {
           "TradeType": "SALE",
@@ -3853,6 +4184,182 @@
             ],
             "Chain": "main",
             "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "human"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "elven"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "dwarven"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "monster"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "drink"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "dessert"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "staple"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 1,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
+          }
+        },
+        {
+          "TradeType": "BARTER",
+          "SellItem": {
+            "id": "createdelightcore:order_seal",
+            "count": 1,
+            "components": {
+              "minecraft:custom_data": {
+                "OrderSeal": "feast"
+              }
+            }
+          },
+          "BarterItem": {
+            "id": "lightmanscurrency:ticket",
+            "count": 2,
+            "components": {
+              "lightmanscurrency:ticket_data": {
+                "TicketID": -10,
+                "TicketColor": 14464140
+              }
+            }
           }
         }
       ]

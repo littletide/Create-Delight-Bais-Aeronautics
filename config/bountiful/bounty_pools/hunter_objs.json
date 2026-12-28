@@ -145,7 +145,7 @@
 		},
 		"hunter_obj_teletor": {
 			"type": "entity",
-			"content": "alexscavesup:teletor",
+			"content": "alexscaves:teletor",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -156,7 +156,7 @@
 		},
 		"hunter_obj_boundroid": {
 			"type": "entity",
-			"content": "alexscavesup:boundroid",
+			"content": "alexscaves:boundroid",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -167,7 +167,7 @@
 		},
 		"hunter_obj_notor": {
 			"type": "entity",
-			"content": "alexscavesup:notor",
+			"content": "alexscaves:notor",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -178,7 +178,7 @@
 		},
 		"hunter_obj_ferrouslime": {
 			"type": "entity",
-			"content": "alexscavesup:ferrouslime",
+			"content": "alexscaves:ferrouslime",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -189,7 +189,7 @@
 		},
 		"hunter_obj_magnetron": {
 			"type": "entity",
-			"content": "alexscavesup:magnetron",
+			"content": "alexscaves:magnetron",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -200,7 +200,7 @@
 		},
 		"hunter_obj_licowitch": {
 			"type": "entity",
-			"content": "alexscavesup:licowitch",
+			"content": "alexscaves:licowitch",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -211,7 +211,7 @@
 		},
 		"hunter_obj_caramel_cube": {
 			"type": "entity",
-			"content": "alexscavesup:caramel_cube",
+			"content": "alexscaves:caramel_cube",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -222,7 +222,7 @@
 		},
 		"hunter_obj_gumbeeper": {
 			"type": "entity",
-			"content": "alexscavesup:gumbeeper",
+			"content": "alexscaves:gumbeeper",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -233,7 +233,7 @@
 		},
 		"hunter_obj_caniac": {
 			"type": "entity",
-			"content": "alexscavesup:caniac",
+			"content": "alexscaves:caniac",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -244,7 +244,7 @@
 		},
 		"hunter_obj_brainiac": {
 			"type": "entity",
-			"content": "alexscavesup:brainiac",
+			"content": "alexscaves:brainiac",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -255,7 +255,7 @@
 		},
 		"hunter_obj_nucleeper": {
 			"type": "entity",
-			"content": "alexscavesup:nucleeper",
+			"content": "alexscaves:nucleeper",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -266,7 +266,7 @@
 		},
 		"hunter_obj_underzealot": {
 			"type": "entity",
-			"content": "alexscavesup:underzealot",
+			"content": "alexscaves:underzealot",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -277,7 +277,7 @@
 		},
 		"hunter_obj_vesper": {
 			"type": "entity",
-			"content": "alexscavesup:vesper",
+			"content": "alexscaves:vesper",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -288,7 +288,7 @@
 		},
 		"hunter_obj_corrodent": {
 			"type": "entity",
-			"content": "alexscavesup:corrodent",
+			"content": "alexscaves:corrodent",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -299,7 +299,7 @@
 		},
 		"hunter_obj_watcher": {
 			"type": "entity",
-			"content": "alexscavesup:watcher",
+			"content": "alexscaves:watcher",
             "rarity": "RARE",
 			"amount": {
 				"min": 1,
@@ -387,7 +387,7 @@
 		},
 		"hunter_obj_hullbreaker": {
 			"type": "entity",
-			"content": "alexscavesup:hullbreaker",
+			"content": "alexscaves:hullbreaker",
             "rarity": "EPIC",
 			"amount": {
 				"min": 1,
@@ -398,7 +398,7 @@
 		},
 		"hunter_obj_gum_worm": {
 			"type": "entity",
-			"content": "alexscavesup:gum_worm",
+			"content": "alexscaves:gum_worm",
             "rarity": "EPIC",
 			"amount": {
 				"min": 1,
@@ -420,7 +420,7 @@
 		},
 		"hunter_obj_luxtructosaurus": {
 			"type": "entity",
-			"content": "alexscavesup:luxtructosaurus",
+			"content": "alexscaves:luxtructosaurus",
             "rarity": "LEGENDARY",
 			"amount": {
 				"min": 1,

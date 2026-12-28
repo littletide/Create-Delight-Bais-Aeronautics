@@ -125,6 +125,13 @@ if (global.hasMod('youkaishomecoming')) {
         '2x youkaishomecoming:raw_lamprey_fillet',
       ])
       .id(id('cutting/raw_lamprey'));
+    if (global.hasMod('vintagedelight')) {
+      farmersdelight
+        .cutting('vintagedelight:cucumber_noodles', Ingredient.of('#c:tools/knife'), [
+          '2x youkaishomecoming:cucumber_slice',
+        ])
+        .id(id('cutting/cucumber_noodles'));
+    }
 
     create
       .crushing(
@@ -285,38 +292,9 @@ if (global.hasMod('youkaishomecoming')) {
         .id(id('sequenced_assembly/red_velvet_cake'));
     }
 
-    if (global.hasMod('vintagedelight')) {
-      event
-        .custom({
-          type: 'youkaishomecoming:simple_fermentation',
-          ingredients: [{ tag: 'c:mushrooms' }],
-          inputFluid: {
-            amount: 1000,
-            id: 'youkaishomecoming:mio',
-          },
-          outputFluid: {
-            amount: 1000,
-            id: 'createdelightcore:vinegar',
-          },
-          results: [{ count: 4, id: 'vintagedelight:organic_mash' }],
-          time: 2400,
-        })
-        .id(id('simple_fermentation/vinegar'));
-    }
+    // [CDPRCA 3B] 旧 mio 制醋迁移到统一制醋配方（粮食/淇酒 + 干酵母）。
 
     if (global.hasMod('createdieselgenerators')) {
-      dieselFermenting(
-        'mio',
-        Fluid.of('youkaishomecoming:mio', 1000),
-        [
-          Ingredient.of('#c:crops/rice'),
-          Ingredient.of('#c:crops/rice'),
-          Ingredient.of('#c:crops/rice'),
-          Ingredient.of('#c:crops/rice'),
-          Fluid.water(1000),
-        ],
-        1800
-      );
       dieselFermenting(
         'soy_sauce',
         Fluid.of('youkaishomecoming:soy_sauce', 1000),
@@ -329,12 +307,35 @@ if (global.hasMod('youkaishomecoming')) {
         ],
         1800
       );
-      if (global.hasMod('vintagedelight')) {
+      // 与森罗酒桶、东北乐事大缸统一制醋比例：每 250 mB 醋需 1 份主料 + 1 份干酵母。
+      if (global.itemExists('createdelightcore:dry_yeast')) {
         dieselFermenting(
-          'vinegar',
-          ['4x vintagedelight:organic_mash', Fluid.of('createdelightcore:vinegar', 1000)],
-          [Ingredient.of('#c:mushrooms'), Fluid.of('youkaishomecoming:mio', 1000)],
-          1800
+          'vinegar_from_grains',
+          [Fluid.of('createdelightcore:vinegar', 1000)],
+          [
+            Ingredient.of('#createdelightcore:vinegar_grains'),
+            Ingredient.of('#createdelightcore:vinegar_grains'),
+            Ingredient.of('#createdelightcore:vinegar_grains'),
+            Ingredient.of('#createdelightcore:vinegar_grains'),
+            'createdelightcore:dry_yeast',
+            'createdelightcore:dry_yeast',
+            'createdelightcore:dry_yeast',
+            'createdelightcore:dry_yeast',
+            Fluid.water(1000),
+          ],
+          1200
+        );
+        dieselFermenting(
+          'vinegar_from_mio',
+          [Fluid.of('createdelightcore:vinegar', 1000)],
+          [
+            'createdelightcore:dry_yeast',
+            'createdelightcore:dry_yeast',
+            'createdelightcore:dry_yeast',
+            'createdelightcore:dry_yeast',
+            Fluid.of('youkaishomecoming:mio', 1000),
+          ],
+          600
         );
       }
     }
@@ -346,6 +347,61 @@ if (global.hasMod('youkaishomecoming')) {
           Ingredient.of('#c:tea_leaves/black'),
         ])
         .id(id('mixing/scarlet_tea'));
+      // 1.21.1 妖归没有 youkaishomecoming:red_circle_danmaku 物品（仅模型 json 残留）：无该物品时整条配方不生成
+      if (cd_item_ok('youkaishomecoming:red_circle_danmaku')) {
+        remove_recipes_id(event, ['youkaishomecoming:simple_fermentation/scarlet_mist']);
+        event
+          .custom({
+            type: 'youkaishomecoming:simple_fermentation',
+            ingredients: [
+              { item: 'minecraft:rose_bush' },
+              { item: 'minecraft:rose_bush' },
+              { item: 'minecraft:poppy' },
+              { item: 'youkaishomecoming:red_circle_danmaku' },
+              { item: 'youkaishomecoming:red_circle_danmaku' },
+            ],
+            inputFluid: {
+              amount: 1000,
+              id: 'butchercraft:blood_fluid',
+            },
+            outputFluid: {
+              amount: 1000,
+              id: 'youkaishomecoming:scarlet_mist',
+            },
+            results: [],
+            time: 3600,
+          })
+          .id(id('simple_fermentation/scarlet_mist'));
+      }
+    }
+    // [CDPRCA 3B] 清酒/黄酒统一到森罗酒桶体系。
+    if (global.CDYoukaiDrinks && global.CDYoukaiDrinks.length) {
+      remove_recipes_id(
+        event,
+        global.CDYoukaiDrinks.map((drink) => drink.item)
+      );
+      global.CDYoukaiDrinks.forEach((drink) => {
+        cdAlcoholBarrelBatch(event, drink.item, drink.container, drink.barrel);
+      });
+      try {
+        if (
+          cdFluidExists('createdelightcore:scarlet_mist_wort') &&
+          cdFluidExists('butchercraft:blood_fluid') &&
+          cd_item_ok('youkaishomecoming:red_circle_danmaku')
+        ) {
+          create
+            .mixing(Fluid.of('createdelightcore:scarlet_mist_wort', 1000), [
+              Fluid.of('butchercraft:blood_fluid', 1000),
+              '2x minecraft:rose_bush',
+              'minecraft:poppy',
+              '2x youkaishomecoming:red_circle_danmaku',
+            ])
+            .processingTime(80)
+            .id('createdelightcore:alcohol_preparation/scarlet_mist_wort');
+        }
+      } catch (e) {
+        console.warn('[CDPRCA 3B] scarlet_mist_wort mixing skipped: ' + e);
+      }
     }
     if (global.hasMod('fruitsdelight')) {
       create

@@ -97,7 +97,7 @@
           }
         },
         {
-          "biome": "alexscavesup:abyssal_chasm",
+          "biome": "alexscaves:abyssal_chasm",
           "parameters": {
             "temperature": [
               -2,

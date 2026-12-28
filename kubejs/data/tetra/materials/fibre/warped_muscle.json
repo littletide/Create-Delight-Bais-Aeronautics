@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "items": [ "alexsmobsup:warped_muscle" ]
+        "items": [ "alexsmobs:warped_muscle" ]
     },
     "requiredTools": {
         "cut": "minecraft:iron"

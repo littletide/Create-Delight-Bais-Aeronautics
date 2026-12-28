@@ -183,13 +183,7 @@ function getOrderSubmissionTraitStorage(machine, name) {
 }
 
 function isOrderSubmissionStackEmpty(stack) {
-  return (
-    stack == null ||
-    stack.empty ||
-    (stack.isEmpty && stack.isEmpty()) ||
-    (stack.is && stack.is('air')) ||
-    stack.count <= 0
-  );
+  return stack == null || stack.empty || (stack.isEmpty && stack.isEmpty()) || stack.count <= 0;
 }
 
 function isOrderSubmissionPackage(stack) {
@@ -198,12 +192,12 @@ function isOrderSubmissionPackage(stack) {
 
 function findOrderInSubmissionStack(stack) {
   if (isOrderSubmissionStackEmpty(stack)) return null;
-  if (stack.is('createdelightcore:order')) return stack;
+  if (String(stack.id) == 'createdelightcore:order') return stack;
   if (!stack.hasTag('create:packages')) return null;
 
   let found = null;
   global.CDServerJavaClasses.$PackageItem.getContents(stack).allItems.forEach((content) => {
-    if (found == null && content.is('createdelightcore:order')) found = content;
+    if (found == null && String(content.id) == 'createdelightcore:order') found = content;
   });
   return found;
 }
@@ -376,8 +370,10 @@ function isOrderSubmissionOrderStack(stack) {
 
 function getOrderSubmissionOrderInfo(stack) {
   let orderStack = findOrderInSubmissionStack(stack);
-  if (orderStack == null || orderStack.nbt == null) return null;
-  return orderStack.nbt.createdelightOrderInfo;
+  if (orderStack == null) return null;
+  let orderData = orderStack.getCustomData();
+  if (!orderData.contains('createdelightOrderInfo')) return null;
+  return orderData.getCompound('createdelightOrderInfo');
 }
 
 function isOrderSubmissionValidOrder(stack) {
@@ -402,7 +398,7 @@ function setOrderSubmissionStorageFilters(machine) {
 
   let orderReturn = getOrderSubmissionTraitStorage(machine, ORDER_SUBMISSION_TRAITS.orderReturn);
   if (orderReturn != null)
-    orderReturn.setFilter((item) => item != null && item.is('createdelightcore:order'));
+    orderReturn.setFilter((item) => item != null && String(item.id) == 'createdelightcore:order');
 
   let packageReturn = getOrderSubmissionTraitStorage(
     machine,
@@ -557,7 +553,7 @@ function getOrderSubmissionStacks(storage, predicate) {
 
 function getOrderSubmissionStackFingerprint(stack) {
   if (isOrderSubmissionStackEmpty(stack)) return 'empty';
-  let nbt = stack.nbt == null ? '' : stack.nbt.toString();
+  let nbt = stack.getCustomData().toString();
   return `${stack.id}|${stack.count}|${nbt}`;
 }
 

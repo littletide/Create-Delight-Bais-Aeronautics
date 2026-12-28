@@ -3,7 +3,7 @@
     "0": {
       "title": "打开钱包",
       "icon": {
-        "stack": "{Count:1b,id:\"lightmanscurrency:wallet_leather\"}"
+        "stack": "{count:1,id:\"lightmanscurrency:wallet_leather\"}"
       },
       "action": {
         "key": {
@@ -15,11 +15,11 @@
     "1": {
       "title": "打开背包",
       "icon": {
-        "stack": "{Count:1b,id:\"sophisticatedbackpacks:backpack\"}"
+        "stack": "{count:1,id:\"sophisticatedbackpacks:backpack\"}"
       },
       "action": {
         "key": {
-          "key": "keybind.sophisticatedbackpacks.open_backpack",
+          "key": "key.sophisticatedbackpacks.open_backpack",
           "toggle": false
         }
       }
@@ -27,7 +27,7 @@
     "2": {
       "title": "打开AE无线终端",
       "icon": {
-        "stack": "{Count:1b,id:\"ae2:wireless_crafting_terminal\"}"
+        "stack": "{count:1,id:\"ae2:wireless_crafting_terminal\"}"
       },
       "action": {
         "key": {
@@ -39,7 +39,7 @@
     "3": {
       "title": "打开交易终端",
       "icon": {
-        "stack": "{Count:1b,id:\"lightmanscurrency:portable_gem_terminal\"}"
+        "stack": "{count:1,id:\"lightmanscurrency:portable_gem_terminal\"}"
       },
       "action": {
         "command": {
@@ -51,7 +51,7 @@
     "4": {
       "title": "打开全息球",
       "icon": {
-        "stack": "{Count:1b,id:\"tetra:basic_workbench\"}"
+        "stack": "{count:1,id:\"tetra:basic_workbench\"}"
       },
       "action": {
         "command": {
@@ -63,7 +63,7 @@
     "5": {
       "title": "开关武器挖掘方块的能力",
       "icon": {
-        "stack": "{Count:1b,id:\"minecraft:netherite_sword\",tag:{Damage:0}}"
+        "stack": "{count:1,id:\"minecraft:netherite_sword\"}"
       },
       "action": {
         "key": {
@@ -75,7 +75,7 @@
     "6": {
       "title": "离开载具（沉浸式飞机）",
       "icon": {
-        "stack": "{Count:1b,id:\"immersive_aircraft:cargo_airship\"}"
+        "stack": "{count:1,id:\"immersive_aircraft:cargo_airship\"}"
       },
       "action": {
         "key": {
@@ -87,7 +87,7 @@
     "7": {
       "title": "打开地图",
       "icon": {
-        "stack": "{Count:1b,id:\"minecraft:filled_map\"}"
+        "stack": "{count:1,id:\"minecraft:filled_map\"}"
       },
       "action": {
         "key": {
@@ -99,7 +99,7 @@
     "8": {
       "title": "打开任务",
       "icon": {
-        "stack": "{Count:1b,id:\"ftbquests:book\"}"
+        "stack": "{count:1,id:\"ftbquests:book\"}"
       },
       "action": {
         "key": {
@@ -111,7 +111,7 @@
     "9": {
       "title": "传送回home",
       "icon": {
-        "stack": "{Count:1b,id:\"minecraft:compass\"}"
+        "stack": "{count:1,id:\"minecraft:compass\"}"
       },
       "action": {
         "command": {

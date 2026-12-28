@@ -24,7 +24,7 @@ ServerEvents.tags('item', (e) => {
     'eclipticseasons:crops/all_seasons',
     'neapolitan:vanilla_pods',
     'minersdelight:cave_carrot',
-    'alexscavesup:fiddlehead'
+    'alexscaves:fiddlehead'
   );
   e.add(
     'eclipticseasons:crops/spring_autumn',

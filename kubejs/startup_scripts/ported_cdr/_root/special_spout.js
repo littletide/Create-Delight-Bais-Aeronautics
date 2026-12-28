@@ -22,14 +22,20 @@ function getFuelMultipler(fluid) {
  * @param {boolean} simulate
  * @param {Internal.ItemStack} item
  */
+// 1.21.1：物品自定义 NBT 已改为 minecraft:custom_data 数据组件（此二函数暂无调用处，仅做接口适配）
+function getSpoutCustomData(item) {
+  let data = item.getCustomData();
+  return data == null ? new global.CDServerJavaClasses.$CompoundTag() : data;
+}
+
 function fillWater(fluid, simulate, item) {
-  if (!item.nbt.tagWater) {
-    item.nbt.tagWater = 0;
-  }
-  let fluidAmount = Math.min(1600 - item.nbt.tagWater, fluid.amount / 10) * 10;
+  let data = getSpoutCustomData(item);
+  let stored = data.contains('tagWater') ? data.getInt('tagWater') : 0;
+  let fluidAmount = Math.min(1600 - stored, fluid.amount / 10) * 10;
   if (fluidAmount > 0) {
     if (!simulate) {
-      item.nbt.tagWater += fluidAmount / 10;
+      data.putInt('tagWater', stored + fluidAmount / 10);
+      item.setCustomData(data);
     }
     return fluidAmount;
   }
@@ -42,14 +48,15 @@ function fillWater(fluid, simulate, item) {
  * @param {Internal.ItemStack} item
  */
 function fillFuel(fluid, simulate, item) {
-  if (!item.nbt.tagFuel) {
-    item.nbt.tagFuel = 0;
-  }
   let fuelMultipler = getFuelMultipler(fluid);
-  let fluidAmount = Math.min(1600 - item.nbt.tagFuel, fluid.amount / 10 / fuelMultipler) * 10;
+  if (fuelMultipler <= 0) return 0;
+  let data = getSpoutCustomData(item);
+  let stored = data.contains('tagFuel') ? data.getInt('tagFuel') : 0;
+  let fluidAmount = Math.min(1600 - stored, fluid.amount / 10 / fuelMultipler) * 10;
   if (fluidAmount > 0) {
     if (!simulate) {
-      item.nbt.tagFuel += fluidAmount / 10;
+      data.putInt('tagFuel', stored + fluidAmount / 10);
+      item.setCustomData(data);
     }
     return fluidAmount * fuelMultipler;
   }
@@ -113,33 +120,33 @@ CreateEvents.spoutHandler((e) => {
   // )
   e.add(
     'createdelightcore:sulfur_spout_interaction', // ID
-    'alexscavesup:sulfur', // 目標方塊
+    'alexscaves:sulfur', // 目標方塊
     (block, fluid, simulate) => {
       let level = block.level;
       let upPos = block.pos.above();
       let upBlock = level.getBlock(upPos);
       if (
-        fluid.id === 'alexscavesup:acid' &&
+        fluid.id === 'alexscaves:acid' &&
         fluid.amount >= 10 &&
-        upBlock.getId() !== 'alexscavesup:sulfur_cluster'
+        upBlock.getId() !== 'alexscaves:sulfur_cluster'
       ) {
         if (!simulate) {
           if (level.getRandom().nextInt(3) == 0) {
             if (upBlock.getId() === 'minecraft:air')
               level.server.runCommandSilent(
-                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscavesup:sulfur_bud_small`
+                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscaves:sulfur_bud_small`
               );
-            else if (upBlock.getId() === 'alexscavesup:sulfur_bud_small')
+            else if (upBlock.getId() === 'alexscaves:sulfur_bud_small')
               level.server.runCommandSilent(
-                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscavesup:sulfur_bud_medium`
+                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscaves:sulfur_bud_medium`
               );
-            else if (upBlock.getId() === 'alexscavesup:sulfur_bud_medium')
+            else if (upBlock.getId() === 'alexscaves:sulfur_bud_medium')
               level.server.runCommandSilent(
-                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscavesup:sulfur_bud_large`
+                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscaves:sulfur_bud_large`
               );
-            else if (upBlock.getId() === 'alexscavesup:sulfur_bud_large')
+            else if (upBlock.getId() === 'alexscaves:sulfur_bud_large')
               level.server.runCommandSilent(
-                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscavesup:sulfur_cluster`
+                `/execute in ${level.dimension} run setblock ${upPos.x} ${upPos.y} ${upPos.z} alexscaves:sulfur_cluster`
               );
           }
         }

@@ -81,9 +81,9 @@ ServerEvents.recipes((event) => {
 
   mbd
     .big_centrifugation()
-    .inputItems('alexscavesup:unrefined_waste')
-    .outputItems('3x alexscavesup:uranium_shard')
-    .outputFluids('250x alexscavesup:acid')
+    .inputItems('alexscaves:unrefined_waste')
+    .outputItems('3x alexscaves:uranium_shard')
+    .outputFluids('250x alexscaves:acid')
     .duration(500)
     .id('createdelightcore:big_centrifugation/unrefined_waste');
 

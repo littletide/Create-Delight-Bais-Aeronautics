@@ -1,12 +1,5 @@
 if (
-  global.hasAllMods([
-    'create_fantasizing',
-    'create',
-    'create_sa',
-    'alexscavesup',
-    'ae2',
-    'megacells',
-  ])
+  global.hasAllMods(['create_fantasizing', 'create', 'create_sa', 'alexscaves', 'ae2', 'megacells'])
 ) {
   ServerEvents.recipes((event) => {
     const { create, kubejs } = event.recipes;
@@ -32,7 +25,7 @@ if (
 
     kubejs
       .shaped('create_fantasizing:sturdy_conduit', ['A', 'B', 'C'], {
-        A: 'alexscavesup:enigmatic_engine',
+        A: 'alexscaves:enigmatic_engine',
         B: 'create_sa:hydraulic_engine',
         C: 'create:sturdy_sheet',
       })
@@ -62,7 +55,7 @@ if (
           cd_step_deploying(
             'create_fantasizing:incomplete_compact_hydraulic_engine',
             'create_fantasizing:incomplete_compact_hydraulic_engine',
-            'alexscavesup:sea_glass_shards'
+            'alexscaves:sea_glass_shards'
           ),
           cd_step_filling(
             'create_fantasizing:incomplete_compact_hydraulic_engine',

@@ -1,9 +1,9 @@
 Ponder.registry((e) => {
   e.create('ae2:io_port')
     .scene(
-      'createdelightcore:io_port',
+      'createdelight:io_port',
       '使用IO端口整理存储',
-      'createdelightcore:ponder_io_port',
+      'createdelight:ponder_io_port',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.world.showSection([0, 0, 0, 9, 0, 9], Direction.UP);
@@ -33,9 +33,9 @@ Ponder.registry((e) => {
       }
     )
     .scene(
-      'createdelightcore:io_port_output',
+      'createdelight:io_port_output',
       '使用IO端口输出大量物品',
-      'createdelightcore:ponder_io_port_output',
+      'createdelight:ponder_io_port_output',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();

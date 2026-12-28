@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:pumpkin_pie"
-            ]
+            "items": "minecraft:pumpkin_pie"
           }
         ]
       },
@@ -21,19 +19,20 @@
     }
   },
   "display": {
-    "announce_to_chat": true,
     "description": {
       "translate": "advancement.eclipticseasons.autumn_pumpkin_pie.desc"
     },
-    "frame": "task",
-    "hidden": false,
     "icon": {
-      "item": "minecraft:pumpkin_pie"
+      "count": 1,
+      "id": "minecraft:pumpkin_pie"
     },
     "show_toast": false,
     "title": {
       "translate": "advancement.eclipticseasons.autumn_pumpkin_pie"
-    }
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
   },
   "requirements": [
     [

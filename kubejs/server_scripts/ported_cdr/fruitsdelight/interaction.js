@@ -1,6 +1,6 @@
 BlockEvents.rightClicked('minecraft:water_cauldron', (e) => {
   const { player } = e;
-  if (player.getMainHandItem().is('fruitsdelight:lemon_slice')) {
+  if (String(player.getMainHandItem().id) == 'fruitsdelight:lemon_slice') {
     player.swing();
     player.sendData('kubejs_player_playsound', {
       soundEvent: 'block.bubble_column.upwards_ambient',
@@ -34,7 +34,7 @@ fruit_list.forEach((fruit) => {
   BlockEvents.rightClicked('minecraft:water_cauldron', (e) => {
     const { player } = e;
     const heldItem = player.getMainHandItem();
-    if (heldItem.is('fruitsdelight:' + fruit.split(':')[1].split('_')[0] + '_jelly')) {
+    if (String(heldItem.id) == 'fruitsdelight:' + fruit.split(':')[1].split('_')[0] + '_jelly') {
       player.swing();
       player.sendData('kubejs_player_playsound', {
         soundEvent: 'minecraft:block.honey_block.place',
@@ -46,7 +46,7 @@ fruit_list.forEach((fruit) => {
     const { player, block } = e;
     const isHeated = block.getDown().hasTag('farmersdelight:heat_sources');
     const heldItem = player.getMainHandItem();
-    if (heldItem.is(fruit) && isHeated) {
+    if (String(heldItem.id) == fruit && isHeated) {
       player.swing();
       player.sendData('kubejs_player_playsound', {
         soundEvent: 'block.bubble_column.upwards_ambient',
@@ -60,13 +60,13 @@ fruit_list.forEach((fruit) => {
     const heldItem = player.getMainHandItem();
     const cauldron_level = block.properties.get('level');
     if (isHeated) {
-      if (heldItem.is(fruit) && cauldron_level < 12) {
+      if (String(heldItem.id) == fruit && cauldron_level < 12) {
         player.swing();
         player.sendData('kubejs_player_playsound', {
           soundEvent: 'block.bubble_column.upwards_ambient',
         });
       }
-      if (heldItem.is('minecraft:sugar') && cauldron_level == 12) {
+      if (String(heldItem.id) == 'minecraft:sugar' && cauldron_level == 12) {
         player.swing();
         player.sendData('kubejs_player_playsound', {
           soundEvent: 'minecraft:block.honey_block.place',
@@ -74,7 +74,7 @@ fruit_list.forEach((fruit) => {
       }
     }
     if (
-      heldItem.is('fruitsdelight:' + fruit.split(':')[1].split('_')[0] + '_jelly') &&
+      String(heldItem.id) == 'fruitsdelight:' + fruit.split(':')[1].split('_')[0] + '_jelly' &&
       cauldron_level < 12
     ) {
       player.swing();
@@ -91,14 +91,14 @@ fruit_list.forEach((fruit) => {
       const isHeated = block.getDown().hasTag('farmersdelight:heat_sources');
       const heldItem = player.getMainHandItem();
       if (isHeated) {
-        if (heldItem.is('minecraft:slime_ball')) {
+        if (String(heldItem.id) == 'minecraft:slime_ball') {
           player.swing();
           player.sendData('kubejs_player_playsound', {
             soundEvent: 'minecraft:block.slime_block.place',
           });
         }
       }
-      if (heldItem.is('minecraft:glass_bottle')) {
+      if (String(heldItem.id) == 'minecraft:glass_bottle') {
         player.swing();
         player.sendData('kubejs_player_playsound', {
           soundEvent: 'minecraft:block.honey_block.place',
@@ -112,7 +112,7 @@ fruit_list.forEach((fruit) => {
     (e) => {
       const { player } = e;
       const heldItem = player.getMainHandItem();
-      if (heldItem.is('minecraft:bowl')) {
+      if (String(heldItem.id) == 'minecraft:bowl') {
         player.swing();
         player.sendData('kubejs_player_playsound', {
           soundEvent: 'minecraft:block.slime_block.place',
@@ -126,7 +126,10 @@ special_fruit.forEach((fruit) => {
   BlockEvents.rightClicked('minecraft:water_cauldron', (e) => {
     const { player } = e;
     const heldItem = player.getMainHandItem();
-    if (heldItem.is('fruitsdelight:' + fruit.split(':')[1].split('_')[0] + 'berry_jelly')) {
+    if (
+      String(heldItem.id) ==
+      'fruitsdelight:' + fruit.split(':')[1].split('_')[0] + 'berry_jelly'
+    ) {
       player.swing();
       player.sendData('kubejs_player_playsound', {
         soundEvent: 'minecraft:block.honey_block.place',
@@ -138,7 +141,7 @@ special_fruit.forEach((fruit) => {
     const { player, block } = e;
     const isHeated = block.getDown().hasTag('farmersdelight:heat_sources');
     const heldItem = player.getMainHandItem();
-    if (heldItem.is(fruit) && isHeated) {
+    if (String(heldItem.id) == fruit && isHeated) {
       player.swing();
       player.sendData('kubejs_player_playsound', {
         soundEvent: 'block.bubble_column.upwards_ambient',
@@ -154,13 +157,13 @@ special_fruit.forEach((fruit) => {
       const heldItem = player.getMainHandItem();
       const cauldron_level = block.properties.get('level');
       if (isHeated) {
-        if (heldItem.is(fruit) && cauldron_level < 12) {
+        if (String(heldItem.id) == fruit && cauldron_level < 12) {
           player.swing();
           player.sendData('kubejs_player_playsound', {
             soundEvent: 'block.bubble_column.upwards_ambient',
           });
         }
-        if (heldItem.is('minecraft:sugar') && cauldron_level == 12) {
+        if (String(heldItem.id) == 'minecraft:sugar' && cauldron_level == 12) {
           player.swing();
           player.sendData('kubejs_player_playsound', {
             soundEvent: 'minecraft:block.honey_block.place',
@@ -168,7 +171,8 @@ special_fruit.forEach((fruit) => {
         }
       }
       if (
-        heldItem.is('fruitsdelight:' + fruit.split(':')[1].split('_')[0] + 'berry_jelly') &&
+        String(heldItem.id) ==
+          'fruitsdelight:' + fruit.split(':')[1].split('_')[0] + 'berry_jelly' &&
         cauldron_level < 12
       ) {
         player.swing();
@@ -186,14 +190,14 @@ special_fruit.forEach((fruit) => {
       const isHeated = block.getDown().hasTag('farmersdelight:heat_sources');
       const heldItem = player.getMainHandItem();
       if (isHeated) {
-        if (heldItem.is('minecraft:slime_ball')) {
+        if (String(heldItem.id) == 'minecraft:slime_ball') {
           player.swing();
           player.sendData('kubejs_player_playsound', {
             soundEvent: 'minecraft:block.slime_block.place',
           });
         }
       }
-      if (heldItem.is('minecraft:glass_bottle')) {
+      if (String(heldItem.id) == 'minecraft:glass_bottle') {
         player.swing();
         player.sendData('kubejs_player_playsound', {
           soundEvent: 'minecraft:block.honey_block.place',
@@ -207,7 +211,7 @@ special_fruit.forEach((fruit) => {
     (e) => {
       const { player } = e;
       const heldItem = player.getMainHandItem();
-      if (heldItem.is('minecraft:bowl')) {
+      if (String(heldItem.id) == 'minecraft:bowl') {
         player.swing();
         player.sendData('kubejs_player_playsound', {
           soundEvent: 'minecraft:block.slime_block.place',

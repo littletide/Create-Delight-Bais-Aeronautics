@@ -76,37 +76,44 @@ ServerEvents.recipes((e) => {
       '#minersdelight:bat_wing',
       'minersdelight:bat_cookie',
     ],
-    [
-      '4x createdelightcore:chorus_cookie_dough',
-      '#c:chorus_fruits',
-      'ends_delight:chorus_cookie',
-    ],
+    ['4x createdelightcore:chorus_cookie_dough', '#c:chorus_fruits', 'ends_delight:chorus_cookie'],
     [
       '4x createdelightcore:star_cookie_dough',
-      ['alexscavesup:tree_star', 'alexscavesup:pewen_sap'],
+      ['alexscaves:tree_star', 'alexscaves:pewen_sap'],
       'cavesdelight:star_cookie',
     ],
   ];
+  // [K3 同类] Rhino 会把回调里的 const/let 提升到共享作用域，forEach 第二轮就报 redeclaration of var outId
+  var cookieOutId;
+  var cookieIngredients;
   recipes.forEach(([result, input, cookie]) => {
     try {
-    const outId = String(result).split(' ').pop();
-    if (!cd_item_ok(outId)) return;
-    let ingredients = input instanceof Array ? input.slice() : [input];
-    ingredients = ingredients.filter((x) => typeof x !== 'string' || (x.charAt(0) === '#' ? cd_tag_ok(x) : cd_item_ok(x)));
-    if (ingredients.length === 0) return;
-    if (cd_tag_ok('#c:animal_oil')) ingredients.push('#c:animal_oil');
-    // 流体只通过下面的 neoforge:single 追加，不能再 push 进 items 列表（会序列化成 {id,amount} 非法 item ingredient）
-    e.custom({
+      cookieOutId = String(result).split(' ').pop();
+      if (!cd_item_ok(cookieOutId)) return;
+      cookieIngredients = input instanceof Array ? input.slice() : [input];
+      cookieIngredients = cookieIngredients.filter(
+        (x) => typeof x !== 'string' || (x.charAt(0) === '#' ? cd_tag_ok(x) : cd_item_ok(x))
+      );
+      if (cookieIngredients.length === 0) return;
+      if (cd_tag_ok('#c:animal_oil')) cookieIngredients.push('#c:animal_oil');
+      // 流体只通过下面的 neoforge:single 追加，不能再 push 进 items 列表（会序列化成 {id,amount} 非法 item ingredient）
+      e.custom({
         type: 'create:mixing',
-        ingredients: ingredients
+        ingredients: cookieIngredients
           .map((x) => cd_item_in(x))
-          .concat([{ type: 'neoforge:single', fluid: 'createdelightcore:cake_batter', amount: 100 }]),
+          .concat([
+            { type: 'neoforge:single', fluid: 'createdelightcore:cake_batter', amount: 100 },
+          ]),
         results: [cd_item_out(result)],
         processing_time: 200,
       }).id(`createdelightcore:mixing/${result.split(':')[1]}`);
-    baking(e, result.split(' ')[1], cookie, 4, 'food', 100);
-    } catch (err) {}
+      baking(e, result.split(' ')[1], cookie, 4, 'food', 100);
+    } catch (err) {
+      console.warn('[cookie] 自定义曲奇配方注册失败 ' + result + ': ' + err);
+    }
   });
+  const $HerbalCompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
+  const $HerbalListTag = Java.loadClass('net.minecraft.nbt.ListTag');
   const { $SuspiciousEffectHolder, $MobEffect, $MobEffects, $ForgeRegistries } =
     global.CDServerJavaClasses;
   function herbalCookieDuration(effect, duration) {
@@ -114,12 +121,24 @@ ServerEvents.recipes((e) => {
     return Math.floor(duration / 2);
   }
   function herbalCookieData(effect, duration) {
-    // 1.21 的物品数据是组件化的，1.20 时代的 Effects NBT 写进自定义物品会被
-    // DataComponentWrapper 当成未知组件解析（NPE: type is null），这里不再塞效果数据。
-    return null;
+    // 1.21 数据组件：Effects 写进 DataComponents.CUSTOM_DATA，Cosmopolitan 的 HerbalFoodItem 与 CDC 图标渲染器都读这里。
+    const effectRegistry = $ForgeRegistries.MOB_EFFECT;
+    const effectId = effectRegistry.getId(effect);
+    const effectKey = String(effectRegistry.getKey(effect));
+    const entry = new $HerbalCompoundTag();
+    entry.putInt('EffectId', effectId);
+    entry.putString('forge:effect_id', effectKey);
+    entry.putInt('EffectDuration', duration);
+    const list = new $HerbalListTag();
+    list.add(entry);
+    const root = new $HerbalCompoundTag();
+    root.put('Effects', list);
+    return root;
   }
   function herbalCookieStack(item, count, data) {
-    return data == null ? Item.of(item, count) : Item.of(item, count, data);
+    const stack = Item.of(item, count);
+    if (data != null) stack.setCustomData(data);
+    return stack;
   }
   Ingredient.of('#minecraft:small_flowers').stacks.forEach((flowerStack) => {
     const effectHolder = $SuspiciousEffectHolder.tryGet(flowerStack.getItem());

@@ -184,7 +184,7 @@
 	#Per-client-tick budget in milliseconds for isolated ingredient search construction.
 	# Default: 10
 	# Range: 1 ~ 40
-	ingredientFilterBudgetMs = 10
+	ingredientFilterBudgetMs = 3
 	#Number of ingredients represented by one progress step. The frame deadline is checked after every ingredient.
 	# Default: 500
 	# Range: 50 ~ 4000

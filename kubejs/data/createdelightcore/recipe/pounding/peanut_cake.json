@@ -50,7 +50,7 @@
     ],
     "finished_model": "northeast_china_delight:block/wooden_mortar_peanut_cake",
     "result": {
-      "id": "northeast_china_delight:peanut_cake",
+      "item": "northeast_china_delight:peanut_cake",
       "count": 2
     },
     "transition": "sequential"

@@ -27,5 +27,6 @@
     "items": [
       "quark:diamond_heart"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"quark"}]
 }

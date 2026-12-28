@@ -4,43 +4,71 @@
 	order_index: 37
 	rewards: [
 		{
+			count: 2
 			id: "7A95EAEDCF8C24E5"
-			item: { count: 2, id: "create:andesite_alloy" }
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
 			weight: 10.0f
 		}
 		{
 			id: "2430701A7EB4A6DD"
-			item: { count: 1, id: "create:brass_ingot" }
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
 			weight: 8.0f
 		}
 		{
 			id: "2596B1D3C7F83E0B"
-			item: { count: 1, id: "create:iron_sheet" }
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
 			weight: 8.0f
 		}
 		{
 			id: "3431C85ABB36D59D"
-			item: { count: 1, id: "create:copper_sheet" }
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
 			weight: 8.0f
 		}
 		{
-			id: "C62E9F4C36513A27"
-			item: { count: 2, id: "minecraft:iron_ingot" }
+			count: 2
+			id: "462E9F4C36513A27"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
 			weight: 10.0f
 		}
 		{
+			count: 2
 			id: "5C55A44B2770DF00"
-			item: { count: 2, id: "minecraft:copper_ingot" }
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
 			weight: 10.0f
 		}
 		{
+			count: 2
 			id: "708158733D59BEC2"
-			item: { count: 2, id: "create:shaft" }
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
 			weight: 10.0f
 		}
 		{
 			id: "470A8173AD8F9084"
-			item: { count: 1, id: "create:cogwheel" }
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
 			weight: 8.0f
 		}
 	]

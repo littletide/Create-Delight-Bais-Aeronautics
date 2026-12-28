@@ -54,7 +54,7 @@ ServerEvents.recipes((event) => {
       'create_new_age:advanced_energiser',
       'create_new_age:overcharged_diamond',
       'createdelightcore:bleak_electron_tube',
-      'alexscavesup:tesla_bulb',
+      'alexscaves:tesla_bulb',
     ],
     () => {
       e.recipes.create.sequenced_assembly(
@@ -63,7 +63,7 @@ ServerEvents.recipes((event) => {
         [
           cd_step_deploying(iner, iner, 'create_new_age:overcharged_diamond'),
           cd_step_deploying(iner, iner, 'createdelightcore:bleak_electron_tube'),
-          cd_step_deploying(iner, iner, 'alexscavesup:tesla_bulb'),
+          cd_step_deploying(iner, iner, 'alexscaves:tesla_bulb'),
         ]
       );
     }
@@ -264,7 +264,7 @@ ServerEvents.recipes((event) => {
       'create_new_age:reactor_casing',
       'northstar:titanium_sheetmetal',
       'createmetallurgy:graphite',
-      'alexscavesup:polymer_plate',
+      'alexscaves:polymer_plate',
     ],
     () => {
       e.recipes.create.sequenced_assembly(
@@ -272,7 +272,7 @@ ServerEvents.recipes((event) => {
         'northstar:titanium_sheetmetal',
         [
           cd_step_deploying(iner_1, iner_1, 'createmetallurgy:graphite'),
-          cd_step_deploying(iner_1, iner_1, 'alexscavesup:polymer_plate'),
+          cd_step_deploying(iner_1, iner_1, 'alexscaves:polymer_plate'),
           cd_step_pressing(iner_1, iner_1),
         ]
       );
@@ -306,9 +306,9 @@ ServerEvents.recipes((event) => {
       ]);
     }
   );
-  run(['alexscavesup:unrefined_waste', 'createdelightcore:nuclear_waste'], () => {
+  run(['alexscaves:unrefined_waste', 'createdelightcore:nuclear_waste'], () => {
     e.recipes.vintageimprovements.vacuumizing(
-      'alexscavesup:unrefined_waste',
+      'alexscaves:unrefined_waste',
       Fluid.of('createdelightcore:nuclear_waste', 500)
     );
   });
@@ -325,10 +325,10 @@ ServerEvents.tags('item', (e) => {
     }
   };
   add('create_new_age:nuclear/hazmat_suit', [
-    'alexscavesup:hazmat_mask',
-    'alexscavesup:hazmat_chestplate',
-    'alexscavesup:hazmat_leggings',
-    'alexscavesup:hazmat_boots',
+    'alexscaves:hazmat_mask',
+    'alexscaves:hazmat_chestplate',
+    'alexscaves:hazmat_leggings',
+    'alexscaves:hazmat_boots',
   ]);
   add('createaddition:high_current_spools', [
     'createaddition:gold_spool',

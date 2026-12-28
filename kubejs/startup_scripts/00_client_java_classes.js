@@ -2,7 +2,9 @@
 // 由 CDR client_scripts/00_java_classes.js 移植。
 // 1.21.1 下部分类路径已变化，逐个容错加载：缺失的记 null，调用处自行判断。
 const CD_CLASSES = {
-  ACParticleRegistry: 'com.github.alexmodguy.alexscaves.client.particle.ACParticleRegistry',
+  ACParticleRegistry: 'com.alexscaves.client.particle.ACParticleRegistry',
+  AllDataComponents: 'com.simibubi.create.AllDataComponents',
+  BacktankUtil: 'com.simibubi.create.content.equipment.armor.BacktankUtil',
   BlockParticleOption: 'net.minecraft.core.particles.BlockParticleOption',
   BlockStateProperties: 'net.minecraft.world.level.block.state.properties.BlockStateProperties',
   CDConfig: 'io.github.jasonsimpart.createdelightcore.CDConfig',

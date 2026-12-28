@@ -53,7 +53,7 @@ ServerEvents.recipes((e) => {
   create
     .filling('brewinandchewin:unripe_flaxen_cheese_wheel', [
       'minecraft:honeycomb',
-      Fluid.of('create_bic_bit:curdled_milk', 1000),
+      Fluid.of('brewinandchewin:flaxen_cheese', 1000),
     ])
     .id('createdelightcore:filling/create/unripe_flaxen_cheese_wheel');
   frementing_3(
@@ -78,8 +78,8 @@ ServerEvents.recipes((e) => {
     e,
     'minecraft:milk',
     ['createdelightcore:dry_yeast', 'vintagedelight:vinegar_bottle', 'minecraft:sugar'],
-    'create_bic_bit:curdled_milk',
-    'create_bic_bit:curdled_milk',
+    'brewinandchewin:flaxen_cheese',
+    'brewinandchewin:flaxen_cheese',
     4,
     2400,
     undefined,
@@ -155,8 +155,8 @@ ServerEvents.recipes((e) => {
   );
   frementing_3(
     e,
-    'minecraft:milk',
-    ['minecraft:crimson_fungus', 'minecraft:nether_wart', 'minecraft:sugar'],
+    'brewinandchewin:flaxen_cheese',
+    ['minecraft:crimson_fungus', 'minecraft:nether_wart'],
     'brewinandchewin:scarlet_cheese',
     'brewinandchewin:scarlet_cheese',
     5,
@@ -221,6 +221,23 @@ ServerEvents.recipes((e) => {
     3,
     4800
   );
+  // 火焰麦酒（CDR 73e77f1c）：1.21.1 的 irons_spellbooks:fire_ale 是物品而非流体，
+  // B&C 4.5.0 的 result 支持 ItemStack（Either<FluidStack, ItemStack>），直接以物品为产物，发酵温度 5。
+  e.custom({
+    type: 'brewinandchewin:fermenting',
+    base_fluid: { amount: 1000, ingredient: { id: 'brewinandchewin:beer' }, unit: 'millibuckets' },
+    fermenting_time: 4800,
+    experience: 1.0,
+    ingredients: [
+      { item: 'minecraft:blaze_powder' },
+      { item: 'minecraft:nether_wart' },
+      { item: 'irons_spellbooks:arcane_essence' },
+      { item: 'createdelightcore:dry_yeast' },
+    ],
+    result: { id: 'irons_spellbooks:fire_ale', count: 1 },
+    temperature: 5,
+    unit: 'millibuckets',
+  }).id('createdelightcore:fermenting/fire_ale_from_beer');
   frementing_3(
     e,
     'brewinandchewin:beer',
@@ -318,19 +335,11 @@ ServerEvents.recipes((e) => {
   kegPouring('create:honey', 'minecraft:honey_bottle', 250, true, 'minecraft:glass_bottle', false);
   kegPouring('create:honey', 'create:honey_bucket', 1000, true, 'minecraft:bucket', false);
   kegPouring(
-    'create_bic_bit:curdled_milk',
+    'brewinandchewin:flaxen_cheese',
     'brewinandchewin:unripe_flaxen_cheese_wheel',
     1000,
     false,
     'minecraft:honeycomb',
-    false
-  );
-  kegPouring(
-    'create_bic_bit:curdled_milk',
-    'create_bic_bit:curdled_milk_bucket',
-    1000,
-    true,
-    'minecraft:bucket',
     false
   );
 });

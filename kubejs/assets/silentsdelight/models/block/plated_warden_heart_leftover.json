@@ -6,7 +6,7 @@
 		"4": "silentsdelight:block/texture",
 		"particle": "silentsdelight:block/texture",
 		"tray_side": "farmersdelight:block/tray_bottom",
-		"tray_top": "farmersdelight:block/tray_pie_leftover"
+		"tray_top": "farmersdelight:block/tray"
 	},
 	"elements": [
 		{

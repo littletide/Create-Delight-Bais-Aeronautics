@@ -1,11 +1,11 @@
 if (global.hasAllMods(['crabbersdelight', 'lootjs'])) {
   LootJS.modifiers((event) => {
-    if (global.hasMod('alexsmobsup')) {
+    if (global.hasMod('alexsmobs')) {
       event
-        .addEntityModifier('alexsmobsup:lobster')
-        .replaceLoot('alexsmobsup:lobster_tail', 'crabbersdelight:clawster');
+        .addEntityModifier('alexsmobs:lobster')
+        .replaceLoot('alexsmobs:lobster_tail', 'crabbersdelight:clawster');
       event
-        .addEntityModifier('alexsmobsup:rain_frog')
+        .addEntityModifier('alexsmobs:rain_frog')
         .randomChance(0.1)
         .addLoot('crabbersdelight:raw_frog_leg');
     }

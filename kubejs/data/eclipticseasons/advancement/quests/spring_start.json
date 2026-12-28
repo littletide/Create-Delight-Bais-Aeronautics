@@ -11,9 +11,7 @@
           {
             "condition": "minecraft:match_tool",
             "predicate": {
-              "items": [
-                "minecraft:wheat_seeds"
-              ]
+              "items": "minecraft:wheat_seeds"
             }
           }
         ]
@@ -22,19 +20,20 @@
     }
   },
   "display": {
-    "announce_to_chat": true,
     "description": {
       "translate": "advancement.eclipticseasons.spring_start.desc"
     },
-    "frame": "task",
-    "hidden": false,
     "icon": {
-      "item": "minecraft:wheat_seeds"
+      "count": 1,
+      "id": "minecraft:wheat_seeds"
     },
     "show_toast": false,
     "title": {
       "translate": "advancement.eclipticseasons.spring_start"
-    }
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
   },
   "requirements": [
     [

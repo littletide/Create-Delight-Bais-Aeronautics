@@ -79,6 +79,13 @@ global.CDStartupJavaClasses = (function () {
     $QualityConfig: L('de.cadentem.quality_food.config.QualityConfig'),
     $QualityUtils: L('de.cadentem.quality_food.util.QualityUtils'),
 
+    // CDC alcohol / tavern (2.0.1.15)
+    $AlcoholDrinks: L('io.github.jasonsimpart.compat.alcohol.AlcoholDrinks'),
+    $ItemFluidContainers: L('io.github.jasonsimpart.compat.alcohol.ItemFluidContainers'),
+    $TavernBarrelRecipes: L('io.github.jasonsimpart.compat.kaleidoscopetavern.TavernBarrelRecipes'),
+    $TavernJeedRecipes: L('io.github.jasonsimpart.compat.kaleidoscopetavern.TavernJeedRecipes'),
+    $FlowingFluid: L('net.minecraft.world.level.material.FlowingFluid'),
+
     // Minecraft / NeoForge / CDC
     ForgeRegistries: L('net.minecraft.core.registries.BuiltInRegistries'),
     CDConfig: L('io.github.jasonsimpart.Config'),

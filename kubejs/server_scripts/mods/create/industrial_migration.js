@@ -97,8 +97,8 @@ ServerEvents.recipes((event) => {
         results: [{ id: 'create:sweet_roll', count: count }],
       })
       .id(id(path));
-  withMods(['alexscavesup'], () => {
-    milkFilling('alexscavesup:gingerbread_crumbs', 3, 'filling/gingerbread_sweet_roll');
+  withMods(['alexscaves'], () => {
+    milkFilling('alexscaves:gingerbread_crumbs', 3, 'filling/gingerbread_sweet_roll');
   });
   withMods(['create_deepfried'], () => {
     milkFilling('create_deepfried:donut', 1, 'filling/sweet_roll');
@@ -192,10 +192,10 @@ ServerEvents.recipes((event) => {
       2
     );
   });
-  withMods(['createaddition', 'alexscavesup'], () => {
+  withMods(['createaddition', 'alexscaves'], () => {
     // Create Addition 1.21 rolling is no longer an assembly step. Keep both machines.
     event.recipes.createaddition
-      .rolling('createdelightcore:rolled_polymer_sheet', 'alexscavesup:polymer_plate')
+      .rolling('createdelightcore:rolled_polymer_sheet', 'alexscaves:polymer_plate')
       .id(id('rolling/polymer_sheet'));
     cd_deploy('createdelightcore:blood_collection_device', [
       'createdelightcore:rolled_polymer_sheet',

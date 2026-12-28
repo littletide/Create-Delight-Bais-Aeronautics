@@ -1,4 +1,4 @@
-﻿{
+{
   "type": "createmetallurgy:entity_melting",
   "entity": {
     "type": "iceandfire:ice_dragon",
@@ -11,5 +11,10 @@
       "id": "createdelightcore:ice_dragon_blood"
     }
   ],
-  "ingredients": []
+  "ingredients": [],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

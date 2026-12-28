@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:overworld",
+  "type": "createdelightcore:custom_overworld",
   "generator": {
-      "type": "minecraft:noise",
-      "settings": "createdelightcore:candy_cavity_dimension",
-      "biome_source": {
-          "type": "minecraft:fixed",
-          "biome": "alexscavesup:candy_cavity"
-      }
+    "type": "minecraft:noise",
+    "settings": "createdelightcore:candy_cavity_dimension",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "alexscaves:candy_cavity"
+    }
   }
 }

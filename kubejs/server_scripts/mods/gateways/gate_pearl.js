@@ -80,11 +80,11 @@ ServerEvents.recipes((event) => {
 
   // Latest 1.20.1 pack supplies the replacement materials for these two trials.
   assembly('dream_no_more', 6, [
-    deploy('alexscavesup:sweet_tooth'),
+    deploy('alexscaves:sweet_tooth'),
     press(),
-    deploy('alexscavesup:enigmatic_engine'),
+    deploy('alexscaves:enigmatic_engine'),
     vibrate(),
-    deploy('alexsmobsup:void_worm_eye'),
+    deploy('alexsmobs:void_worm_eye'),
     deploy('dungeonsdelight:monster_cake', true),
   ]);
 
@@ -94,56 +94,56 @@ ServerEvents.recipes((event) => {
     vibrate(),
     deploy('minecraft:nether_star'),
     deploy('iceandfire:witherbone'),
-    deploy('alexscavesup:immortal_embryo', true),
+    deploy('alexscaves:immortal_embryo', true),
     deploy('createdelightcore:otherworld_note'),
   ]);
 
   assembly('sweettide_brokenpoint', 4, [
-    deploy('alexscavesup:radiant_essence'),
+    deploy('alexscaves:radiant_essence'),
     cut(),
     vibrate(),
-    fill('alexscavesup:purple_soda'),
-    deploy('alexscavesup:conversion_crucible'),
-    deploy('alexscavesup:biome_treat'),
+    fill('alexscaves:purple_soda'),
+    deploy('alexscaves:conversion_crucible'),
+    deploy('alexscaves:biome_treat'),
   ]);
   assembly('infinite_and_dark_trials', 2, [
-    deploy('alexscavesup:pure_darkness'),
+    deploy('alexscaves:pure_darkness'),
     cut(),
     vibrate(),
     deploy('createdelightcore:devil_eye'),
-    deploy('alexscavesup:desolate_dagger', true),
-    deploy('alexscavesup:dreadbow', true),
+    deploy('alexscaves:desolate_dagger', true),
+    deploy('alexscaves:dreadbow', true),
   ]);
   assembly('magnetic_storm_field', 4, [
-    deploy('alexscavesup:telecore'),
+    deploy('alexscaves:telecore'),
     cut(),
     press(),
-    deploy('alexscavesup:scarlet_neodymium_ingot'),
-    deploy('alexscavesup:azure_neodymium_ingot'),
-    deploy('alexscavesup:heart_of_iron'),
+    deploy('alexscaves:scarlet_neodymium_ingot'),
+    deploy('alexscaves:azure_neodymium_ingot'),
+    deploy('alexscaves:heart_of_iron'),
   ]);
   assembly('a_place_of_melting', 4, [
-    deploy('alexscavesup:uranium'),
+    deploy('alexscaves:uranium'),
     cut(),
     press(),
-    deploy('alexscavesup:fissile_core'),
-    deploy('alexscavesup:nuclear_bomb', true),
-    deploy('alexscavesup:tremorzilla_egg', true),
+    deploy('alexscaves:fissile_core'),
+    deploy('alexscaves:nuclear_bomb', true),
+    deploy('alexscaves:tremorzilla_egg', true),
   ]);
   assembly('the_ancient_end', 4, [
-    deploy('alexscavesup:heavy_bone'),
+    deploy('alexscaves:heavy_bone'),
     press(),
     cut(),
-    deploy('alexscavesup:amber_curiosity'),
-    deploy('alexscavesup:tectonic_shard'),
-    deploy('alexscavesup:extinction_spear', true),
+    deploy('alexscaves:amber_curiosity'),
+    deploy('alexscaves:tectonic_shard'),
+    deploy('alexscaves:extinction_spear', true),
   ]);
   assembly('the_legacy_of_the_abyss', 4, [
-    deploy('alexscavesup:gazing_pearl'),
+    deploy('alexscaves:gazing_pearl'),
     press(),
-    deploy('alexscavesup:enigmatic_engine'),
+    deploy('alexscaves:enigmatic_engine'),
     vibrate(),
-    deploy('alexscavesup:immortal_embryo'),
-    deploy('alexscavesup:magic_conch', true),
+    deploy('alexscaves:immortal_embryo'),
+    deploy('alexscaves:magic_conch', true),
   ]);
 });

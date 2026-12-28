@@ -335,10 +335,10 @@ ServerEvents.recipes((event) => {
       .filling('create:sweet_roll', ['create_deepfried:donut', FluidIngredients('c:milk', 250)])
       .id('createdelightcore:filling/sweet_roll');
   });
-  run(['alexscavesup:gingerbread_crumbs', 'c:milk'], () => {
+  run(['alexscaves:gingerbread_crumbs', 'c:milk'], () => {
     e.recipes.create
       .filling('3x create:sweet_roll', [
-        'alexscavesup:gingerbread_crumbs',
+        'alexscaves:gingerbread_crumbs',
         FluidIngredients('c:milk', 250),
       ])
       .id('createdelightcore:filling/gingerbread_sweet_roll');
@@ -352,9 +352,10 @@ ServerEvents.recipes((event) => {
       ])
       .id('createdelightcore:crafting/portable_fuel_interface');
   });
-  run(['create:brass_sheet', 'alexscavesup:telecore'], () => {
-    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore'])
-      .id('createdelightcore:deploying/precision_mechanism_from_telecore');
+  run(['create:brass_sheet', 'alexscaves:telecore'], () => {
+    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscaves:telecore']).id(
+      'createdelightcore:deploying/precision_mechanism_from_telecore'
+    );
   });
   run(
     [
@@ -397,11 +398,10 @@ ServerEvents.recipes((event) => {
   run(['minecraft:sponge', 'minecraft:water'], () => {
     e.recipes.create.compacting('2x minecraft:sponge', [
       'minecraft:sponge',
-      '4x alexscavesup:ping_pong_sponge',
+      '4x alexscaves:ping_pong_sponge',
       Fluid.of('minecraft:water', 50),
     ]);
   });
 });
-
 
 // 12-12 修正：以下标签原本写在错误的 tags 事件里（item/block/fluid 混用），按真实类型归位

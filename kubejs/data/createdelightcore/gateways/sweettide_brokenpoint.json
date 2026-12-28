@@ -6,7 +6,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:caniac",
+          "entity": "alexscaves:caniac",
           "count": 12
         }
       ],
@@ -35,21 +35,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:caniac",
+          "entity": "alexscaves:caniac",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 18,
-            "id": "alexscavesup:gingerbread_crumbs"
+            "id": "alexscaves:gingerbread_crumbs"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:music_disc_tasty"
+            "id": "alexscaves:music_disc_tasty"
           }
         }
       ],
@@ -59,7 +59,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:gumbeeper",
+          "entity": "alexscaves:gumbeeper",
           "count": 8
         }
       ],
@@ -93,21 +93,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:gumbeeper",
+          "entity": "alexscaves:gumbeeper",
           "rolls": 8
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:shot_gum"
+            "id": "alexscaves:shot_gum"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:frostmint_spear"
+            "id": "alexscaves:frostmint_spear"
           }
         }
       ],
@@ -117,7 +117,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:caramel_cube",
+          "entity": "alexscaves:caramel_cube",
           "count": 12
         }
       ],
@@ -146,14 +146,14 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:caramel_cube",
+          "entity": "alexscaves:caramel_cube",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:sack_of_sating"
+            "id": "alexscaves:sack_of_sating"
           }
         }
       ],
@@ -163,7 +163,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:licowitch",
+          "entity": "alexscaves:licowitch",
           "count": 12
         }
       ],
@@ -192,14 +192,14 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:licowitch",
+          "entity": "alexscaves:licowitch",
           "rolls": 8
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:sugar_staff"
+            "id": "alexscaves:sugar_staff"
           }
         }
       ],
@@ -209,7 +209,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:licowitch",
+          "entity": "alexscaves:licowitch",
           "count": 1
         }
       ],
@@ -255,7 +255,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:biome_treat"
+            "id": "alexscaves:biome_treat"
           }
         }
       ],

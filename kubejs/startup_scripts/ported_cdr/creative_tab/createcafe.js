@@ -32,6 +32,10 @@ StartupEvents.modifyCreativeTab('createcafe:create_cafe_fluids', (e) => {
     'createcafe:banana_syrup_bucket',
     'createcafe:filling_bucket',
     'createcafe:coffee_bucket',
+    'createcafe:coconut_iced_coffee',
+    'createcafe:coconut_syrup_bucket',
+    'createcafe:coconut_tea_bucket',
+
     'createcafe:filling_bucket',
   ]);
 });
@@ -60,5 +64,7 @@ StartupEvents.modifyCreativeTab('createcafe:create_cafe_items', (e) => {
     'createcafe:tamarind_milk_tea',
     'createcafe:yucca_milk_tea',
     'createcafe:raspberry_iced_coffee',
+    'createcafe:coconut_milk_tea',
+    'createcafe:coconut_iced_coffee',
   ]);
 });

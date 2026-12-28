@@ -28,5 +28,6 @@
     "items": [
       "irons_spellbooks:lightning_rune"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"irons_spellbooks"}]
 }

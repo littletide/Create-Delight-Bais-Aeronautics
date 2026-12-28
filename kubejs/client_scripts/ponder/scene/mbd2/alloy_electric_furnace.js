@@ -1,9 +1,9 @@
 Ponder.registry((e) => {
   e.create(['createdelightcore:alloy_electric_furnace', 'createdelightcore:copper_coil'])
     .scene(
-      'createdelightcore:alloy_electric_furnace',
+      'createdelight:alloy_electric_furnace',
       '合金电炉的搭建',
-      'createdelightcore:ponder_alloy_electric_furnace',
+      'createdelight:ponder_alloy_electric_furnace',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
@@ -99,9 +99,9 @@ Ponder.registry((e) => {
       }
     )
     .scene(
-      'createdelightcore:using_alloy_electric_furnace',
+      'createdelight:using_alloy_electric_furnace',
       '合金电炉的使用',
-      'createdelightcore:ponder_alloy_electric_furnace_use',
+      'createdelight:ponder_alloy_electric_furnace_use',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();

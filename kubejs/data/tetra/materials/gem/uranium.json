@@ -19,7 +19,7 @@
     },
     "textures": ["shiny", "crude"],
     "material": {
-        "items": ["alexscavesup:uranium"]
+        "items": ["alexscaves:uranium"]
     },
     "improvements": {
         "arrested": 0

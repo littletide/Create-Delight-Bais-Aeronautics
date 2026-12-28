@@ -6,23 +6,24 @@ ItemEvents.dynamicTooltips('createdelightcore:crop_tooltip', (e) => {
 
   let hasQualityFood = false;
   try {
-    hasQualityFood = item.hasNBT() && item.nbt.contains('quality_food');
+    // 1.21.1：品质在 quality_food:quality 数据组件里，不再写进 NBT 的 quality_food 键
+    let qualityUtils = global.CDClientJavaClasses.$QualityUtils;
+    hasQualityFood = qualityUtils != null && qualityUtils.hasQuality(item);
   } catch (err) {
     hasQualityFood = false;
   }
   if (!hasQualityFood) return;
 
-  let tags = null;
   try {
-    tags = item.getTags();
-  } catch (err) {
-    tags = null;
-  }
-  if (tags == null) return;
-
-  try {
-    if (tags.anyMatch((tag) => tag.location().toString().startsWith('eclipticseasons'))) {
-      e.add(Text.translate('tooltip.createdelight.quality_crop_grow'));
+    let tags = item.getTags();
+    if (tags != null) {
+      let it = tags.iterator();
+      while (it.hasNext()) {
+        if (String(it.next()).indexOf('eclipticseasons') >= 0) {
+          e.add(Text.translate('tooltip.createdelight.quality_crop_grow'));
+          break;
+        }
+      }
     }
   } catch (err) {
     console.warn('[crop_tooltip] 季节标签判断失败: ' + err);

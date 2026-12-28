@@ -246,11 +246,7 @@ const INTEGRATED_VILLAGE_THEMES = {
       '_mason',
       '_shepard',
     ],
-    crops: [
-      'create_bic_bit:sunflower_seeds',
-      'frycooks_delight:canola_seeds',
-      'minecraft:wheat_seeds',
-    ],
+    crops: ['create_bic_bit:sunflower_seeds', 'minecraft:wheat_seeds'],
   },
   kutcha_village: {
     suffixes: [
@@ -268,11 +264,7 @@ const INTEGRATED_VILLAGE_THEMES = {
       '_mason',
       '_shepard',
     ],
-    crops: [
-      'festival_delicacies:garlic_chive_seeds',
-      'festival_delicacies:eggplant_seeds',
-      'culturaldelights:cucumber_seeds',
-    ],
+    crops: ['culturaldelights:cucumber_seeds'],
   },
   marketstead_village: {
     suffixes: [
@@ -326,11 +318,7 @@ const INTEGRATED_VILLAGE_THEMES = {
       '_library',
       '_treasure',
     ],
-    crops: [
-      'createdelightcore:adzuki_beans_seed',
-      'dumplings_delight:chinese_cabbage_seeds',
-      'festival_delicacies:fennel_seeds',
-    ],
+    crops: ['createdelightcore:adzuki_beans_seed', 'dumplings_delight:chinese_cabbage_seeds'],
   },
   mossy_mounds: {
     suffixes: [
@@ -391,7 +379,7 @@ const INTEGRATED_VILLAGE_THEMES = {
       '_shepard',
       '_treasure',
     ],
-    crops: ['corn_delight:corn_seeds', 'frycooks_delight:canola_seeds', 'minecraft:melon_seeds'],
+    crops: ['corn_delight:corn_seeds', 'minecraft:melon_seeds'],
   },
   swamp_village: {
     suffixes: [
@@ -411,11 +399,7 @@ const INTEGRATED_VILLAGE_THEMES = {
       '_mason',
       '_tomb',
     ],
-    crops: [
-      'culturaldelights:eggplant_seeds',
-      'festival_delicacies:fennel_seeds',
-      'neapolitan:strawberry_pips',
-    ],
+    crops: ['culturaldelights:eggplant_seeds', 'neapolitan:strawberry_pips'],
   },
   tavern_village: {
     suffixes: [
@@ -430,11 +414,7 @@ const INTEGRATED_VILLAGE_THEMES = {
       '_shepard',
       '_treasure',
     ],
-    crops: [
-      'frycooks_delight:canola_seeds',
-      'vintagedelight:cucumber_seeds',
-      'farmersdelight:rice_panicle',
-    ],
+    crops: ['vintagedelight:cucumber_seeds', 'farmersdelight:rice_panicle'],
   },
 };
 
@@ -668,7 +648,7 @@ function countSpecsMatch(leftCountSpec, rightCountSpec) {
   return leftCountSpec === rightCountSpec;
 }
 
-function buildWeightedItems(entries) {
+function buildWeightedItems(entries, skippedOut) {
   let mergedEntries = [];
   let weightedItems = [];
   let entryIndex;
@@ -718,23 +698,17 @@ function buildWeightedItems(entries) {
   for (mergedKeyIndex = 0; mergedKeyIndex < mergedEntries.length; mergedKeyIndex++) {
     pooledEntry = mergedEntries[mergedKeyIndex];
     pooledItemCountSpec = pooledEntry.countSpec;
-      if (pooledEntry.itemId != null && !cd_item_ok(pooledEntry.itemId)) {
-        continue;
-      }
+    if (pooledEntry.itemId != null && !cd_item_ok(pooledEntry.itemId)) {
+      // [K7] 收集被跳过的条目，由 addLootPools 每张表汇总 warn 一次
+      if (skippedOut != null) skippedOut.push(String(pooledEntry.itemId));
+      continue;
+    }
 
     try {
       if (Array.isArray(pooledItemCountSpec)) {
-        lootEntry = LootEntry.of(Item.of(pooledEntry.itemId)).withWeight(pooledEntry.weight);
-        countFunctionJson = {
-          function: 'minecraft:set_count',
-          count: {
-            type: 'minecraft:uniform',
-            min: pooledItemCountSpec[0],
-            max: pooledItemCountSpec[1],
-          },
-          add: false,
-        };
-        lootEntry.customFunction(countFunctionJson);
+        lootEntry = LootEntry.of(Item.of(pooledEntry.itemId))
+          .withWeight(pooledEntry.weight)
+          .setCount({ min: pooledItemCountSpec[0], max: pooledItemCountSpec[1] });
       } else {
         lootEntry = LootEntry.of(Item.of(pooledEntry.itemId, pooledItemCountSpec)).withWeight(
           pooledEntry.weight
@@ -761,6 +735,12 @@ function addLootPools(event, tableId, poolConfigs) {
   let currentRollRange;
   let currentWeightedItems;
   let currentPoolName;
+  let currentSkippedIds;
+  let skippedIds = [];
+  let uniqueSkippedIds;
+  let listedSkippedIds;
+  let skippedIndex;
+  let uniqueIndex;
 
   for (poolIndex = 0; poolIndex < poolConfigs.length; poolIndex++) {
     currentPoolConfig = poolConfigs[poolIndex];
@@ -777,9 +757,22 @@ function addLootPools(event, tableId, poolConfigs) {
       continue;
     }
 
-    currentWeightedItems = buildWeightedItems(currentPoolConfig.entries);
+    currentSkippedIds = [];
+    currentWeightedItems = buildWeightedItems(currentPoolConfig.entries, currentSkippedIds);
     currentPoolName = currentPoolConfig.name || 'unnamed';
+    if (currentSkippedIds.length > 0) {
+      skippedIds = skippedIds.concat(currentSkippedIds);
+    }
     if (currentWeightedItems.length === 0) {
+      // [K7] 池内条目全部无效时留痕，避免整池/整表静默消失
+      console.warn(
+        '[unified_loot] 池内无可用条目 table=' +
+          normalizedTableId +
+          ' pool=' +
+          currentPoolName +
+          ' skipped=' +
+          currentSkippedIds.join(',')
+      );
       continue;
     }
 
@@ -788,18 +781,53 @@ function addLootPools(event, tableId, poolConfigs) {
     }
 
     modifier.pool(
-      (function (rollRangeValue, weightedItemsValue) {
+      (function (rollRangeValue, weightedItemsValue, tableIdValue, poolNameValue) {
         return function (groupedPool) {
           groupedPool.rolls(rollRangeValue);
-          try { groupedPool.addWeightedLoot(weightedItemsValue); } catch (err) {}
+          try {
+            // LootJS 3.7.0 的 MutableLootPool 没有 addWeightedLoot，只有 addEntry(LootEntry)（逐条追加）
+            for (var entryIdx = 0; entryIdx < weightedItemsValue.length; entryIdx++) {
+              groupedPool.addEntry(weightedItemsValue[entryIdx]);
+            }
+          } catch (err) {
+            console.warn(
+              '[unified_loot] addEntry failed table=' +
+                tableIdValue +
+                ' pool=' +
+                poolNameValue +
+                ': ' +
+                err
+            );
+          }
         };
-      })(currentRollRange, currentWeightedItems)
+      })(currentRollRange, currentWeightedItems, normalizedTableId, currentPoolName)
     );
 
     appliedPoolCount += 1;
     // console.info(
     //     `[unified_loot] pool applied: ${normalizedTableId}, pool=${currentPoolName}, entries=${currentWeightedItems.length}, rolls=${currentRollRange[0]}-${currentRollRange[1]}`
     // )
+  }
+
+  // [K7] 每张表汇总一次：哪些条目因物品不存在被跳过（去重，最多列前 10 个）
+  if (skippedIds.length > 0) {
+    uniqueSkippedIds = [];
+    for (skippedIndex = 0; skippedIndex < skippedIds.length; skippedIndex++) {
+      if (uniqueSkippedIds.indexOf(skippedIds[skippedIndex]) === -1)
+        uniqueSkippedIds.push(skippedIds[skippedIndex]);
+    }
+    listedSkippedIds = uniqueSkippedIds.slice(0, 10).join(', ');
+    if (uniqueSkippedIds.length > 10) listedSkippedIds += ', ...';
+    console.warn(
+      '[unified_loot] 缺失物品已跳过 table=' +
+        normalizedTableId +
+        ' 共 ' +
+        skippedIds.length +
+        ' 条（去重 ' +
+        uniqueSkippedIds.length +
+        ' 个）: ' +
+        listedSkippedIds
+    );
   }
 
   // 空表在 CDPR 里是常态（对应模组没装），不刷日志

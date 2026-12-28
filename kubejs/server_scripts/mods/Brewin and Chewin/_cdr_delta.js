@@ -29,14 +29,14 @@ ServerEvents.recipes((event) => {
   });
   run(
     [
-      'create_bic_bit:curdled_milk',
+      'brewinandchewin:flaxen_cheese',
       'brewinandchewin:unripe_flaxen_cheese_wheel',
       'minecraft:honeycomb',
     ],
     () => {
       e.recipes.brewinandchewin
         .keg_pouring(
-          'create_bic_bit:curdled_milk',
+          'brewinandchewin:flaxen_cheese',
           'brewinandchewin:unripe_flaxen_cheese_wheel',
           1000,
           false,
@@ -44,21 +44,6 @@ ServerEvents.recipes((event) => {
           false
         )
         .id('brewinandchewin:pouring/unripe_flaxen_cheese_wheel');
-    }
-  );
-  run(
-    ['create_bic_bit:curdled_milk', 'create_bic_bit:curdled_milk_bucket', 'minecraft:bucket'],
-    () => {
-      e.recipes.brewinandchewin
-        .keg_pouring(
-          'create_bic_bit:curdled_milk',
-          'create_bic_bit:curdled_milk_bucket',
-          1000,
-          true,
-          'minecraft:bucket',
-          false
-        )
-        .id('brewinandchewin:pouring/curdled_milk_bucket');
     }
   );
 });

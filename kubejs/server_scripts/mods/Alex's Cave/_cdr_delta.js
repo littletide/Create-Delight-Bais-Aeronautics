@@ -11,96 +11,83 @@ ServerEvents.recipes((event) => {
     }
   };
   run(
-    ['alexscavesup:caramel_apple', 'create_confectionery:bar_of_caramel', 'minecraft:apple'],
+    ['alexscaves:caramel_apple', 'create_confectionery:bar_of_caramel', 'minecraft:apple'],
     () => {
       e.recipes.kubejs
-        .shapeless('alexscavesup:caramel_apple', [
+        .shapeless('alexscaves:caramel_apple', [
           'create_confectionery:bar_of_caramel',
           'minecraft:apple',
         ])
         .id('createdelightcore:caramel_apple');
     }
   );
-  run(['alexscavesup:caramel_apple', 'minecraft:apple', 'create_confectionery:caramel'], () => {
+  run(['alexscaves:caramel_apple', 'minecraft:apple', 'create_confectionery:caramel'], () => {
     e.recipes.create
-      .filling('alexscavesup:caramel_apple', [
+      .filling('alexscaves:caramel_apple', [
         'minecraft:apple',
         Fluid.of('create_confectionery:caramel', 250),
       ])
       .id('createdelightcore:filling/caramel_apple');
   });
-  run(
-    ['alexscavesup:purple_soda', 'alexscavesup:sprinkles', 'alexscavesup:peppermint_powder'],
-    () => {
-      e.recipes.create
-        .mixing(Fluid.of('alexscavesup:purple_soda', 500), [
-          Fluid.water(500),
-          'alexscavesup:sprinkles',
-          'alexscavesup:peppermint_powder',
-        ])
-        .id('createdelightcore:mixing/purple_honey_soda');
-    }
-  );
-  run(
-    ['alexscavesup:purple_soda_bottle', 'minecraft:glass_bottle', 'alexscavesup:purple_soda'],
-    () => {
-      e.recipes.create
-        .filling('alexscavesup:purple_soda_bottle', [
-          'minecraft:glass_bottle',
-          Fluid.of('alexscavesup:purple_soda', 250),
-        ])
-        .id('createdelightcore:filling/purple_soda_bottle');
-    }
-  );
-  run(
-    ['minecraft:glass_bottle', 'alexscavesup:purple_soda', 'alexscavesup:purple_soda_bottle'],
-    () => {
-      e.recipes.create
-        .emptying(
-          ['minecraft:glass_bottle', Fluid.of('alexscavesup:purple_soda', 250)],
-          'alexscavesup:purple_soda_bottle'
-        )
-        .id('createdelightcore:emptying/purple_soda_bottle');
-    }
-  );
-  run(['alexscavesup:purple_soda_bottle_rocket', 'alexscavesup:purple_soda_bottle'], () => {
-    cd_deploy('alexscavesup:purple_soda_bottle_rocket', [
-        'alexscavesup:purple_soda_bottle',
-        '#createdelightcore:mint_candy',
+  run(['alexscaves:purple_soda', 'alexscaves:sprinkles', 'alexscaves:peppermint_powder'], () => {
+    e.recipes.create
+      .mixing(Fluid.of('alexscaves:purple_soda', 500), [
+        Fluid.water(500),
+        'alexscaves:sprinkles',
+        'alexscaves:peppermint_powder',
       ])
-      .id('createdelightcore:purple_soda_bottle_rocket');
+      .id('createdelightcore:mixing/purple_honey_soda');
   });
-  run(['neapolitan:mint_candies', 'alexscavesup:peppermint_powder', 'create:honey'], () => {
+  run(['alexscaves:purple_soda_bottle', 'minecraft:glass_bottle', 'alexscaves:purple_soda'], () => {
+    e.recipes.create
+      .filling('alexscaves:purple_soda_bottle', [
+        'minecraft:glass_bottle',
+        Fluid.of('alexscaves:purple_soda', 250),
+      ])
+      .id('createdelightcore:filling/purple_soda_bottle');
+  });
+  run(['minecraft:glass_bottle', 'alexscaves:purple_soda', 'alexscaves:purple_soda_bottle'], () => {
+    e.recipes.create
+      .emptying(
+        ['minecraft:glass_bottle', Fluid.of('alexscaves:purple_soda', 250)],
+        'alexscaves:purple_soda_bottle'
+      )
+      .id('createdelightcore:emptying/purple_soda_bottle');
+  });
+  run(['alexscaves:purple_soda_bottle_rocket', 'alexscaves:purple_soda_bottle'], () => {
+    cd_deploy('alexscaves:purple_soda_bottle_rocket', [
+      'alexscaves:purple_soda_bottle',
+      '#createdelightcore:mint_candy',
+    ]).id('createdelightcore:purple_soda_bottle_rocket');
+  });
+  run(['neapolitan:mint_candies', 'alexscaves:peppermint_powder', 'create:honey'], () => {
     e.recipes.create
       .mixing('neapolitan:mint_candies', [
-        'alexscavesup:peppermint_powder',
+        'alexscaves:peppermint_powder',
         '#minecraft:ice',
         Fluid.of('create:honey', 50),
       ])
       .id('createdelightcore:mint/mint_candies');
   });
-  run(
-    ['neapolitan:mint_candies', 'alexscavesup:peppermint_powder', 'minecraft:honey_bottle'],
-    () => {
-      e.recipes.kubejs
-        .shapeless('neapolitan:mint_candies', [
-          'alexscavesup:peppermint_powder',
-          'minecraft:honey_bottle',
-          '#minecraft:ice',
-        ])
-        .id('createdelightcore:mint/mint_candies_2');
-    }
-  );
-  run(['alexscavesup:frostmint', 'neapolitan:mint_candies'], () => {
+  run(['neapolitan:mint_candies', 'alexscaves:peppermint_powder', 'minecraft:honey_bottle'], () => {
     e.recipes.kubejs
-      .shaped('alexscavesup:frostmint', ['AAA'], {
+      .shapeless('neapolitan:mint_candies', [
+        'alexscaves:peppermint_powder',
+        'minecraft:honey_bottle',
+        '#minecraft:ice',
+      ])
+      .id('createdelightcore:mint/mint_candies_2');
+  });
+  run(['alexscaves:frostmint', 'neapolitan:mint_candies'], () => {
+    e.recipes.kubejs
+      .shaped('alexscaves:frostmint', ['AAA'], {
         A: 'neapolitan:mint_candies',
       })
       .id('createdelightcore:frostmint');
   });
-  run(['alexscavesup:sweet_puff', 'cosmopolitan:cream', 'create_deepfried:berliner'], () => {
+  run(['alexscaves:sweet_puff', 'cosmopolitan:cream', 'create_deepfried:berliner'], () => {
     e.recipes.create
-      .filling('alexscavesup:sweet_puff', [
+      .filling('alexscaves:sweet_puff', [
         Fluid.of('cosmopolitan:cream', 250),
         'create_deepfried:berliner',
       ])
@@ -108,91 +95,87 @@ ServerEvents.recipes((event) => {
   });
   run(
     [
-      'alexscavesup:block_of_frosted_chocolate',
-      'alexscavesup:block_of_chocolate',
-      'alexscavesup:block_of_frosting',
+      'alexscaves:block_of_frosted_chocolate',
+      'alexscaves:block_of_chocolate',
+      'alexscaves:block_of_frosting',
     ],
     () => {
-      cd_deploy('alexscavesup:block_of_frosted_chocolate', [
-          'alexscavesup:block_of_chocolate',
-          'alexscavesup:block_of_frosting',
-        ])
+      cd_deploy('alexscaves:block_of_frosted_chocolate', [
+        'alexscaves:block_of_chocolate',
+        'alexscaves:block_of_frosting',
+      ])
         .id('createdelightcore:block_of_frosted_chocolate')
-        .keepIngredient('alexscavesup:block_of_frosting');
+        .keepIngredient('alexscaves:block_of_frosting');
     }
   );
-  run(['create_confectionery:black_chocolate', 'alexscavesup:block_of_chocolate'], () => {
+  run(['create_confectionery:black_chocolate', 'alexscaves:block_of_chocolate'], () => {
     e.recipes.create
       .mixing(
         Fluid.of('create_confectionery:black_chocolate', 100),
-        'alexscavesup:block_of_chocolate'
+        'alexscaves:block_of_chocolate'
       )
       .heated()
       .id('createdelightcore:mixing/block_of_chocolate');
   });
-  run(['alexscavesup:block_of_frosting'], () => {
+  run(['alexscaves:block_of_frosting'], () => {
     e.recipes.kubejs
-      .shapeless('alexscavesup:block_of_frosting', '4x minecraft:sugar')
+      .shapeless('alexscaves:block_of_frosting', '4x minecraft:sugar')
       .id('createdelightcore:block_of_frosting');
   });
-  run(['alexscavesup:block_of_frosting'], () => {
+  run(['alexscaves:block_of_frosting'], () => {
     e.recipes.kubejs
-      .shapeless('4x minecraft:sugar', 'alexscavesup:block_of_frosting')
+      .shapeless('4x minecraft:sugar', 'alexscaves:block_of_frosting')
       .id('createdelightcore:sugar');
   });
   run(
     [
-      'alexscavesup:block_of_vanilla_frosting',
-      'alexscavesup:block_of_frosting',
+      'alexscaves:block_of_vanilla_frosting',
+      'alexscaves:block_of_frosting',
       'neapolitan:dried_vanilla_pods',
     ],
     () => {
       e.recipes.kubejs
-        .shapeless('alexscavesup:block_of_vanilla_frosting', [
-          'alexscavesup:block_of_frosting',
+        .shapeless('alexscaves:block_of_vanilla_frosting', [
+          'alexscaves:block_of_frosting',
           'neapolitan:dried_vanilla_pods',
         ])
         .id('createdelightcore:block_of_vanilla_frosting');
     }
   );
-  run(['alexscavesup:block_of_chocolate_frosting', 'alexscavesup:block_of_frosting'], () => {
+  run(['alexscaves:block_of_chocolate_frosting', 'alexscaves:block_of_frosting'], () => {
     e.recipes.kubejs
-      .shapeless('alexscavesup:block_of_chocolate_frosting', [
-        'alexscavesup:block_of_frosting',
+      .shapeless('alexscaves:block_of_chocolate_frosting', [
+        'alexscaves:block_of_frosting',
         '#c:bars/chocolate',
       ])
       .id('createdelightcore:block_of_chocolate_frosting');
   });
   run(['ratatouille:cake_base'], () => {
     e.recipes.create
-      .compacting('ratatouille:cake_base', '3x alexscavesup:cake_layer')
+      .compacting('ratatouille:cake_base', '3x alexscaves:cake_layer')
       .heated()
       .id('createdelightcore:compacting/cake_base');
   });
   run(['ratatouille:cake_base'], () => {
     e.recipes.create
-      .cutting('3x alexscavesup:cake_layer', 'ratatouille:cake_base')
+      .cutting('3x alexscaves:cake_layer', 'ratatouille:cake_base')
       .id('createdelightcore:cutting/cake_layer');
   });
-  run(['minecraft:cake', 'alexscavesup:block_of_frosting', 'alexscavesup:cake_layer'], () => {
+  run(['minecraft:cake', 'alexscaves:block_of_frosting', 'alexscaves:cake_layer'], () => {
     e.recipes.kubejs
       .shaped('minecraft:cake', ['AAA', 'BBB'], {
-        A: 'alexscavesup:block_of_frosting',
-        B: 'alexscavesup:cake_layer',
+        A: 'alexscaves:block_of_frosting',
+        B: 'alexscaves:cake_layer',
       })
       .id('createdelightcore:cake_from_cake_layer');
   });
   run(
-    [
-      'neapolitan:vanilla_cake',
-      'alexscavesup:block_of_vanilla_frosting',
-      'alexscavesup:cake_layer',
-    ],
+    ['neapolitan:vanilla_cake', 'alexscaves:block_of_vanilla_frosting', 'alexscaves:cake_layer'],
     () => {
       e.recipes.kubejs
         .shaped('neapolitan:vanilla_cake', ['AAA', 'BBB'], {
-          A: 'alexscavesup:block_of_vanilla_frosting',
-          B: 'alexscavesup:cake_layer',
+          A: 'alexscaves:block_of_vanilla_frosting',
+          B: 'alexscaves:cake_layer',
         })
         .id('createdelightcore:vanilla_cake_from_cake_layer');
     }
@@ -200,90 +183,84 @@ ServerEvents.recipes((event) => {
   run(
     [
       'neapolitan:chocolate_cake',
-      'alexscavesup:block_of_chocolate_frosting',
-      'alexscavesup:cake_layer',
+      'alexscaves:block_of_chocolate_frosting',
+      'alexscaves:cake_layer',
     ],
     () => {
       e.recipes.kubejs
         .shaped('neapolitan:chocolate_cake', ['AAA', 'BBB'], {
-          A: 'alexscavesup:block_of_chocolate_frosting',
-          B: 'alexscavesup:cake_layer',
+          A: 'alexscaves:block_of_chocolate_frosting',
+          B: 'alexscaves:cake_layer',
         })
         .id('createdelightcore:chocolate_cake_from_cake_layer');
     }
   );
-  run(['alexscavesup:cookie_block'], () => {
+  run(['alexscaves:cookie_block'], () => {
     e.recipes.create
-      .cutting('2x minecraft:cookie', 'alexscavesup:cookie_block')
+      .cutting('2x minecraft:cookie', 'alexscaves:cookie_block')
       .id('createdelightcore:cutting/cookie_block');
   });
-  run(['alexscavesup:candy_cane', 'neapolitan:mint_leaves'], () => {
-    e.recipes.create.mixing('alexscavesup:candy_cane', [
+  run(['alexscaves:candy_cane', 'neapolitan:mint_leaves'], () => {
+    e.recipes.create.mixing('alexscaves:candy_cane', [
       Fluid.water(250),
       '4x minecraft:sugar',
       'neapolitan:mint_leaves',
     ]);
   });
-  run(['alexscavesup:sharpened_candy_cane'], () => {
+  run(['alexscaves:sharpened_candy_cane'], () => {
     e.recipes.createmetallurgy
-      .grinding('alexscavesup:sharpened_candy_cane', '#createdelightcore:candy_cane')
+      .grinding('alexscaves:sharpened_candy_cane', '#createdelightcore:candy_cane')
       .id('createdelightcore:grinding/sharpened_candy_cane');
   });
-  run(['alexscavesup:sharpened_candy_cane'], () => {
+  run(['alexscaves:sharpened_candy_cane'], () => {
     e.recipes.create.crushing(
       [
-        Item.of('3x alexscavesup:peppermint_powder'),
-        CreateItem.of('2x alexscavesup:peppermint_powder', 0.5),
+        Item.of('3x alexscaves:peppermint_powder'),
+        CreateItem.of('2x alexscaves:peppermint_powder', 0.5),
       ],
-      [['alexscavesup:sharpened_candy_cane', '#createdelightcore:candy_cane']]
+      [['alexscaves:sharpened_candy_cane', '#createdelightcore:candy_cane']]
     );
   });
   run(['create_confectionery:gingerbread_block'], () => {
     e.recipes.minecraft.stonecutting(
-      Item.of('6x alexscavesup:gingerbread_block'),
+      Item.of('6x alexscaves:gingerbread_block'),
       'create_confectionery:gingerbread_block'
     );
   });
-  run(['alexscavesup:dough_block', 'farmersdelight:wheat_dough'], () => {
+  run(['alexscaves:dough_block', 'farmersdelight:wheat_dough'], () => {
     e.recipes.create
-      .compacting('alexscavesup:dough_block', 'farmersdelight:wheat_dough')
+      .compacting('alexscaves:dough_block', 'farmersdelight:wheat_dough')
       .id('createdelightcore:compacting/dough_block');
   });
-  run(['alexscavesup:licoroot_vine', 'alexscavesup:licoroot'], () => {
+  run(['alexscaves:licoroot_vine', 'alexscaves:licoroot'], () => {
     e.recipes.create.crushing(
-      [
-        Item.of('alexscavesup:licoroot_vine'),
-        CreateItem.of('alexscavesup:licoroot_vine', 0.25),
-      ],
-      'alexscavesup:licoroot'
+      [Item.of('alexscaves:licoroot_vine'), CreateItem.of('alexscaves:licoroot_vine', 0.25)],
+      'alexscaves:licoroot'
     );
   });
-  run(['alexscavesup:licoroot_sprout', 'alexscavesup:licoroot_vine', 'minecraft:sugar'], () => {
-    e.recipes.create.item_application('alexscavesup:licoroot_sprout', [
-      'alexscavesup:licoroot_vine',
+  run(['alexscaves:licoroot_sprout', 'alexscaves:licoroot_vine', 'minecraft:sugar'], () => {
+    e.recipes.create.item_application('alexscaves:licoroot_sprout', [
+      'alexscaves:licoroot_vine',
       'minecraft:sugar',
     ]);
   });
-  run(['alexscavesup:gingerbread_crumbs', 'alexscavesup:gingerbread_block'], () => {
-    e.recipes.create.milling('alexscavesup:gingerbread_crumbs', 'alexscavesup:gingerbread_block');
+  run(['alexscaves:gingerbread_crumbs', 'alexscaves:gingerbread_block'], () => {
+    e.recipes.create.milling('alexscaves:gingerbread_crumbs', 'alexscaves:gingerbread_block');
+  });
+  run(['minecraft:iron_nugget', 'vintageimprovements:vanadium_nugget', 'alexscaves:galena'], () => {
+    e.recipes.create
+      .crushing(
+        [
+          CreateItem.of('minecraft:iron_nugget', 0.15),
+          CreateItem.of('vintageimprovements:vanadium_nugget', 0.1),
+        ],
+        'alexscaves:galena'
+      )
+      .id('createdelightcore:crushing/galena');
   });
   run(
-    ['minecraft:iron_nugget', 'vintageimprovements:vanadium_nugget', 'alexscavesup:galena'],
-    () => {
-      e.recipes.create
-        .crushing(
-          [
-            CreateItem.of('minecraft:iron_nugget', 0.15),
-            CreateItem.of('vintageimprovements:vanadium_nugget', 0.1),
-          ],
-          'alexscavesup:galena'
-        )
-        .id('createdelightcore:crushing/galena');
-    }
-  );
-  run(
     [
-      'alexscavesup:galena',
+      'alexscaves:galena',
       'create_new_age:magnetite_block',
       'minecraft:deepslate',
       'minecraft:iron_nugget',
@@ -291,7 +268,7 @@ ServerEvents.recipes((event) => {
     () => {
       e.recipes.vintageimprovements
         .pressurizing(
-          ['alexscavesup:galena', 'create_new_age:magnetite_block'],
+          ['alexscaves:galena', 'create_new_age:magnetite_block'],
           ['create_new_age:magnetite_block', 'minecraft:deepslate', 'minecraft:iron_nugget']
         )
         .heatRequirement('heated')
@@ -300,7 +277,7 @@ ServerEvents.recipes((event) => {
   );
   run(
     [
-      'alexscavesup:galena',
+      'alexscaves:galena',
       'create_new_age:magnetite_block',
       'minecraft:deepslate',
       'minecraft:iron_nugget',
@@ -308,24 +285,24 @@ ServerEvents.recipes((event) => {
     () => {
       e.recipes.create
         .mixing(
-          ['alexscavesup:galena', 'create_new_age:magnetite_block'],
+          ['alexscaves:galena', 'create_new_age:magnetite_block'],
           ['create_new_age:magnetite_block', 'minecraft:deepslate', 'minecraft:iron_nugget'],
           5000
         )
         .id('createdelightcore:mixing/galena');
     }
   );
-  run(['alexscavesup:galena', 'alexscavesup:energized_galena_neutral'], () => {
+  run(['alexscaves:galena', 'alexscaves:energized_galena_neutral'], () => {
     e.recipes.create_new_age
-      .energising('alexscavesup:galena', 'alexscavesup:energized_galena_neutral', 20000)
+      .energising('alexscaves:galena', 'alexscaves:energized_galena_neutral', 20000)
       .id('createdelightcore:energising/energized_galena_neutral');
   });
   run(
     [
       'minecraft:iron_nugget',
       'vintageimprovements:vanadium_nugget',
-      'alexscavesup:raw_scarlet_neodymium',
-      'alexscavesup:energized_galena_scarlet',
+      'alexscaves:raw_scarlet_neodymium',
+      'alexscaves:energized_galena_scarlet',
     ],
     () => {
       e.recipes.create
@@ -333,9 +310,9 @@ ServerEvents.recipes((event) => {
           [
             CreateItem.of('minecraft:iron_nugget', 0.2),
             CreateItem.of('vintageimprovements:vanadium_nugget', 0.2),
-            CreateItem.of('alexscavesup:raw_scarlet_neodymium', 0.15),
+            CreateItem.of('alexscaves:raw_scarlet_neodymium', 0.15),
           ],
-          'alexscavesup:energized_galena_scarlet'
+          'alexscaves:energized_galena_scarlet'
         )
         .id('createdelightcore:crushing/energized_galena_scarlet');
     }
@@ -344,8 +321,8 @@ ServerEvents.recipes((event) => {
     [
       'minecraft:iron_nugget',
       'vintageimprovements:vanadium_nugget',
-      'alexscavesup:raw_azure_neodymium',
-      'alexscavesup:energized_galena_azure',
+      'alexscaves:raw_azure_neodymium',
+      'alexscaves:energized_galena_azure',
     ],
     () => {
       e.recipes.create
@@ -353,9 +330,9 @@ ServerEvents.recipes((event) => {
           [
             CreateItem.of('minecraft:iron_nugget', 0.2),
             CreateItem.of('vintageimprovements:vanadium_nugget', 0.2),
-            CreateItem.of('alexscavesup:raw_azure_neodymium', 0.15),
+            CreateItem.of('alexscaves:raw_azure_neodymium', 0.15),
           ],
-          'alexscavesup:energized_galena_azure'
+          'alexscaves:energized_galena_azure'
         )
         .id('createdelightcore:crushing/energized_galena_azure');
     }
@@ -364,9 +341,9 @@ ServerEvents.recipes((event) => {
     [
       'minecraft:iron_nugget',
       'vintageimprovements:vanadium_nugget',
-      'alexscavesup:raw_scarlet_neodymium',
-      'alexscavesup:raw_azure_neodymium',
-      'alexscavesup:energized_galena_neutral',
+      'alexscaves:raw_scarlet_neodymium',
+      'alexscaves:raw_azure_neodymium',
+      'alexscaves:energized_galena_neutral',
     ],
     () => {
       e.recipes.create
@@ -374,10 +351,10 @@ ServerEvents.recipes((event) => {
           [
             CreateItem.of('minecraft:iron_nugget', 0.15),
             CreateItem.of('vintageimprovements:vanadium_nugget', 0.3),
-            CreateItem.of('alexscavesup:raw_scarlet_neodymium', 0.05),
-            CreateItem.of('alexscavesup:raw_azure_neodymium', 0.05),
+            CreateItem.of('alexscaves:raw_scarlet_neodymium', 0.05),
+            CreateItem.of('alexscaves:raw_azure_neodymium', 0.05),
           ],
-          'alexscavesup:energized_galena_neutral'
+          'alexscaves:energized_galena_neutral'
         )
         .id('createdelightcore:crushing/energized_galena_neutral');
     }
@@ -386,14 +363,14 @@ ServerEvents.recipes((event) => {
     [
       'createdelightcore:molten_scarlet_neodymium',
       'createmetallurgy:molten_iron',
-      'alexscavesup:raw_scarlet_neodymium',
+      'alexscaves:raw_scarlet_neodymium',
     ],
     () => {
       e.recipes.createmetallurgy
         .alloying(Fluid.of('createdelightcore:molten_scarlet_neodymium', 90), [
           Fluid.of('createmetallurgy:molten_iron', 180),
-          'alexscavesup:raw_scarlet_neodymium',
-          'alexscavesup:raw_scarlet_neodymium',
+          'alexscaves:raw_scarlet_neodymium',
+          'alexscaves:raw_scarlet_neodymium',
         ])
         .heatRequirement('superheated')
         .id('createdelightcore:alloying/molten_scarlet_neodymium');
@@ -403,82 +380,79 @@ ServerEvents.recipes((event) => {
     [
       'createdelightcore:molten_azure_neodymium',
       'createmetallurgy:molten_iron',
-      'alexscavesup:raw_azure_neodymium',
+      'alexscaves:raw_azure_neodymium',
     ],
     () => {
       e.recipes.createmetallurgy
         .alloying(Fluid.of('createdelightcore:molten_azure_neodymium', 90), [
           Fluid.of('createmetallurgy:molten_iron', 180),
-          'alexscavesup:raw_azure_neodymium',
-          'alexscavesup:raw_azure_neodymium',
+          'alexscaves:raw_azure_neodymium',
+          'alexscaves:raw_azure_neodymium',
         ])
         .heatRequirement('superheated')
         .id('createdelightcore:alloying/molten_azure_neodymium');
     }
   );
-  run(['alexscavesup:heavyweight', 'createmetallurgy:steel_ingot'], () => {
-    e.recipes.create.sequenced_assembly('alexscavesup:heavyweight', iner_3, [
+  run(['alexscaves:heavyweight', 'createmetallurgy:steel_ingot'], () => {
+    e.recipes.create.sequenced_assembly('alexscaves:heavyweight', iner_3, [
       e.recipes.vintageimprovements.curving(iner_3, iner_3),
       cd_step_deploying(iner_3, iner_3, 'createmetallurgy:steel_ingot'),
     ]);
   });
-  run(['alexscavesup:heart_of_iron', 'minecraft:iron_block'], () => {
-    e.recipes.create.sequenced_assembly('alexscavesup:heart_of_iron', 'minecraft:iron_block', [
+  run(['alexscaves:heart_of_iron', 'minecraft:iron_block'], () => {
+    e.recipes.create.sequenced_assembly('alexscaves:heart_of_iron', 'minecraft:iron_block', [
       e.recipes.vintageimprovements.turning(iner_4, iner_4),
       e.recipes.create_new_age.energising(iner_4, iner_4, 20000),
     ]);
   });
   run(
     [
-      'alexscavesup:telecore',
-      'alexscavesup:raw_scarlet_neodymium',
+      'alexscaves:telecore',
+      'alexscaves:raw_scarlet_neodymium',
       'minecraft:quartz',
-      'alexscavesup:raw_azure_neodymium',
+      'alexscaves:raw_azure_neodymium',
       'create_new_age:overcharged_iron_sheet',
     ],
     () => {
-      e.recipes.kubejs.shaped('alexscavesup:telecore', ['ABC', ' D ', '   '], {
-        A: 'alexscavesup:raw_scarlet_neodymium',
+      e.recipes.kubejs.shaped('alexscaves:telecore', ['ABC', ' D ', '   '], {
+        A: 'alexscaves:raw_scarlet_neodymium',
         B: 'minecraft:quartz',
-        C: 'alexscavesup:raw_azure_neodymium',
+        C: 'alexscaves:raw_azure_neodymium',
         D: 'create_new_age:overcharged_iron_sheet',
       });
     }
   );
   run(
     [
-      'alexscavesup:notor_gizmo',
+      'alexscaves:notor_gizmo',
       'createdelightcore:steel_sheet',
-      'alexscavesup:raw_azure_neodymium',
-      'alexscavesup:raw_scarlet_neodymium',
+      'alexscaves:raw_azure_neodymium',
+      'alexscaves:raw_scarlet_neodymium',
     ],
     () => {
       e.recipes.create.sequenced_assembly(
-        'alexscavesup:notor_gizmo',
+        'alexscaves:notor_gizmo',
         'createdelightcore:steel_sheet',
         [
-          cd_step_deploying(iner_5, iner_5, 'alexscavesup:raw_azure_neodymium'),
-          cd_step_deploying(iner_5, iner_5, 'alexscavesup:raw_scarlet_neodymium'),
+          cd_step_deploying(iner_5, iner_5, 'alexscaves:raw_azure_neodymium'),
+          cd_step_deploying(iner_5, iner_5, 'alexscaves:raw_scarlet_neodymium'),
         ]
       );
     }
   );
+  run(['alexscaves:seeking_arrow', 'minecraft:arrow', 'alexscaves:scarlet_neodymium_ingot'], () => {
+    e.recipes.kubejs
+      .shapeless('alexscaves:seeking_arrow', [
+        'minecraft:arrow',
+        'alexscaves:scarlet_neodymium_ingot',
+      ])
+      .id('createdelightcore:seeking_arrow');
+  });
   run(
-    ['alexscavesup:seeking_arrow', 'minecraft:arrow', 'alexscavesup:scarlet_neodymium_ingot'],
-    () => {
-      e.recipes.kubejs
-        .shapeless('alexscavesup:seeking_arrow', [
-          'minecraft:arrow',
-          'alexscavesup:scarlet_neodymium_ingot',
-        ])
-        .id('createdelightcore:seeking_arrow');
-    }
-  );
-  run(
-    ['alexscavesup:seeking_arrow', 'minecraft:arrow', 'createdelightcore:molten_scarlet_neodymium'],
+    ['alexscaves:seeking_arrow', 'minecraft:arrow', 'createdelightcore:molten_scarlet_neodymium'],
     () => {
       e.recipes.create
-        .filling('alexscavesup:seeking_arrow', [
+        .filling('alexscaves:seeking_arrow', [
           'minecraft:arrow',
           Fluid.of('createdelightcore:molten_scarlet_neodymium', 10),
         ])
@@ -486,19 +460,19 @@ ServerEvents.recipes((event) => {
     }
   );
   run(
-    ['alexscavesup:seeking_arrow', 'minecraft:arrow', 'createdelightcore:molten_scarlet_neodymium'],
+    ['alexscaves:seeking_arrow', 'minecraft:arrow', 'createdelightcore:molten_scarlet_neodymium'],
     () => {
       e.recipes.create
-        .mixing('alexscavesup:seeking_arrow', [
+        .mixing('alexscaves:seeking_arrow', [
           'minecraft:arrow',
           Fluid.of('createdelightcore:molten_scarlet_neodymium', 20),
         ])
         .id('createdelightcore:mixing/seeking_arrow');
     }
   );
-  run(['alexscavesup:ferrouslime_ball', 'minecraft:slime_ball'], () => {
+  run(['alexscaves:ferrouslime_ball', 'minecraft:slime_ball'], () => {
     e.recipes.create
-      .mixing('alexscavesup:ferrouslime_ball', ['minecraft:slime_ball', '9x minecraft:iron_nugget'])
+      .mixing('alexscaves:ferrouslime_ball', ['minecraft:slime_ball', '9x minecraft:iron_nugget'])
       .id('createdelightcore:mixing/ferrouslime_ball');
   });
   run(['createdelightcore:ferrouslime', 'createdelightcore:slime'], () => {
@@ -517,14 +491,14 @@ ServerEvents.recipes((event) => {
       ])
       .id('createdelightcore:mixing/chorusslime');
   });
-  run(['alexscavesup:ferrouslime_ball', 'createdelightcore:ferrouslime'], () => {
+  run(['alexscaves:ferrouslime_ball', 'createdelightcore:ferrouslime'], () => {
     e.recipes.create
-      .compacting('alexscavesup:ferrouslime_ball', Fluid.of('createdelightcore:ferrouslime', 90))
+      .compacting('alexscaves:ferrouslime_ball', Fluid.of('createdelightcore:ferrouslime', 90))
       .id('createdelightcore:compacting/ferrouslime');
   });
-  run(['createdelightcore:ferrouslime', 'alexscavesup:ferrouslime_ball'], () => {
+  run(['createdelightcore:ferrouslime', 'alexscaves:ferrouslime_ball'], () => {
     e.recipes.create
-      .mixing(Fluid.of('createdelightcore:ferrouslime', 90), 'alexscavesup:ferrouslime_ball')
+      .mixing(Fluid.of('createdelightcore:ferrouslime', 90), 'alexscaves:ferrouslime_ball')
       .heated()
       .id('createdelightcore:mixing/ferrouslime_melting');
   });
@@ -533,9 +507,9 @@ ServerEvents.recipes((event) => {
       'createdelightcore:magnetic_mechanism',
       'vintageimprovements:vanadium_sheet',
       'createdelightcore:ferrouslime',
-      'alexscavesup:scarlet_neodymium_ingot',
-      'alexscavesup:azure_neodymium_ingot',
-      'alexscavesup:tesla_bulb',
+      'alexscaves:scarlet_neodymium_ingot',
+      'alexscaves:azure_neodymium_ingot',
+      'alexscaves:tesla_bulb',
     ],
     () => {
       e.recipes.create.sequenced_assembly(
@@ -543,30 +517,24 @@ ServerEvents.recipes((event) => {
         'vintageimprovements:vanadium_sheet',
         [
           cd_step_filling(iner_6, iner_6, 'createdelightcore:ferrouslime', 90),
-          cd_step_deploying(iner_6, iner_6, 'alexscavesup:scarlet_neodymium_ingot'),
-          cd_step_deploying(iner_6, iner_6, 'alexscavesup:azure_neodymium_ingot'),
-          cd_step_deploying(iner_6, iner_6, 'alexscavesup:tesla_bulb'),
+          cd_step_deploying(iner_6, iner_6, 'alexscaves:scarlet_neodymium_ingot'),
+          cd_step_deploying(iner_6, iner_6, 'alexscaves:azure_neodymium_ingot'),
+          cd_step_deploying(iner_6, iner_6, 'alexscaves:tesla_bulb'),
         ]
       );
     }
   );
-  run(['alexscavesup:sea_glass_shards', 'alexscavesup:pearl'], () => {
+  run(['alexscaves:sea_glass_shards', 'alexscaves:pearl'], () => {
     e.recipes.create.crushing(
-      [
-        '3x alexscavesup:sea_glass_shards',
-        CreateItem.of('3x alexscavesup:sea_glass_shards', 0.5),
-      ],
-      'alexscavesup:pearl'
+      ['3x alexscaves:sea_glass_shards', CreateItem.of('3x alexscaves:sea_glass_shards', 0.5)],
+      'alexscaves:pearl'
     );
   });
-  run(['createdelightcore:uranium_dust', 'alexscavesup:uranium'], () => {
+  run(['createdelightcore:uranium_dust', 'alexscaves:uranium'], () => {
     e.recipes.create
       .crushing(
-        [
-          'createdelightcore:uranium_dust',
-          CreateItem.of('createdelightcore:uranium_dust', 0.25),
-        ],
-        'alexscavesup:uranium'
+        ['createdelightcore:uranium_dust', CreateItem.of('createdelightcore:uranium_dust', 0.25)],
+        'alexscaves:uranium'
       )
       .id('createdelightcore:crushing/uranium_dust');
   });
@@ -641,10 +609,10 @@ ServerEvents.recipes((event) => {
     }
   );
   run(
-    ['createdieselgenerators:ethanol', 'alexscavesup:acid', 'createdelightcore:ethylene_fluid'],
+    ['createdieselgenerators:ethanol', 'alexscaves:acid', 'createdelightcore:ethylene_fluid'],
     () => {
       e.recipes.vintageimprovements.pressurizing(Fluid.of('createdieselgenerators:ethanol', 250), [
-        Fluid.of('alexscavesup:acid', 50),
+        Fluid.of('alexscaves:acid', 50),
         Fluid.water(250),
         Fluid.of('createdelightcore:ethylene_fluid', 250),
       ]);
@@ -681,15 +649,12 @@ ServerEvents.recipes((event) => {
         .id('createdelightcore:pressurizing/lubricating_oil');
     }
   );
-  run(
-    ['alexscavesup:polymer_plate', 'createdelightcore:ethylene_fluid', 'northstar:oxygen'],
-    () => {
-      e.recipes.vintageimprovements.pressurizing('alexscavesup:polymer_plate', [
-        Fluid.of('createdelightcore:ethylene_fluid', 100),
-        Fluid.of('northstar:oxygen', 100),
-      ]);
-    }
-  );
+  run(['alexscaves:polymer_plate', 'createdelightcore:ethylene_fluid', 'northstar:oxygen'], () => {
+    e.recipes.vintageimprovements.pressurizing('alexscaves:polymer_plate', [
+      Fluid.of('createdelightcore:ethylene_fluid', 100),
+      Fluid.of('northstar:oxygen', 100),
+    ]);
+  });
   run(
     [
       'create_new_age:incomplete_fuel',
@@ -728,7 +693,7 @@ ServerEvents.recipes((event) => {
   run(
     ['createdelightcore:depleted_uranium_dust', 'createdelightcore:slime', 'minecraft:mud'],
     () => {
-      e.recipes.vintageimprovements.pressurizing('27x alexscavesup:toxic_paste', [
+      e.recipes.vintageimprovements.pressurizing('27x alexscaves:toxic_paste', [
         'createdelightcore:depleted_uranium_dust',
         Fluid.of('createdelightcore:slime', 270),
         'minecraft:mud',
@@ -738,16 +703,16 @@ ServerEvents.recipes((event) => {
   run(
     [
       'bakeries:cut_cake_base',
-      'alexscavesup:spelunkie',
-      'alexscavesup:sulfur_dust',
+      'alexscaves:spelunkie',
+      'alexscaves:sulfur_dust',
       'cosmopolitan:cream',
     ],
     () => {
       {
         let iner = 'bakeries:cut_cake_base';
         e.recipes.create
-          .sequenced_assembly('alexscavesup:spelunkie', iner, [
-            cd_step_deploying(iner, iner, 'alexscavesup:sulfur_dust'),
+          .sequenced_assembly('alexscaves:spelunkie', iner, [
+            cd_step_deploying(iner, iner, 'alexscaves:sulfur_dust'),
             cd_step_filling(iner, iner, 'cosmopolitan:cream', 250),
             cd_step_pressing(iner, iner),
           ])
@@ -757,27 +722,27 @@ ServerEvents.recipes((event) => {
       }
     }
   );
-  run(['alexscavesup:spelunkie', 'bakeries:cut_cake_base', 'alexscavesup:sulfur_dust'], () => {
+  run(['alexscaves:spelunkie', 'bakeries:cut_cake_base', 'alexscaves:sulfur_dust'], () => {
     e.recipes.kubejs
-      .shapeless('alexscavesup:spelunkie', [
+      .shapeless('alexscaves:spelunkie', [
         'bakeries:cut_cake_base',
         '#c:cream',
-        'alexscavesup:sulfur_dust',
+        'alexscaves:sulfur_dust',
       ])
       .id('createdelightcore:spelunkie_manual_only');
   });
-  run(['alexscavesup:block_of_uranium'], () => {
+  run(['alexscaves:block_of_uranium'], () => {
     e.recipes.kubejs
-      .shapeless('alexscavesup:block_of_uranium', '9x createdelightcore:enriched_uraniumdust')
+      .shapeless('alexscaves:block_of_uranium', '9x createdelightcore:enriched_uraniumdust')
       .id('createdelightcore:block_of_uranium');
   });
-  run(['alexscavesup:block_of_uranium'], () => {
+  run(['alexscaves:block_of_uranium'], () => {
     e.recipes.kubejs
-      .shapeless('9x createdelightcore:enriched_uraniumdust', 'alexscavesup:block_of_uranium')
+      .shapeless('9x createdelightcore:enriched_uraniumdust', 'alexscaves:block_of_uranium')
       .id('createdelightcore:uranium_from_block');
   });
   run(['create:iron_sheet'], () => {
-    e.recipes.create.sequenced_assembly('3x alexscavesup:uranium_rod', iner_1, [
+    e.recipes.create.sequenced_assembly('3x alexscaves:uranium_rod', iner_1, [
       e.recipes.createaddition.rolling(iner_1, iner_1),
       cd_step_deploying(iner_1, iner_1, 'create:iron_sheet'),
       cd_step_deploying(iner_1, iner_1, 'create:iron_sheet'),
@@ -786,14 +751,14 @@ ServerEvents.recipes((event) => {
   });
   run(
     [
-      'alexscavesup:fissile_core',
+      'alexscaves:fissile_core',
       'create:iron_sheet',
       'createdelightcore:bleak_electron_tube',
       'createdelightcore:enriched_uraniumdust',
     ],
     () => {
       e.recipes.create
-        .mechanical_crafting('alexscavesup:fissile_core', ['ABA', 'ACA', 'AAA'], {
+        .mechanical_crafting('alexscaves:fissile_core', ['ABA', 'ACA', 'AAA'], {
           A: 'create:iron_sheet',
           B: 'createdelightcore:bleak_electron_tube',
           C: 'createdelightcore:enriched_uraniumdust',
@@ -803,31 +768,31 @@ ServerEvents.recipes((event) => {
   );
   run(
     [
-      'alexscavesup:nuclear_bomb',
+      'alexscaves:nuclear_bomb',
       'createdelightcore:steel_sheet',
       'minecraft:tnt',
-      'alexscavesup:block_of_uranium',
-      'alexscavesup:fissile_core',
+      'alexscaves:block_of_uranium',
+      'alexscaves:fissile_core',
     ],
     () => {
       e.recipes.create
         .mechanical_crafting(
-          'alexscavesup:nuclear_bomb',
+          'alexscaves:nuclear_bomb',
           ['AAAAAAA', 'ABBBBBA', 'ABCCCBA', 'ABCDCBA', 'ABCCCBA', 'ABBBBBA', 'AAAAAAA'],
           {
             A: 'createdelightcore:steel_sheet',
             B: 'minecraft:tnt',
-            C: 'alexscavesup:block_of_uranium',
-            D: 'alexscavesup:fissile_core',
+            C: 'alexscaves:block_of_uranium',
+            D: 'alexscaves:fissile_core',
           }
         )
         .id('createdelightcore:nuclear_bomb');
     }
   );
-  run(['createdelightcore:radon', 'vintageimprovements:sulfuric_acid', 'alexscavesup:acid'], () => {
+  run(['createdelightcore:radon', 'vintageimprovements:sulfuric_acid', 'alexscaves:acid'], () => {
     e.recipes.vintageimprovements.pressurizing(
       [Fluid.of('createdelightcore:radon', 25), Fluid.of('vintageimprovements:sulfuric_acid', 25)],
-      Fluid.of('alexscavesup:acid', 50)
+      Fluid.of('alexscaves:acid', 50)
     );
   });
   run(
@@ -835,7 +800,7 @@ ServerEvents.recipes((event) => {
       'createdelightcore:radon',
       'vintageimprovements:sulfuric_acid',
       'northstar:raw_glowstone_ore',
-      'alexscavesup:acid',
+      'alexscaves:acid',
       'northstar:enriched_glowstone_ore',
     ],
     () => {
@@ -845,26 +810,26 @@ ServerEvents.recipes((event) => {
           Fluid.of('vintageimprovements:sulfuric_acid', 250),
           'northstar:raw_glowstone_ore',
         ],
-        [Fluid.of('alexscavesup:acid', 500), 'northstar:enriched_glowstone_ore']
+        [Fluid.of('alexscaves:acid', 500), 'northstar:enriched_glowstone_ore']
       );
     }
   );
-  run(['alexscavesup:radon_bottle', 'minecraft:glass_bottle', 'createdelightcore:radon'], () => {
-    e.recipes.create.filling('alexscavesup:radon_bottle', [
+  run(['alexscaves:radon_bottle', 'minecraft:glass_bottle', 'createdelightcore:radon'], () => {
+    e.recipes.create.filling('alexscaves:radon_bottle', [
       'minecraft:glass_bottle',
       Fluid.of('createdelightcore:radon').withAmount(250),
     ]);
   });
-  run(['minecraft:glass_bottle', 'createdelightcore:radon', 'alexscavesup:radon_bottle'], () => {
+  run(['minecraft:glass_bottle', 'createdelightcore:radon', 'alexscaves:radon_bottle'], () => {
     e.recipes.create.emptying(
       ['minecraft:glass_bottle', Fluid.of('createdelightcore:radon').withAmount(250)],
-      'alexscavesup:radon_bottle'
+      'alexscaves:radon_bottle'
     );
   });
-  run(['alexscavesup:uranium_shard', 'alexscavesup:acid'], () => {
+  run(['alexscaves:uranium_shard', 'alexscaves:acid'], () => {
     e.recipes.vintageimprovements.pressurizing(
-      CreateItem.of('1x alexscavesup:uranium_shard', 0.1),
-      Fluid.of('alexscavesup:acid', 500),
+      CreateItem.of('1x alexscaves:uranium_shard', 0.1),
+      Fluid.of('alexscaves:acid', 500),
       160
     );
   });
@@ -880,7 +845,7 @@ ServerEvents.tags('item', (e) => {
       console.warn('[CDR标签跳过] ' + err);
     }
   };
-  add('alexscavesup:ferromagnetic_items', [
+  add('alexscaves:ferromagnetic_items', [
     'iceandfire:dragonsteel_fire_pickaxe',
     'iceandfire:dragonsteel_ice_pickaxe',
     'iceandfire:dragonsteel_lightning_pickaxe',
@@ -897,42 +862,42 @@ ServerEvents.tags('item', (e) => {
     'iceandfire:dragonsteel_ice_hoe',
     'iceandfire:dragonsteel_lightning_hoe',
   ]);
-  add('c:ingots/uranium', ['alexscavesup:uranium']);
-  add('createdelightcore:candy_cane', ['alexscavesup:candy_cane']);
+  add('c:ingots/uranium', ['alexscaves:uranium']);
+  add('createdelightcore:candy_cane', ['alexscaves:candy_cane']);
   add('c:gelatin', [
-    'alexscavesup:gelatin_red',
-    'alexscavesup:gelatin_green',
-    'alexscavesup:gelatin_yellow',
-    'alexscavesup:gelatin_blue',
-    'alexscavesup:gelatin_pink',
+    'alexscaves:gelatin_red',
+    'alexscaves:gelatin_green',
+    'alexscaves:gelatin_yellow',
+    'alexscaves:gelatin_blue',
+    'alexscaves:gelatin_pink',
     'butchercraft:gelatin',
   ]);
   add('create:upright_on_belt', [
-    'alexscavesup:sulfur_bud_small',
-    'alexscavesup:sulfur_bud_medium',
-    'alexscavesup:sulfur_bud_large',
-    'alexscavesup:sulfur_cluster',
+    'alexscaves:sulfur_bud_small',
+    'alexscaves:sulfur_bud_medium',
+    'alexscaves:sulfur_bud_large',
+    'alexscaves:sulfur_cluster',
   ]);
   add('create_new_age:magnet', [
-    'alexscavesup:block_of_scarlet_neodymium',
-    'alexscavesup:block_of_azure_neodymium',
+    'alexscaves:block_of_scarlet_neodymium',
+    'alexscaves:block_of_azure_neodymium',
   ]);
-  add('alexscavesup:sweetish_fish', [
-    'alexscavesup:sweetish_fish_blue',
-    'alexscavesup:sweetish_fish_red',
-    'alexscavesup:sweetish_fish_yellow',
-    'alexscavesup:sweetish_fish_green',
-    'alexscavesup:sweetish_fish_pink',
+  add('alexscaves:sweetish_fish', [
+    'alexscaves:sweetish_fish_blue',
+    'alexscaves:sweetish_fish_red',
+    'alexscaves:sweetish_fish_yellow',
+    'alexscaves:sweetish_fish_green',
+    'alexscaves:sweetish_fish_pink',
   ]);
-  add('alexscavesup:ice_cream_scoop', [
-    'alexscavesup:vanilla_ice_cream_scoop',
-    'alexscavesup:chocolate_ice_cream_scoop',
-    'alexscavesup:sweetberry_ice_cream_scoop',
+  add('alexscaves:ice_cream_scoop', [
+    'alexscaves:vanilla_ice_cream_scoop',
+    'alexscaves:chocolate_ice_cream_scoop',
+    'alexscaves:sweetberry_ice_cream_scoop',
   ]);
-  add('alexscavesup:ice_cream', [
-    'alexscavesup:vanilla_ice_cream',
-    'alexscavesup:chocolate_ice_cream',
-    'alexscavesup:sweetberry_ice_cream',
+  add('alexscaves:ice_cream', [
+    'alexscaves:vanilla_ice_cream',
+    'alexscaves:chocolate_ice_cream',
+    'alexscaves:sweetberry_ice_cream',
   ]);
   add('createdelightcore:fish_buckets', [
     'minecraft:cod_bucket',
@@ -940,34 +905,34 @@ ServerEvents.tags('item', (e) => {
     'minecraft:tropical_fish_bucket',
     'minecraft:pufferfish_bucket',
     'minecraft:axolotl_bucket',
-    'alexsmobsup:lobster_bucket',
-    'alexsmobsup:blobfish_bucket',
-    'alexsmobsup:stradpole_bucket',
-    'alexsmobsup:platypus_bucket',
-    'alexsmobsup:frilled_shark_bucket',
-    'alexsmobsup:mimic_octopus_bucket',
-    'alexsmobsup:terrapin_bucket',
-    'alexsmobsup:comb_jelly_bucket',
-    'alexsmobsup:cosmic_cod_bucket',
-    'alexsmobsup:devils_hole_pupfish_bucket',
-    'alexsmobsup:small_catfish_bucket',
-    'alexsmobsup:medium_catfish_bucket',
-    'alexsmobsup:large_catfish_bucket',
-    'alexsmobsup:flying_fish_bucket',
-    'alexsmobsup:mudskipper_bucket',
-    'alexsmobsup:triops_bucket',
-    'alexscavesup:trilocaris_bucket',
-    'alexscavesup:lanternfish_bucket',
-    'alexscavesup:tripodfish_bucket',
-    'alexscavesup:sea_pig_bucket',
+    'alexsmobs:lobster_bucket',
+    'alexsmobs:blobfish_bucket',
+    'alexsmobs:stradpole_bucket',
+    'alexsmobs:platypus_bucket',
+    'alexsmobs:frilled_shark_bucket',
+    'alexsmobs:mimic_octopus_bucket',
+    'alexsmobs:terrapin_bucket',
+    'alexsmobs:comb_jelly_bucket',
+    'alexsmobs:cosmic_cod_bucket',
+    'alexsmobs:devils_hole_pupfish_bucket',
+    'alexsmobs:small_catfish_bucket',
+    'alexsmobs:medium_catfish_bucket',
+    'alexsmobs:large_catfish_bucket',
+    'alexsmobs:flying_fish_bucket',
+    'alexsmobs:mudskipper_bucket',
+    'alexsmobs:triops_bucket',
+    'alexscaves:trilocaris_bucket',
+    'alexscaves:lanternfish_bucket',
+    'alexscaves:tripodfish_bucket',
+    'alexscaves:sea_pig_bucket',
     'crabbersdelight:crab_bucket',
   ]);
   add('createdelightcore:fisson_fuel', [
     'createdelightcore:enriched_uraniumdust',
     'create_new_age:radioactive_thorium',
   ]);
-  add('createdelightcore:mint_candy', ['neapolitan:mint_candies', 'alexscavesup:frostmint']);
-  add('alexscavesup:ice_cream_scoop', [
+  add('createdelightcore:mint_candy', ['neapolitan:mint_candies', 'alexscaves:frostmint']);
+  add('alexscaves:ice_cream_scoop', [
     'createdelightcore:strawberry_ice_cream_scoop',
     'createdelightcore:banana_ice_cream_scoop',
     'createdelightcore:mint_ice_cream_scoop',
@@ -975,22 +940,22 @@ ServerEvents.tags('item', (e) => {
     'createdelightcore:pomegranate_ice_cream_scoop',
     'createdelightcore:lime_ice_cream_scoop',
   ]);
-  add('curios:belt', ['alexscavesup:sack_of_sating']);
+  add('curios:belt', ['alexscaves:sack_of_sating']);
   add('c:dusts/sulfur', ['vintageimprovements:sulfur_chunk']);
   add('c:hidden_from_recipe_viewers', ['vintageimprovements:sulfur_trioxide']);
-  add('minecraft:logs', ['alexscavesup:licoroot']);
+  add('minecraft:logs', ['alexscaves:licoroot']);
   add('create_new_age:magnet', [
-    'alexscavesup:block_of_scarlet_neodymium',
-    'alexscavesup:block_of_azure_neodymium',
+    'alexscaves:block_of_scarlet_neodymium',
+    'alexscaves:block_of_azure_neodymium',
   ]);
   add('create_new_age:magnet/force_16', [
-    'alexscavesup:block_of_scarlet_neodymium',
-    'alexscavesup:block_of_azure_neodymium',
+    'alexscaves:block_of_scarlet_neodymium',
+    'alexscaves:block_of_azure_neodymium',
   ]);
   add('c:ice_cream_block', [
-    'alexscavesup:vanilla_ice_cream',
-    'alexscavesup:chocolate_ice_cream',
-    'alexscavesup:sweetberry_ice_cream',
+    'alexscaves:vanilla_ice_cream',
+    'alexscaves:chocolate_ice_cream',
+    'alexscaves:sweetberry_ice_cream',
     'neapolitan:chocolate_ice_cream_block',
     'neapolitan:vanilla_ice_cream_block',
     'neapolitan:strawberry_ice_cream_block',

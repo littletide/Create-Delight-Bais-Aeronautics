@@ -6,7 +6,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:mine_guardian",
+          "entity": "alexscaves:mine_guardian",
           "count": 6
         }
       ],
@@ -35,7 +35,7 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:mine_guardian",
+          "entity": "alexscaves:mine_guardian",
           "rolls": 12
         },
         {
@@ -56,7 +56,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:drain"
+            "id": "alexscaves:drain"
           }
         }
       ],
@@ -66,7 +66,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:hullbreaker",
+          "entity": "alexscaves:hullbreaker",
           "count": 4
         }
       ],
@@ -92,28 +92,28 @@
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:glow_ink_bomb"
+            "id": "alexscaves:glow_ink_bomb"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:ink_bomb"
+            "id": "alexscaves:ink_bomb"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:sea_staff"
+            "id": "alexscaves:sea_staff"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:ortholance"
+            "id": "alexscaves:ortholance"
           }
         },
         {
@@ -130,7 +130,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:hullbreaker",
+          "entity": "alexscaves:hullbreaker",
           "count": 1
         }
       ],
@@ -159,7 +159,7 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:hullbreaker",
+          "entity": "alexscaves:hullbreaker",
           "rolls": 8
         },
         {
@@ -176,14 +176,14 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:submarine"
+            "id": "alexscaves:submarine"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:magic_conch"
+            "id": "alexscaves:magic_conch"
           }
         }
       ],
@@ -193,19 +193,19 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:lanternfish",
+          "entity": "alexscaves:lanternfish",
           "count": 4
         },
         {
-          "entity": "alexscavesup:sea_pig",
+          "entity": "alexscaves:sea_pig",
           "count": 4
         },
         {
-          "entity": "alexscavesup:gossamer_worm",
+          "entity": "alexscaves:gossamer_worm",
           "count": 4
         },
         {
-          "entity": "alexscavesup:tripodfish",
+          "entity": "alexscaves:tripodfish",
           "count": 4
         }
       ],
@@ -234,57 +234,57 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:lanternfish",
+          "entity": "alexscaves:lanternfish",
           "rolls": 12
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:sea_pig",
+          "entity": "alexscaves:sea_pig",
           "rolls": 12
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:gossamer_worm",
+          "entity": "alexscaves:gossamer_worm",
           "rolls": 12
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:tripodfish",
+          "entity": "alexscaves:tripodfish",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:sea_glass_shards"
+            "id": "alexscaves:sea_glass_shards"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:marine_snow"
+            "id": "alexscaves:marine_snow"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:deep_sea_sushi_roll"
+            "id": "alexscaves:deep_sea_sushi_roll"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:submarine"
+            "id": "alexscaves:submarine"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:floater"
+            "id": "alexscaves:floater"
           }
         }
       ],

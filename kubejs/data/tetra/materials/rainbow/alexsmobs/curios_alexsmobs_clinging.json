@@ -20,7 +20,8 @@
   },
   "material": {
     "items": [
-      "alexsmobsup:dropbear_claw"
+      "alexsmobs:dropbear_claw"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"alexsmobs"}]
 }

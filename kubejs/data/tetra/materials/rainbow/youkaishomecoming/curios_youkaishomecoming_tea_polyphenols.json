@@ -22,5 +22,6 @@
     "items": [
       "youkaishomecoming:tea_leaves"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"youkaishomecoming"}]
 }

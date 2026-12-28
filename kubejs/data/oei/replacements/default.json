@@ -1,7 +1,7 @@
 [
     {
         "matchItems": [
-            "alexscavesup:caramel"
+            "alexscaves:caramel"
         ],
         "resultItems": "create_confectionery:bar_of_caramel"
     },
@@ -9,11 +9,11 @@
         "matchItems": [
             "create_confectionery:candy_cane"
         ],
-        "resultItems": "alexscavesup:candy_cane"
+        "resultItems": "alexscaves:candy_cane"
     },
     {
         "matchItems": [
-            "alexsmobsup:banana"
+            "alexsmobs:banana"
         ],
         "resultItems": "neapolitan:banana"
     },
@@ -437,7 +437,7 @@
         "matchItems": [
             "cosmopolitan:fiddlehead"
         ],
-        "resultItems": "alexscavesup:fiddlehead"
+        "resultItems": "alexscaves:fiddlehead"
     },
     {
         "matchItems": [
@@ -449,7 +449,7 @@
         "matchItems": [
             "vintageimprovements:sulfur_chunk"
         ],
-        "resultItems": "alexscavesup:sulfur_dust"
+        "resultItems": "alexscaves:sulfur_dust"
     },
     {
         "matchItems": [
@@ -568,7 +568,7 @@
     },
     {
         "matchItems": [
-            "alexscavesup:slam"
+            "alexscaves:slam"
         ],
         "resultItems": "luncheonmeatsdelight:luncheon_meat_can"
     },

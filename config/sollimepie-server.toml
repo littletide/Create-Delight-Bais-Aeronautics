@@ -42,7 +42,7 @@
 	# Attribute values add directly (2 health points = one heart) and still obey Minecraft's attribute limits.
 	#
 	#
-	benefitsUnparsed = ["effect,haste,0", "effect,strength,0", "effect,regeneration,0", "effect,alexsmobsup:mosquito_repellent,0", "effect,strength,0", "effect,luck,0", "effect,haste,1", "effect,youkaishomecoming:refreshing,0", "effect,strength,1", "effect,strength,2", "effect,luck,1"]
+	benefitsUnparsed = ["effect,haste,0", "effect,strength,0", "effect,regeneration,0", "effect,alexsmobs:mosquito_repellent,0", "effect,strength,0", "effect,luck,0", "effect,haste,1", "effect,youkaishomecoming:refreshing,0", "effect,strength,1", "effect,strength,2", "effect,luck,1"]
 	# The minimum number of recorded meals before benefits or detriments can activate.
 	# This counts meals, including repetitions, not distinct food types. 0 enables rewards immediately.
 	#

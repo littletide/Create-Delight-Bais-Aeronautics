@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create('ae2:controller')
     .scene(
-      'createdelightcore:me_controller',
+      'createdelight:me_controller',
       'ME控制器的摆放方式……',
-      'createdelightcore:ponder_me_controller',
+      'createdelight:ponder_me_controller',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.world.showSection([0, 0, 0, 9, 0, 9], Direction.UP);

@@ -38,22 +38,22 @@
       "quality": 0.049
     },
     {
-      "value": "alexscavesup:desolate_dagger",
+      "value": "alexscaves:desolate_dagger",
       "weight": 25938,
       "quality": 4.753436
     },
     {
-      "value": "alexscavesup:dreadbow",
+      "value": "alexscaves:dreadbow",
       "weight": 27724,
       "quality": 4.753436
     },
     {
-      "value": "alexsmobsup:skelewag_sword",
+      "value": "alexsmobs:skelewag_sword",
       "weight": 27852,
       "quality": 0.7804518
     },
     {
-      "value": "alexsmobsup:tendon_whip",
+      "value": "alexsmobs:tendon_whip",
       "weight": 28149,
       "quality": 0.0469
     },
@@ -430,7 +430,7 @@
   ],
   "OFFHAND": [
     {
-      "value": "alexscavesup:resistor_shield",
+      "value": "alexscaves:resistor_shield",
       "weight": 0,
       "quality": 6.9045377
     },
@@ -467,32 +467,32 @@
   ],
   "FEET": [
     {
-      "value": "alexscavesup:diving_boots",
+      "value": "alexscaves:diving_boots",
       "weight": 4498,
       "quality": 1.1178746
     },
     {
-      "value": "alexscavesup:gingerbread_boots",
+      "value": "alexscaves:gingerbread_boots",
       "weight": 4752,
       "quality": 0.79089624
     },
     {
-      "value": "alexscavesup:hazmat_boots",
+      "value": "alexscaves:hazmat_boots",
       "weight": 4699,
       "quality": 0.85967726
     },
     {
-      "value": "alexscavesup:rainbounce_boots",
+      "value": "alexscaves:rainbounce_boots",
       "weight": 5139,
       "quality": 0.0387
     },
     {
-      "value": "alexsmobsup:flying_fish_boots",
+      "value": "alexsmobs:flying_fish_boots",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:roadrunner_boots",
+      "value": "alexsmobs:roadrunner_boots",
       "weight": 0,
       "quality": 0.0
     },
@@ -749,32 +749,32 @@
   ],
   "LEGS": [
     {
-      "value": "alexscavesup:diving_leggings",
+      "value": "alexscaves:diving_leggings",
       "weight": 4456,
       "quality": 1.1537791
     },
     {
-      "value": "alexscavesup:gingerbread_leggings",
+      "value": "alexscaves:gingerbread_leggings",
       "weight": 4725,
       "quality": 0.8078281
     },
     {
-      "value": "alexscavesup:hazmat_leggings",
+      "value": "alexscaves:hazmat_leggings",
       "weight": 4657,
       "quality": 0.89580816
     },
     {
-      "value": "alexscavesup:primordial_pants",
+      "value": "alexscaves:primordial_pants",
       "weight": 4747,
       "quality": 0.7791448
     },
     {
-      "value": "alexsmobsup:centipede_leggings",
+      "value": "alexsmobs:centipede_leggings",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:emu_leggings",
+      "value": "alexsmobs:emu_leggings",
       "weight": 0,
       "quality": 0.0
     },
@@ -1046,47 +1046,47 @@
   ],
   "CHEST": [
     {
-      "value": "alexscavesup:cloak_of_darkness",
+      "value": "alexscaves:cloak_of_darkness",
       "weight": 4823,
       "quality": 0.6972618
     },
     {
-      "value": "alexscavesup:diving_chestplate",
+      "value": "alexscaves:diving_chestplate",
       "weight": 4486,
       "quality": 1.1332608
     },
     {
-      "value": "alexscavesup:gingerbread_chestplate",
+      "value": "alexscaves:gingerbread_chestplate",
       "weight": 4747,
       "quality": 0.7974141
     },
     {
-      "value": "alexscavesup:hazmat_chestplate",
+      "value": "alexscaves:hazmat_chestplate",
       "weight": 4688,
       "quality": 0.87388456
     },
     {
-      "value": "alexscavesup:primordial_tunic",
+      "value": "alexscaves:primordial_tunic",
       "weight": 4778,
       "quality": 0.7568712
     },
     {
-      "value": "alexsmobsup:crocodile_chestplate",
+      "value": "alexsmobs:crocodile_chestplate",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:rocky_chestplate",
+      "value": "alexsmobs:rocky_chestplate",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:tarantula_hawk_elytra",
+      "value": "alexsmobs:tarantula_hawk_elytra",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:unsettling_kimono",
+      "value": "alexsmobs:unsettling_kimono",
       "weight": 0,
       "quality": 0.0
     },
@@ -1393,62 +1393,62 @@
   ],
   "HEAD": [
     {
-      "value": "alexscavesup:diving_helmet",
+      "value": "alexscaves:diving_helmet",
       "weight": 4441,
       "quality": 1.173019
     },
     {
-      "value": "alexscavesup:gingerbread_helmet",
+      "value": "alexscaves:gingerbread_helmet",
       "weight": 4718,
       "quality": 0.8169267
     },
     {
-      "value": "alexscavesup:hazmat_mask",
+      "value": "alexscaves:hazmat_mask",
       "weight": 4643,
       "quality": 0.91383743
     },
     {
-      "value": "alexscavesup:hood_of_darkness",
+      "value": "alexscaves:hood_of_darkness",
       "weight": 4785,
       "quality": 0.7291897
     },
     {
-      "value": "alexscavesup:primordial_helmet",
+      "value": "alexscaves:primordial_helmet",
       "weight": 4733,
       "quality": 0.7974141
     },
     {
-      "value": "alexsmobsup:fedora",
+      "value": "alexsmobs:fedora",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:frontier_cap",
+      "value": "alexsmobs:frontier_cap",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:froststalker_helmet",
+      "value": "alexsmobs:froststalker_helmet",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:moose_headgear",
+      "value": "alexsmobs:moose_headgear",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:novelty_hat",
+      "value": "alexsmobs:novelty_hat",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:sombrero",
+      "value": "alexsmobs:sombrero",
       "weight": 0,
       "quality": 0.0
     },
     {
-      "value": "alexsmobsup:spiked_turtle_shell",
+      "value": "alexsmobs:spiked_turtle_shell",
       "weight": 0,
       "quality": 0.0
     },

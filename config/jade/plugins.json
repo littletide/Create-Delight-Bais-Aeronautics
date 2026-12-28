@@ -52,6 +52,17 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "kaleidoscope_world_liquor": {
+    "freezer": true
+  },
+  "createcraftedbeginning": {
+    "breeze_cooler": true,
+    "breeze_chamber": true,
+    "gas_pipe_telemetry_tooltip": true,
+    "gas_package_tooltip": true,
+    "gas_storage_block_tooltip": true,
+    "gas_storage_contraption_tooltip": true
+  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,
@@ -85,6 +96,10 @@
   },
   "sequenced_pattern_provider": {
     "jade_status": true
+  },
+  "create_biotech": {
+    "butter_cat_engine": true,
+    "bionic_name": true
   },
   "ae2": {
     "part_icon": true,

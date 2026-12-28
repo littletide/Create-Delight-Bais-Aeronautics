@@ -10,7 +10,7 @@ ServerEvents.recipes((e) => {
   ]);
   kubejs
     .shaped('create_fantasizing:sturdy_conduit', ['A', 'B', 'C'], {
-      A: 'alexscavesup:enigmatic_engine',
+      A: 'alexscaves:enigmatic_engine',
       B: 'create_sa:hydraulic_engine',
       C: 'create:sturdy_sheet',
     })
@@ -38,7 +38,7 @@ ServerEvents.recipes((e) => {
         'create_fantasizing:compact_hydraulic_engine',
         'create_fantasizing:sturdy_conduit',
         [
-          cd_step_deploying(iner, iner, 'alexscavesup:sea_glass_shards'),
+          cd_step_deploying(iner, iner, 'alexscaves:sea_glass_shards'),
           cd_step_filling(iner, iner, 'minecraft:water', 250),
         ]
       )

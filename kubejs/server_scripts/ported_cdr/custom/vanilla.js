@@ -66,7 +66,7 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:compacting/molasses_from_beetroot');
   create
     .compacting(Fluid.of('cosmopolitan:molasses', 500), [
-      '3x alexscavesup:licoroot_vine',
+      '3x alexscaves:licoroot_vine',
       Fluid.water(250),
     ])
     .id('createdelightcore:compacting/molasses_from_licoroot_vine');

@@ -165,7 +165,7 @@
       "experienceFactor": 20,
       "material": {
         "items": [
-          "blackknightarmor:end_dragon_ingot"
+          "createdelightcore:end_dragon_ingot"
         ],
         "count": 4
       },

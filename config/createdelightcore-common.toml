@@ -66,7 +66,7 @@
 [dropReport]
 	#是否禁用掉落物报告。报告会低频统计已加载维度中的掉落物，并在区块内数量超过阈值时通知在线玩家。
 	#Disable the dropped item report. The report periodically scans loaded levels and notifies online players when a chunk exceeds the threshold.
-	disableDropReport = false
+	disableDropReport = true
 	#掉落物报告的区块阈值。统计值超过此数量时报告该区块。
 	#Chunk threshold for the dropped item report. Chunks above this count are reported.
 	# Default: 100

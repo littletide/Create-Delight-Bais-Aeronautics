@@ -22,17 +22,37 @@ const RegistryAccessContainer = Java.loadClass(
 const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
 
 global.registryIdExists = function (registry, id) {
-  return registry.containsKey(ResourceLocation.parse(id));
+  try {
+    if (registry == null) return false;
+    // 不用脚本顶层 const 捕获的类：跨脚本阶段调用时闭包里的顶层绑定可能不可解析。
+    var rlClass = Java.loadClass('net.minecraft.resources.ResourceLocation');
+    var rl = rlClass.tryParse(String(id));
+    return rl != null && registry.containsKey(rl);
+  } catch (e) {
+    return false;
+  }
 };
 
 global.itemExists = function (id) {
-  return global.registryIdExists(BuiltInRegistries.ITEM, id);
+  try {
+    if (id == null) return false;
+    var rlClass2 = Java.loadClass('net.minecraft.resources.ResourceLocation');
+    var rl2 = rlClass2.tryParse(String(id));
+    return (
+      rl2 != null &&
+      Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM.containsKey(rl2)
+    );
+  } catch (e) {
+    return false;
+  }
 };
 
 global.itemIdFromStack = function (stack) {
   // KubeJS 7 里 String(ItemStack) 是 "1 minecraft:stone"（数量 + 空格 + id），
   // 旧正则只吃 "1x "，于是整串被送进 ResourceLocation.parse 直接抛异常。
-  return String(stack).replace(/^\d+x?\s+/, '').trim();
+  return String(stack)
+    .replace(/^\d+x?\s+/, '')
+    .trim();
 };
 
 global.itemStackExists = function (stack) {

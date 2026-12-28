@@ -13,22 +13,24 @@
  * @param {string} ribbon 缠绕卷轴的丝带颜色（十六进制）
  * @returns {Internal.ItemStack}
  */
+// Rhino 会把函数体内的 const 提升成函数级 var，custom_scroll 第二次调用就会报
+// "redeclaration of var ScrollData"；类加载必须放在函数外做顶层常量。
+// KubeJS 的 JavaWrapper 没有 Java.to，这里直接用 ArrayList 逐个 add 构造 Java List。
+const ScrollData = Java.loadClass('se.mickelus.tetra.blocks.scroll.ScrollData');
+const Optional = Java.loadClass('java.util.Optional');
+const ArrayList = Java.loadClass('java.util.ArrayList');
+const RL = Java.loadClass('net.minecraft.resources.ResourceLocation');
+const Integer = Java.loadClass('java.lang.Integer');
+
 function custom_scroll(glyphs, intricate, key, material, schematics, ribbon) {
   try {
-    const ScrollData = Java.loadClass('se.mickelus.tetra.blocks.scroll.ScrollData');
-    const Optional = Java.loadClass('java.util.Optional');
-    const Arrays = Java.loadClass('java.util.Arrays');
-    const RL = Java.loadClass('net.minecraft.resources.ResourceLocation');
-    const Integer = Java.loadClass('java.lang.Integer');
+    let glyphList = new ArrayList();
+    (glyphs || []).forEach((g) => glyphList.add(Integer.valueOf(g)));
+    let schList = new ArrayList();
+    (schematics || []).forEach((s) => schList.add(RL.parse(String(s))));
+    let emptyList = new ArrayList();
 
-    const glyphBoxed = (glyphs || []).map((g) => Integer.valueOf(g));
-    const schBoxed = (schematics || []).map((s) => RL.parse(String(s)));
-
-    const glyphList = Arrays.asList(Java.to(glyphBoxed, 'java.lang.Object[]'));
-    const schList = Arrays.asList(Java.to(schBoxed, 'java.lang.Object[]'));
-    const emptyList = Arrays.asList(Java.to([], 'java.lang.Object[]'));
-
-    const data = new ScrollData(
+    let data = new ScrollData(
       String(key),
       Optional.empty(),
       intricate === 1,

@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create(['ae2:crafting_unit'])
     .scene(
-      'createdelightcore:crafting_processing_unit',
+      'createdelight:crafting_processing_unit',
       'CPU的搭建',
-      'createdelightcore:ponder_crafting_processing_unit',
+      'createdelight:ponder_crafting_processing_unit',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.world.showSection([0, 0, 0, 8, 0, 8], Direction.DOWN);

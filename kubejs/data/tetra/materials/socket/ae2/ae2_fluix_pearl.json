@@ -26,5 +26,6 @@
     "items": [
       "ae2:fluix_pearl"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"ae2"}]
 }

@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "createdelightcore:netherite_coin"
-            ]
+            "items": "createdelightcore:netherite_coin"
           }
         ]
       },
@@ -22,7 +20,7 @@
     "frame": "task",
     "hidden": false,
     "icon": {
-      "item": "createdelightcore:netherite_coin"
+      "id": "createdelightcore:netherite_coin"
     },
     "show_toast": true,
     "title": {

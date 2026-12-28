@@ -6,9 +6,9 @@ Ponder.registry((event) => {
       'butchercraft:meat_hook_item',
     ])
     .scene(
-      'createdelightcore:butchery_room',
+      'createdelight:butchery_room',
       '屠宰室的搭建与使用',
-      'createdelightcore:ponder_butchery_room',
+      'createdelight:ponder_butchery_room',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

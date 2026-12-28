@@ -6,7 +6,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:teletor",
+          "entity": "alexscaves:teletor",
           "count": 12
         }
       ],
@@ -35,14 +35,14 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:teletor",
+          "entity": "alexscaves:teletor",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:telecore"
+            "id": "alexscaves:telecore"
           }
         }
       ],
@@ -52,7 +52,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:ferrouslime",
+          "entity": "alexscaves:ferrouslime",
           "count": 12
         }
       ],
@@ -86,7 +86,7 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:ferrouslime",
+          "entity": "alexscaves:ferrouslime",
           "rolls": 12
         },
         {
@@ -103,7 +103,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:galena_gauntlet"
+            "id": "alexscaves:galena_gauntlet"
           }
         }
       ],
@@ -113,11 +113,11 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:boundroid",
+          "entity": "alexscaves:boundroid",
           "count": 8
         },
         {
-          "entity": "alexscavesup:notor",
+          "entity": "alexscaves:notor",
           "count": 4
         }
       ],
@@ -146,26 +146,26 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:boundroid",
+          "entity": "alexscaves:boundroid",
           "rolls": 12
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:notor",
+          "entity": "alexscaves:notor",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:holocoder"
+            "id": "alexscaves:holocoder"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:quarry_smasher"
+            "id": "alexscaves:quarry_smasher"
           }
         }
       ],
@@ -175,7 +175,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:magnetron",
+          "entity": "alexscaves:magnetron",
           "count": 4
         }
       ],
@@ -206,14 +206,14 @@
           "type": "gateways:stack",
           "stack": {
             "count": 2,
-            "id": "alexscavesup:heart_of_iron"
+            "id": "alexscaves:heart_of_iron"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:quarry"
+            "id": "alexscaves:quarry"
           }
         },
         {
@@ -233,7 +233,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:magnetron",
+          "entity": "alexscaves:magnetron",
           "count": 1
         }
       ],
@@ -264,21 +264,21 @@
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:block_of_scarlet_neodymium"
+            "id": "alexscaves:block_of_scarlet_neodymium"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:block_of_azure_neodymium"
+            "id": "alexscaves:block_of_azure_neodymium"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:resistor_shield"
+            "id": "alexscaves:resistor_shield"
           }
         }
       ],

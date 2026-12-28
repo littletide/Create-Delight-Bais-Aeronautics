@@ -94,7 +94,7 @@ ServerEvents.recipes((e) => {
     ])
     .id('createdelightcore:mixing/mayonnaise_recipe');
   create
-    .mixing(Fluid.of('create_bic_bit:curdled_milk', 1000), [
+    .mixing(Fluid.of('brewinandchewin:flaxen_cheese', 1000), [
       Fluid.of('createdelightcore:vinegar', 250),
       Fluid.of('minecraft:milk', 1000),
       'createdelightcore:dry_yeast',
@@ -102,7 +102,7 @@ ServerEvents.recipes((e) => {
     .heated()
     .id('createdelightcore:mixing/curdled_milk');
   create
-    .compacting('vintagedelight:cheese_curds', Fluid.of('create_bic_bit:curdled_milk', 250))
+    .compacting('vintagedelight:cheese_curds', Fluid.of('brewinandchewin:flaxen_cheese', 250))
     .id('createdelightcore:compacting/cheese_curds');
   threshing(e, 'minecraft:sunflower', [
     '2x create_bic_bit:sunflower_seeds',
@@ -209,18 +209,18 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:filling/classic_corn_dog_from_ketchup_corn_dog');
 
   kubejs
-      .shapeless('create_bic_bit:wrapped_coated_churros', [
-        'create_bic_bit:coated_churros',
-        'minecraft:paper',
-      ])
-    .id('createdelightcore:crafting/wrapped_coated_churros');
-  cd_deploy('create_bic_bit:wrapped_coated_churros', [
+    .shapeless('create_bic_bit:wrapped_coated_churros', [
       'create_bic_bit:coated_churros',
       'minecraft:paper',
     ])
-    .id('createdelightcore:deploying/wrapped_coated_churros');
-  cd_deploy('create_deepfried:raw_donut', ['farmersdelight:wheat_dough', 'minecraft:stick'])
-    .id('createdelightcore:deploying/raw_donut');
+    .id('createdelightcore:crafting/wrapped_coated_churros');
+  cd_deploy('create_bic_bit:wrapped_coated_churros', [
+    'create_bic_bit:coated_churros',
+    'minecraft:paper',
+  ]).id('createdelightcore:deploying/wrapped_coated_churros');
+  cd_deploy('create_deepfried:raw_donut', ['farmersdelight:wheat_dough', 'minecraft:stick']).id(
+    'createdelightcore:deploying/raw_donut'
+  );
 });
 
 ServerEvents.tags('minecraft:item', (e) => {

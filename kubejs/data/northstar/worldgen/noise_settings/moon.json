@@ -284,13 +284,13 @@
         "if_true": {
           "type": "minecraft:biome",
           "biome_is": [
-            "alexscavesup:magnetic_caves"
+            "alexscaves:magnetic_caves"
           ]
         },
         "then_run": {
           "type": "minecraft:block",
           "result_state": {
-            "Name": "alexscavesup:galena"
+            "Name": "alexscaves:galena"
           }
         }
       },

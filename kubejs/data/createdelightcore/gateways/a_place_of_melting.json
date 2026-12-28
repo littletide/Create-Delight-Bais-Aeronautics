@@ -6,7 +6,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:brainiac",
+          "entity": "alexscaves:brainiac",
           "count": 12
         }
       ],
@@ -35,28 +35,28 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:brainiac",
+          "entity": "alexscaves:brainiac",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:slam"
+            "id": "alexscaves:slam"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:radon_bottle"
+            "id": "alexscaves:radon_bottle"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:waste_drum"
+            "id": "alexscaves:waste_drum"
           }
         }
       ],
@@ -66,11 +66,11 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:brainiac",
+          "entity": "alexscaves:brainiac",
           "count": 8
         },
         {
-          "entity": "alexscavesup:gammaroach",
+          "entity": "alexscaves:gammaroach",
           "count": 4
         }
       ],
@@ -99,26 +99,26 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:brainiac",
+          "entity": "alexscaves:brainiac",
           "rolls": 12
         },
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:gammaroach",
+          "entity": "alexscaves:gammaroach",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:polymer_plate"
+            "id": "alexscaves:polymer_plate"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:spelunkie"
+            "id": "alexscaves:spelunkie"
           }
         },
         {
@@ -138,7 +138,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:nucleeper",
+          "entity": "alexscaves:nucleeper",
           "count": 4
         }
       ],
@@ -167,28 +167,28 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:nucleeper",
+          "entity": "alexscaves:nucleeper",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:nuclear_bomb"
+            "id": "alexscaves:nuclear_bomb"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:raygun"
+            "id": "alexscaves:raygun"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:music_disc_fusion"
+            "id": "alexscaves:music_disc_fusion"
           }
         }
       ],
@@ -198,7 +198,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:tremorzilla",
+          "entity": "alexscaves:tremorzilla",
           "count": 1
         }
       ],
@@ -227,21 +227,21 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:tremorzilla",
+          "entity": "alexscaves:tremorzilla",
           "rolls": 6
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:block_of_uranium"
+            "id": "alexscaves:block_of_uranium"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:tremorzilla_egg"
+            "id": "alexscaves:tremorzilla_egg"
           }
         }
       ],

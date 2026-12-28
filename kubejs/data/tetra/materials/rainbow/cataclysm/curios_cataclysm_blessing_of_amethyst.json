@@ -22,5 +22,6 @@
     "items": [
       "cataclysm:blessed_amethyst_crab_meat"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"cataclysm"}]
 }

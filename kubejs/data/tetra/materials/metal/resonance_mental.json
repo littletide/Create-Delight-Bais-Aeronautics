@@ -23,7 +23,7 @@
         "metal"
     ],
     "material": {
-        "items": [ "alexscavesup:scarlet_neodymium_ingot" ]
+        "items": [ "alexscaves:scarlet_neodymium_ingot" ]
     },
     "requiredTools": {
         "hammer_dig": 8

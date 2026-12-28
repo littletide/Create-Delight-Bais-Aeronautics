@@ -42,15 +42,13 @@ ServerEvents.recipes((e) => {
     'dungeonsdelight:monster_cooking/misc/monster_muffin',
   ]);
   cd_deploy('createdelightcore:unbaked_cranberry_muffin', [
-      'bakeries:paper_cup_cake_paste',
-      'fruitsdelight:cranberry',
-    ])
-    .id('createdelightcore:unbaked_cranberry_muffin');
+    'bakeries:paper_cup_cake_paste',
+    'fruitsdelight:cranberry',
+  ]).id('createdelightcore:unbaked_cranberry_muffin');
   cd_deploy('createdelightcore:unbaked_blueberry_muffin', [
-      'bakeries:paper_cup_cake_paste',
-      'fruitsdelight:blueberry',
-    ])
-    .id('createdelightcore:unbaked_blueberry_muffin');
+    'bakeries:paper_cup_cake_paste',
+    'fruitsdelight:blueberry',
+  ]).id('createdelightcore:unbaked_blueberry_muffin');
   e.recipes.create
     .filling('createdelightcore:unbaked_red_velvet_cupcake', [
       Fluid.of('createdelightcore:red_velvet_cake_batter', 250),
@@ -79,7 +77,7 @@ ServerEvents.recipes((e) => {
         'createdelightcore:unbaked_mixed_berry_muffin',
         'bakeries:paper_cup_cake_paste',
         [
-          cd_step_deploying(iner, iner, Ingredient.of('#alexscavesup:sweet_berries')),
+          cd_step_deploying(iner, iner, Ingredient.of('#alexscaves:sweet_berries')),
           cd_step_deploying(iner, iner, 'minecraft:glow_berries'),
         ]
       )

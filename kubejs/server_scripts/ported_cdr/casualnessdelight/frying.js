@@ -87,7 +87,7 @@ ServerEvents.recipes((e) => {
   deep_frying('create_deepfried:yuca_fries', 'createcafe:cassava_root', 100);
   deep_frying('create_deepfried:apfelkuchle', 'someassemblyrequired:apple_slices', 100);
   deep_frying('create_deepfried:tempura', 'create_deepfried:raw_tempura', 100);
-  deep_frying('cosmopolitan:fiddlehead_tempura', 'alexscavesup:fiddlehead', 100);
+  deep_frying('cosmopolitan:fiddlehead_tempura', 'alexscaves:fiddlehead', 100);
   deep_frying('create_deepfried:berliner', 'create_bic_bit:sweet_dough', 100);
   deep_frying('create_deepfried:deepfried_chocolate_bar', 'create:bar_of_chocolate', 100);
   deep_frying('create_deepfried:calamari', 'createdelightcore:unfried_calamari', 100);

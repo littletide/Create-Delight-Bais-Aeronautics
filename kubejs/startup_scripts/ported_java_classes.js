@@ -10,9 +10,9 @@ function tryLoad(className) {
   }
 }
 
-global.CDServerJavaClasses = {
+global.CDServerJavaClasses = Object.assign(global.CDServerJavaClasses || {}, {
   $AABB: tryLoad('net.minecraft.world.phys.AABB'),
-  $ACEntityRegistry: tryLoad('com.github.alexmodguy.alexscaves.server.entity.ACEntityRegistry'),
+  $ACEntityRegistry: tryLoad('com.alexscaves.server.entity.ACEntityRegistry'),
   $AdventureConfig: tryLoad('dev.shadowsoffire.apotheosis.adventure.AdventureConfig'),
   $ArrayList: tryLoad('java.util.ArrayList'),
   $AtlasPlanet: tryLoad('com.lightning.northstar.item.atlas.SpaceAtlasContent$Planet'),
@@ -57,7 +57,9 @@ global.CDServerJavaClasses = {
   $ForgeEnergyRecipeCapability: tryLoad(
     'com.lowdragmc.mbd2.common.capability.recipe.ForgeEnergyRecipeCapability'
   ),
-  $ForgeRegistries: tryLoad('net.neoforged.neoforge.registries.ForgeRegistries'),
+  $ForgeRegistries: tryLoad('net.minecraft.core.registries.BuiltInRegistries'),
+  $FlowingFluid: tryLoad('net.minecraft.world.level.material.FlowingFluid'),
+  $AlcoholDrinks: tryLoad('io.github.jasonsimpart.compat.alcohol.AlcoholDrinks'),
   $GrowthDetectorItem: tryLoad('com.teamtea.eclipticseasons.common.item.GrowthDetectorItem'),
   $HeightmapTypes: tryLoad('net.minecraft.world.level.levelgen.Heightmap$Types'),
   $HumidityControlProvider: tryLoad(
@@ -161,4 +163,4 @@ global.CDServerJavaClasses = {
   ResourceLocation: tryLoad('net.minecraft.resources.ResourceLocation'),
   ServerPlayer: tryLoad('net.minecraft.server.level.ServerPlayer'),
   UUID: tryLoad('java.util.UUID'),
-};
+});

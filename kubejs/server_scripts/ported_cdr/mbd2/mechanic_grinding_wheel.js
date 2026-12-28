@@ -15,10 +15,9 @@ MBDMachineEvents.onTick('createdelightcore:mechanic_grinding_wheel', (e) => {
     let quality = global.CDServerJavaClasses.$QualityUtils.getQuality(item);
     let ret = ItemTransferHelper.insertItemStacked(output, item, true);
     // console.log(ret)
-    if (ret.is('air')) {
+    if (String(ret.id) == 'minecraft:air') {
       if (quality.level() > 0) {
-        item.nbt.remove(global.CDServerJavaClasses.$QualityUtils.QUALITY_TAG);
-        if (item.nbt.empty) item.removeTag();
+        global.cdStripQuality(item);
       }
       ItemTransferHelper.insertItemStacked(output, item, false);
       input.extractItem(index, item.count, false, false);

@@ -20,7 +20,8 @@
   },
   "material": {
     "items": [
-      "alexsmobsup:bear_fur"
+      "alexsmobs:bear_fur"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"alexsmobs"}]
 }

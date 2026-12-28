@@ -100,7 +100,7 @@
 	"Framed Glass" = true
 	"Glass Item Frame" = true
 	"Gold Bars" = true
-	Grate = false
+	Grate = true
 	Hedges = true
 	"Hollow Logs" = true
 	"Industrial Palette" = true

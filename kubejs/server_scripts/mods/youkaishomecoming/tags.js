@@ -16,6 +16,18 @@ if (global.hasMod('youkaishomecoming')) {
         'youkaishomecoming:green_coffee_bean',
         'abnormals_delight:perch_slice',
         'abnormals_delight:pike_slice',
+        'youkaishomecoming:red_grape',
+        'youkaishomecoming:black_grape',
+        'youkaishomecoming:white_grape',
+        'youkaishomecoming:red_grape_seeds',
+        'youkaishomecoming:black_grape_seeds',
+        'youkaishomecoming:white_grape_seeds',
+        'youkaishomecoming:red_grape_crate',
+        'youkaishomecoming:black_grape_crate',
+        'youkaishomecoming:white_grape_crate',
+        'youkaishomecoming:wild_red_grape',
+        'youkaishomecoming:wild_black_grape',
+        'youkaishomecoming:wild_white_grape',
       ])
     );
 
@@ -79,15 +91,28 @@ if (global.hasMod('youkaishomecoming')) {
       'youkaishomecoming:raw_tuna',
       'youkaishomecoming:raw_tuna_slice',
       'youkaishomecoming:otoro',
-      'alexsmobsup:raw_catfish',
+      'alexsmobs:raw_catfish',
       'alexsdelight:raw_catfish_slice',
-      'alexsmobsup:flying_fish',
-      'alexscavesup:tripodfish',
-      'alexscavesup:lanternfish',
+      'alexsmobs:flying_fish',
+      'alexscaves:tripodfish',
+      'alexscaves:lanternfish',
     ]);
   });
 
   ServerEvents.tags('block', (event) => {
-    event.removeAllTagsFrom(['youkaishomecoming:coffea'].filter((id) => global.blockExists(id)));
+    event.removeAllTagsFrom(
+      [
+        'youkaishomecoming:coffea',
+        'youkaishomecoming:red_grape',
+        'youkaishomecoming:black_grape',
+        'youkaishomecoming:white_grape',
+        'youkaishomecoming:red_grape_crate',
+        'youkaishomecoming:black_grape_crate',
+        'youkaishomecoming:white_grape_crate',
+        'youkaishomecoming:wild_red_grape',
+        'youkaishomecoming:wild_black_grape',
+        'youkaishomecoming:wild_white_grape',
+      ].filter((id) => global.blockExists(id))
+    );
   });
 }

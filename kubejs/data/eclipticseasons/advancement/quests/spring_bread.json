@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:bread"
-            ]
+            "items": "minecraft:bread"
           }
         ]
       },
@@ -21,19 +19,20 @@
     }
   },
   "display": {
-    "announce_to_chat": true,
     "description": {
       "translate": "advancement.eclipticseasons.spring_bread.desc"
     },
-    "frame": "task",
-    "hidden": false,
     "icon": {
-      "item": "minecraft:bread"
+      "count": 1,
+      "id": "minecraft:bread"
     },
     "show_toast": false,
     "title": {
       "translate": "advancement.eclipticseasons.spring_bread"
-    }
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
   },
   "requirements": [
     [
@@ -43,10 +42,10 @@
       "core_require"
     ]
   ],
+  "sends_telemetry_event": true,
   "rewards": {
     "loot": [
       "eclipticseasons:gifts/spring_greenhouse_essence"
     ]
-  },
-  "sends_telemetry_event": true
+  }
 }

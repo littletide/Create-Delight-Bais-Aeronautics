@@ -15,23 +15,23 @@ ServerEvents.recipes((event) => {
       'cavesdelight:nutrient_bar',
       'bakeries:flour',
       'createdelightcore:soya_milk',
-      'alexscavesup:sulfur_dust',
+      'alexscaves:sulfur_dust',
     ],
     () => {
       e.recipes.create.compacting('cavesdelight:nutrient_bar', [
         'bakeries:flour',
         Fluid.of('createdelightcore:soya_milk', 50),
-        'alexscavesup:sulfur_dust',
+        'alexscaves:sulfur_dust',
       ]);
     }
   );
   run(
-    ['createdelightcore:fiddlehead_tea', 'farmersrespite:green_tea', 'alexscavesup:fiddlehead'],
+    ['createdelightcore:fiddlehead_tea', 'farmersrespite:green_tea', 'alexscaves:fiddlehead'],
     () => {
       e.recipes.create
         .mixing(Fluid.of('createdelightcore:fiddlehead_tea', 500), [
           Fluid.of('farmersrespite:green_tea', 500),
-          'alexscavesup:fiddlehead',
+          'alexscaves:fiddlehead',
         ])
         .id('createdelightcore:mixing/fiddlehead_tea');
     }
@@ -66,11 +66,11 @@ ServerEvents.recipes((event) => {
       ])
       .id('createdelightcore:filling/copper_ingot_from_copper_cup');
   });
-  run(['createdelightcore:green_soylent', 'create:cardboard', 'alexscavesup:green_soylent'], () => {
+  run(['createdelightcore:green_soylent', 'create:cardboard', 'alexscaves:green_soylent'], () => {
     e.recipes.create
       .emptying(
         [Fluid.of('createdelightcore:green_soylent', 500), 'create:cardboard'],
-        'alexscavesup:green_soylent'
+        'alexscaves:green_soylent'
       )
       .id('createdelightcore:emptying/green_soylent');
   });
@@ -90,12 +90,12 @@ ServerEvents.recipes((event) => {
     }
   );
   run(
-    ['createdelightcore:radpop_fluid', 'createdelightcore:green_soylent', 'alexscavesup:acid'],
+    ['createdelightcore:radpop_fluid', 'createdelightcore:green_soylent', 'alexscaves:acid'],
     () => {
       e.recipes.create
         .mixing(Fluid.of('createdelightcore:radpop_fluid', 500), [
           Fluid.of('createdelightcore:green_soylent', 250),
-          Fluid.of('alexscavesup:acid', 250),
+          Fluid.of('alexscaves:acid', 250),
           '2x minecraft:sugar',
         ])
         .id('createdelightcore:mixing/radpop_fluid');

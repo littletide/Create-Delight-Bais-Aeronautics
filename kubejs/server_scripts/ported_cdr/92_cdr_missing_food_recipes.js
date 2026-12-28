@@ -88,7 +88,7 @@ ServerEvents.recipes((event) => {
     ['fruitsdelight:lemon_tart', ['bakeries:egg_tart', 'fruitsdelight:lemon_slice']],
     ['fruitsdelight:fig_tart', ['bakeries:egg_tart', 'fruitsdelight:fig']],
     ['create_deepfried:raw_donut', ['farmersdelight:wheat_dough', 'minecraft:stick']],
-    ['seasonals:sweet_berry_cake', ['neapolitan:chocolate_cake', '#alexscavesup:sweet_berries']],
+    ['seasonals:sweet_berry_cake', ['neapolitan:chocolate_cake', '#alexscaves:sweet_berries']],
     ['youkaishomecoming:roe_california_roll', ['youkaishomecoming:california_roll', '#c:roe']],
   ];
   deploys.forEach((d) => {
@@ -113,7 +113,7 @@ ServerEvents.recipes((event) => {
         'minecraft:bowl',
         'youkaishomecoming:ice_cube',
         '#c:milk',
-        '#c:fruits/strawberry',
+        '#c:foods/strawberry',
         'collectorsreap:pink_dragon_fruit',
       ],
     ],
@@ -133,7 +133,7 @@ ServerEvents.recipes((event) => {
         'youkaishomecoming:ice_cube',
         '#c:milk',
         '#c:fruits/banana',
-        '#c:fruits/strawberry',
+        '#c:foods/strawberry',
       ],
     ],
   ];

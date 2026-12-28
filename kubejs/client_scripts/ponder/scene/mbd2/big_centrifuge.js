@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create(['createdelightcore:big_centrifuge', 'createdelightcore:centrifuge_rotor'])
     .scene(
-      'createdelightcore:big_centrifuge',
+      'createdelight:big_centrifuge',
       '大型离心机',
-      'createdelightcore:ponder_big_centrifuge',
+      'createdelight:ponder_big_centrifuge',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
@@ -208,9 +208,9 @@ Ponder.registry((event) => {
       }
     )
     .scene(
-      'createdelightcore:using_big_centrifuge',
+      'createdelight:using_big_centrifuge',
       '大型离心机的使用',
-      'createdelightcore:ponder_big_centrifuge_use',
+      'createdelight:ponder_big_centrifuge_use',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

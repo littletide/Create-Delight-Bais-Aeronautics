@@ -34,9 +34,9 @@ Ponder.registry((event) => {
       'createdelightcore:dragon_steel_fan',
     ])
     .scene(
-      'createdelightcore:hydropower_station',
+      'createdelight:hydropower_station',
       '大坝！水利工程的巅峰之作！',
-      'createdelightcore:ponder_hydropower_station',
+      'createdelight:ponder_hydropower_station',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

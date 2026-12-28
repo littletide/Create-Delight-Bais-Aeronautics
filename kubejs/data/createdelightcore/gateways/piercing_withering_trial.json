@@ -6,11 +6,11 @@
     {
       "entities": [
         {
-          "entity": "alexsmobsup:enderiophage",
+          "entity": "alexsmobs:enderiophage",
           "count": 4
         },
         {
-          "entity": "alexsmobsup:soul_vulture",
+          "entity": "alexsmobs:soul_vulture",
           "count": 2
         },
         {
@@ -64,7 +64,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexsmobsup:soul_heart"
+            "id": "alexsmobs:soul_heart"
           }
         },
         {
@@ -81,11 +81,11 @@
     {
       "entities": [
         {
-          "entity": "alexsmobsup:enderiophage",
+          "entity": "alexsmobs:enderiophage",
           "count": 4
         },
         {
-          "entity": "alexsmobsup:soul_vulture",
+          "entity": "alexsmobs:soul_vulture",
           "count": 2
         },
         {
@@ -151,11 +151,11 @@
     {
       "entities": [
         {
-          "entity": "alexsmobsup:enderiophage",
+          "entity": "alexsmobs:enderiophage",
           "count": 4
         },
         {
-          "entity": "alexsmobsup:soul_vulture",
+          "entity": "alexsmobs:soul_vulture",
           "count": 2
         },
         {
@@ -211,7 +211,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:immortal_embryo"
+            "id": "alexscaves:immortal_embryo"
           }
         }
       ],
@@ -221,11 +221,11 @@
     {
       "entities": [
         {
-          "entity": "alexsmobsup:enderiophage",
+          "entity": "alexsmobs:enderiophage",
           "count": 2
         },
         {
-          "entity": "alexsmobsup:soul_vulture",
+          "entity": "alexsmobs:soul_vulture",
           "count": 2
         },
         {
@@ -233,7 +233,7 @@
           "count": 18
         },
         {
-          "entity": "alexsmobsup:warped_mosco",
+          "entity": "alexsmobs:warped_mosco",
           "count": 2
         },
         {
@@ -283,7 +283,7 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:pure_darkness"
+            "id": "alexscaves:pure_darkness"
           }
         }
       ],

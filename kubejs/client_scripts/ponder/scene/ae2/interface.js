@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create(['ae2:interface', 'ae2:cable_interface'])
     .scene(
-      'createdelightcore:interface',
+      'createdelight:interface',
       'ME接口的使用',
-      'createdelightcore:ponder_ae_interface',
+      'createdelight:ponder_ae_interface',
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
         scene.showBasePlate();

@@ -67,6 +67,58 @@ if (global.hasMod('createcafe')) {
   });
 
   ServerEvents.tags('fluid', (event) => {
+    // 奶茶的源流体参与 QFF 品质传递（CDR a0104c6e）
+    event.add('quality_food_fluids:quality_fluids', [
+      'createcafe:aloe_tea',
+      'createcafe:apple_tea',
+      'createcafe:apricot_tea',
+      'createcafe:avocado_tea',
+      'createcafe:banana_tea',
+      'createcafe:barberry_tea',
+      'createcafe:blackberry_tea',
+      'createcafe:blood_tea',
+      'createcafe:blueberry_tea',
+      'createcafe:cherry_tea',
+      'createcafe:citron_tea',
+      'createcafe:coconut_tea',
+      'createcafe:dragonfruit_tea',
+      'createcafe:durian_tea',
+      'createcafe:fig_tea',
+      'createcafe:gooseberry_tea',
+      'createcafe:grape_tea',
+      'createcafe:grapefruit_tea',
+      'createcafe:guava_tea',
+      'createcafe:jackfruit_tea',
+      'createcafe:kiwi_tea',
+      'createcafe:lavender_tea',
+      'createcafe:lemon_tea',
+      'createcafe:lime_tea',
+      'createcafe:lychee_tea',
+      'createcafe:mana_tea',
+      'createcafe:mandarin_tea',
+      'createcafe:mango_tea',
+      'createcafe:orange_tea',
+      'createcafe:oreo_tea',
+      'createcafe:papaya_tea',
+      'createcafe:passionfruit_tea',
+      'createcafe:peach_tea',
+      'createcafe:persimmon_tea',
+      'createcafe:pineapple_tea',
+      'createcafe:plum_tea',
+      'createcafe:pomegranate_tea',
+      'createcafe:pomelo_tea',
+      'createcafe:pumpkin_tea',
+      'createcafe:raspberry_tea',
+      'createcafe:redlove_tea',
+      'createcafe:starfruit_tea',
+      'createcafe:strawberry_tea',
+      'createcafe:sweetberry_tea',
+      'createcafe:tamarind_tea',
+      'createcafe:vanilla_tea',
+      'createcafe:watermelon_tea',
+      'createcafe:yucca_tea',
+    ]);
+
     event.add(
       'c:syrup',
       [
@@ -90,12 +142,9 @@ if (global.hasMod('createcafe')) {
 
 // 2026-12-12 从影子脚本 mods/Create Cafe/_cdr_delta.js 合并过来的独有条目（其标签段已停用）
 ServerEvents.tags('block', (event) => {
-  event.add('minecraft:crops', [
-  ]);
-  event.add('c:syrup_block', [
-  ]);
+  event.add('minecraft:crops', []);
+  event.add('c:syrup_block', []);
 });
 ServerEvents.tags('fluid', (event) => {
-  event.add('c:syrup', [
-  ]);
+  event.add('c:syrup', []);
 });

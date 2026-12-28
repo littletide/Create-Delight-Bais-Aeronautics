@@ -22,5 +22,6 @@
     "items": [
       "quark:crab_shell"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"quark"}]
 }

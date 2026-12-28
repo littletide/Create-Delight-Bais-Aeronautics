@@ -27,6 +27,7 @@
     "textures": [ "worm_eye" ],
     "experienceCost": 30,
     "material": {
-        "items": [ "alexsmobsup:void_worm_eye" ]
-    }
+        "items": [ "alexsmobs:void_worm_eye" ]
+    },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"alexsmobs"}]
 }

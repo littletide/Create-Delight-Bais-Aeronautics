@@ -8,4 +8,4 @@
 	photosensitiveMode = false
 	#Tunnel vision and a racing heartbeat while the hull is under too much pressure,
 	#growing until the implosion.
-	pressureEffects = true
+	pressureEffects = false

@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:overworld",
+  "type": "createdelightcore:custom_overworld",
   "generator": {
     "type": "minecraft:flat",
     "settings": {

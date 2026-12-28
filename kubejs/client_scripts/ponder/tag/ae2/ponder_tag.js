@@ -1,6 +1,6 @@
 Ponder.tags((event) => {
   event.createTag(
-    'createdelightcore:ae2',
+    'createdelight:ae2',
     'ae2:controller',
     '应用能源2',
     '集存储，物流，自动化一身的强大mod',
@@ -29,7 +29,7 @@ Ponder.tags((event) => {
 
 Ponder.tags((event) => {
   event.createTag(
-    'createdelightcore:ae2_machine_cost_channel',
+    'createdelight:ae2_machine_cost_channel',
     'ae2:drive',
     '消耗频道的物件',
     '它们处于网络中时会消耗一个频道',
@@ -56,7 +56,7 @@ Ponder.tags((event) => {
 
 Ponder.tags((event) => {
   event.createTag(
-    'createdelightcore:ae2_machine_non_cost_channel',
+    'createdelight:ae2_machine_non_cost_channel',
     'ae2:inscriber',
     '不消耗频道的物件',
     '它们处于频道中不会消耗频道',

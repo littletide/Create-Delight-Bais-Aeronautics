@@ -26,13 +26,9 @@ function cdPlayerDifficultyAttachment() {
 
 Difficulty.SYNC_PACKET = 'createdelight_difficulty_sync';
 
-/** 把当前难度推给客户端 HUD。 */
-Difficulty.syncToClient = function (player, value) {
-  if (player == null) return;
-  try {
-    player.sendData(Difficulty.SYNC_PACKET, { value: Number(value) });
-  } catch (e) {}
-};
+/** 难度 HUD 与同步已迁入 CDC（SyncDifficultyPayload），这里保留空实现避免旧调用报错。 */
+Difficulty.syncToClient = function (player, value) {};
+// CDC 在玩家登录、复活、难度变更和每 40 tick 同步难度到客户端 HUD。
 
 /**
  *
@@ -46,7 +42,9 @@ Difficulty.getPlayerRawValue = function (player) {
       var cdData = cdAtt.get(player);
       if (cdData != null) return cdData.getDifficultyLevel();
     }
-  } catch (e) {}
+  } catch (e) {
+    console.warn('[CDPort] 读取难度 attachment 失败: ' + e);
+  }
   // 老版本（1.20 capability）兜底，CDPR 里通常走不到
   try {
     return global.CDServerJavaClasses.$CrossPlatformStuff.INSTANCE.getPlayerDifficultyData(
@@ -118,18 +116,6 @@ Difficulty.getPlayerCurrentProcessValue = function (player, process) {
     );
   else return this.tierThreshold[tier - 1];
 };
-
-PlayerEvents.loggedIn((e) => {
-  Difficulty.cache = Difficulty.getPlayerRawValue(e.player);
-  Difficulty.syncToClient(e.player, Difficulty.cache);
-});
-
-// 难度会随游戏进程/死亡/任务变化，定时把服务器权威值同步给客户端 HUD
-PlayerEvents.tick((e) => {
-  if (e.player.age % 40 != 0) return;
-  Difficulty.cache = Difficulty.getPlayerRawValue(e.player);
-  Difficulty.syncToClient(e.player, Difficulty.cache);
-});
 
 Difficulty.tierThreshold = [0, 100, 200, 300, 450, 600];
 

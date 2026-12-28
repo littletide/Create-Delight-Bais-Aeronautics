@@ -17,7 +17,7 @@ ServerEvents.recipes((e) => {
 
   create
     .compacting(
-      'alexscavesup:block_of_chocolate',
+      'alexscaves:block_of_chocolate',
       Fluid.of('create_confectionery:black_chocolate', 100)
     )
     .heatRequirement('cooled')

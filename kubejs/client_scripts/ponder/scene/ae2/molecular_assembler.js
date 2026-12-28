@@ -1,8 +1,8 @@
 Ponder.registry((event) => {
   event.create(['ae2:molecular_assembler']).scene(
-    'createdelightcore:molecular_assembler',
+    'createdelight:molecular_assembler',
     '分子装配室的使用',
-    'createdelightcore:ponder_molecular_assembler',
+    'createdelight:ponder_molecular_assembler',
 
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

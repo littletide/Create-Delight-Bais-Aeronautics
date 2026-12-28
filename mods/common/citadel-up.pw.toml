@@ -1,15 +1,15 @@
 name = "Citadel Up"
-filename = "citadelup-0.1.9.jar"
+filename = "citadel-up-0.2.2.jar"
 side = "both"
 
 pin = true
 
 [download]
 hash-format = "sha1"
-hash = "e4e5d33418c85272c9a42236de3dd0b264e763cb"
+hash = "8fa9a0d0627d57d12886b75f76e42b7fd92b865a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8607397
+file-id = 10419033
 project-id = 1539190

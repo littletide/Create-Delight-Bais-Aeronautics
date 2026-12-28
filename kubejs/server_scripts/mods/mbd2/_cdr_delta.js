@@ -202,9 +202,9 @@ ServerEvents.recipes((event) => {
       'createdelightcore:big_centrifuge',
       'createdelightcore:steel_casing',
       'createdelightcore:magnetic_mechanism',
-      'alexscavesup:azure_neodymium_ingot',
-      'alexscavesup:scarlet_neodymium_ingot',
-      'alexscavesup:heart_of_iron',
+      'alexscaves:azure_neodymium_ingot',
+      'alexscaves:scarlet_neodymium_ingot',
+      'alexscaves:heart_of_iron',
       'northstar:circuit',
     ],
     () => {
@@ -215,9 +215,9 @@ ServerEvents.recipes((event) => {
           {
             A: 'createdelightcore:steel_casing',
             B: 'createdelightcore:magnetic_mechanism',
-            C: 'alexscavesup:azure_neodymium_ingot',
-            D: 'alexscavesup:scarlet_neodymium_ingot',
-            E: 'alexscavesup:heart_of_iron',
+            C: 'alexscaves:azure_neodymium_ingot',
+            D: 'alexscaves:scarlet_neodymium_ingot',
+            E: 'alexscaves:heart_of_iron',
             F: 'northstar:circuit',
           }
         )
@@ -248,8 +248,8 @@ ServerEvents.recipes((event) => {
     [
       'createdelightcore:fission_fuel_assembly',
       'create_new_age:reactor_casing',
-      'alexscavesup:uranium_rod',
-      'alexscavesup:fissile_core',
+      'alexscaves:uranium_rod',
+      'alexscaves:fissile_core',
     ],
     () => {
       e.recipes.create
@@ -258,8 +258,8 @@ ServerEvents.recipes((event) => {
           ['AAAAA', 'ABCBA', 'ABCBA', 'AAAAA'],
           {
             A: 'create_new_age:reactor_casing',
-            B: 'alexscavesup:uranium_rod',
-            C: 'alexscavesup:fissile_core',
+            B: 'alexscaves:uranium_rod',
+            C: 'alexscaves:fissile_core',
           }
         )
         .id('createdelightcore:mechanical_crafting/fission_fuel_assembly');
@@ -270,7 +270,7 @@ ServerEvents.recipes((event) => {
       'createdelightcore:fission_reactor',
       'create_new_age:reactor_casing',
       'northstar:circuit',
-      'alexscavesup:fissile_core',
+      'alexscaves:fissile_core',
       'northstar:advanced_circuit',
       'vintageimprovements:redstone_module',
     ],
@@ -282,7 +282,7 @@ ServerEvents.recipes((event) => {
           {
             A: 'create_new_age:reactor_casing',
             B: 'northstar:circuit',
-            C: 'alexscavesup:fissile_core',
+            C: 'alexscaves:fissile_core',
             D: 'northstar:advanced_circuit',
             E: 'vintageimprovements:redstone_module',
           }

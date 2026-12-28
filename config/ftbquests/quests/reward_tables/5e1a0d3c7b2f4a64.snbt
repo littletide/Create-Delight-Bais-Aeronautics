@@ -4,53 +4,86 @@
 	order_index: 35
 	rewards: [
 		{
-			id: "8B5E6C47060D68E8"
-			item: { count: 2, id: "create:andesite_alloy" }
+			count: 2
+			id: "0B5E6C47060D68E8"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
 			weight: 10.0f
 		}
 		{
 			id: "742E5D92AF667581"
-			item: { count: 1, id: "create:brass_ingot" }
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
 			weight: 8.0f
 		}
 		{
-			id: "C189CD0276C7267F"
-			item: { count: 1, id: "create:brass_sheet" }
+			id: "4189CD0276C7267F"
+			item: {
+				count: 1
+				id: "create:brass_sheet"
+			}
 			weight: 6.0f
 		}
 		{
-			id: "894E954C6EA2FA95"
-			item: { count: 1, id: "create:golden_sheet" }
+			id: "094E954C6EA2FA95"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
 			weight: 6.0f
 		}
 		{
-			id: "9935C6181F63BAB3"
-			item: { count: 1, id: "create:iron_sheet" }
+			id: "1935C6181F63BAB3"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
 			weight: 8.0f
 		}
 		{
-			id: "D6250F9B7F7F7374"
-			item: { count: 1, id: "create:electron_tube" }
+			id: "56250F9B7F7F7374"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
 			weight: 5.0f
 		}
 		{
-			id: "CF9128A9AF4E2318"
-			item: { count: 2, id: "create:shaft" }
+			count: 2
+			id: "4F9128A9AF4E2318"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
 			weight: 10.0f
 		}
 		{
 			id: "2B12B86A76FABBBC"
-			item: { count: 1, id: "create:cogwheel" }
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
 			weight: 8.0f
 		}
 		{
-			id: "F967DDFFF8D06080"
-			item: { count: 1, id: "create_connected:empty_fan_catalyst" }
+			id: "7967DDFFF8D06080"
+			item: {
+				count: 1
+				id: "create_connected:empty_fan_catalyst"
+			}
 			weight: 4.0f
 		}
 		{
+			count: 4
 			id: "36816EA4CEB6FD72"
-			item: { count: 4, id: "minecraft:redstone" }
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
 			weight: 8.0f
 		}
 	]

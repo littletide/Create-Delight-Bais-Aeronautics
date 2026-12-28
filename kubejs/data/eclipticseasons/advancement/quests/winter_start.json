@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "eclipticseasons:broom"
-            ]
+            "items": "eclipticseasons:broom"
           }
         ]
       },
@@ -15,20 +13,20 @@
     }
   },
   "display": {
-    "announce_to_chat": true,
     "description": {
       "translate": "advancement.eclipticseasons.winter_start.desc"
     },
-    "frame": "task",
-    "hidden": false,
     "icon": {
-      "item": "eclipticseasons:broom",
-      "nbt": "{Damage:0}"
+      "count": 1,
+      "id": "eclipticseasons:broom"
     },
     "show_toast": false,
     "title": {
       "translate": "advancement.eclipticseasons.winter_start"
-    }
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
   },
   "requirements": [
     [

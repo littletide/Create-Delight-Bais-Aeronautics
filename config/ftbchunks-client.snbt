@@ -138,63 +138,73 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:cat": true
-			"alexsmobsup:bison": true
-			"alexsmobsup:tasmanian_devil": true
-			"minecraft:glow_squid": true
-			"alexsmobsup:kangaroo": true
-			"minecraft:drowned": true
-			"minecraft:chicken": true
-			"iceandfire:lightning_dragon": true
-			"minecraft:salmon": false
-			"minecraft:villager": true
-			"minecraft:bat": true
-			"minecraft:bee": true
-			"alexsmobsup:blue_jay": true
-			"minecraft:witch": true
-			"minecraft:cow": true
-			"minecraft:zombie": true
-			"alexsmobsup:gazelle": true
-			"iceandfire:ice_dragon": true
-			"minecraft:spider": true
-			"youkaishomecoming:rumia": true
-			"crabbersdelight:crab": true
-			"alexsmobsup:lobster": true
-			"minecraft:wolf": true
-			"youkaishomecoming:deer": true
-			"alexsmobsup:seagull": true
-			"alexsmobsup:crow": true
-			"irons_spellbooks:necromancer": true
-			"alexsmobsup:rhinoceros": true
-			"minecraft:skeleton": true
-			"youkaishomecoming:boar": true
-			"alexsmobsup:raccoon": true
-			"minecraft:trader_llama": true
-			"minecraft:squid": true
-			"minecraft:sheep": true
-			"minecraft:creeper": true
-			"minecraft:horse": true
-			"minecraft:parrot": true
 			"minecraft:pillager": true
-			"youkaishomecoming:lamprey": true
+			"youkaishomecoming:deer": true
+			"minecraft:parrot": true
 			"minecraft:axolotl": true
-			"minecraft:donkey": true
-			"minecraft:pig": true
-			"minecraft:enderman": true
-			"minecraft:cod": false
-			"create_bic_bit:herring": true
-			"minecraft:llama": true
-			"minecraft:iron_golem": true
-			"alexsmobsup:emu": true
-			"creeperoverhaul:dripstone_creeper": true
-			"alexsmobsup:grizzly_bear": true
-			"touhou_little_maid:fairy": true
-			"minecraft:zombie_villager": true
-			"alexsmobsup:cockroach": true
+			"iceandfire:ice_dragon": true
+			"collectorsreap:chieftain_crab": true
+			"alexsmobs:kangaroo": true
+			"minecraft:salmon": false
 			"minecraft:cave_spider": true
+			"minecraft:glow_squid": true
+			"minecraft:horse": true
+			"minecraft:enderman": true
+			"alexsmobs:lobster": true
+			"alexsmobs:emu": true
+			"minecraft:squid": true
+			"alexsmobs:tasmanian_devil": true
+			"alexsmobs:grizzly_bear": true
+			"youkaishomecoming:boar": true
+			"minecraft:villager": true
+			"creeperoverhaul:dripstone_creeper": true
+			"quark:shiba": true
+			"create_bic_bit:herring": true
+			"minecraft:bee": true
+			"youkaishomecoming:rumia": true
+			"minecraft:pig": true
 			"iceandfire:fire_dragon": true
+			"crabbersdelight:crab": true
+			"quark:forgotten": true
+			"minecraft:llama": true
+			"alexsmobs:crow": true
+			"minecraft:zombie": true
+			"minecraft:witch": true
+			"touhou_little_maid:fairy": true
+			"minecraft:creeper": true
+			"alexsmobs:maned_wolf": true
+			"minecraft:cod": false
+			"alexsmobs:gazelle": true
+			"alexsmobs:terrapin": true
+			"minecraft:bat": true
+			"youkaishomecoming:lamprey": true
+			"irons_spellbooks:priest": true
+			"iceandfire:pixie": true
+			"minecraft:sheep": true
+			"alexsmobs:bison": true
+			"vinery:mule": true
 			"quark:stoneling": true
+			"minecraft:chicken": true
+			"minecraft:cow": true
+			"alexsmobs:rhinoceros": true
+			"alexsmobs:blue_jay": true
+			"iceandfire:lightning_dragon": true
+			"minecraft:zombie_villager": true
+			"minecraft:skeleton": true
+			"minecraft:spider": true
+			"alexsmobs:fly": true
+			"minecraft:donkey": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:iron_golem": true
+			"minecraft:cat": true
 			"creeperoverhaul:cave_creeper": true
+			"alexsmobs:seagull": true
+			"youkaishomecoming:crab": true
+			"minecraft:wolf": true
+			"minecraft:drowned": true
+			"alexsmobs:cockroach": true
+			"alexsmobs:raccoon": true
+			"minecraft:trader_llama": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

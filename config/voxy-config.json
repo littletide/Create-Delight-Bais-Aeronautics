@@ -28,7 +28,7 @@
   "biome_blend_radius": 2,
   "biome_blend_scope": "water",
   "simulated_contraption_render_distance_percent": 50,
-  "service_threads": 9,
+  "service_threads": 1,
   "sub_division_size": 28.0,
   "sky_fog_distance": 96,
   "enable_lod_boundary_fade": false,
@@ -52,5 +52,5 @@
   "ecliptic_seasons_snow_lod": true,
   "ecliptic_seasons_lod_auto_reload": false,
   "ecliptic_seasons_reload_on_season_change": false,
-  "show_join_message": true
+  "show_join_message": false
 }

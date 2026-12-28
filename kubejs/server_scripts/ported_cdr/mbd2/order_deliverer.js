@@ -292,11 +292,12 @@ function clearOrderSegment(level, pos, direction, start, end) {
 }
 
 function findOrderInStack(item) {
-  if (item.is('createdelightcore:order')) return item;
+  if (item == null) return null;
+  if (String(item.id) == 'createdelightcore:order') return item;
   if (!item.hasTag('create:packages')) return null;
   let found = null;
   global.CDServerJavaClasses.$PackageItem.getContents(item).allItems.forEach((content) => {
-    if (found == null && content.is('createdelightcore:order')) found = content;
+    if (found == null && String(content.id) == 'createdelightcore:order') found = content;
   });
   return found;
 }
@@ -360,7 +361,13 @@ function recordOrderSettlement(level, orderInfo, qualityScore, marketModifier, s
   if (market.saturated) summary.saturatedCount++;
 
   global.Order.marketSaturation.recordCompletion(result.player, orderInfo, 1);
-  syncOrderMarketSaturation(result.player);
+  try {
+    Java.loadClass(
+      'io.github.jasonsimpart.content.order.OrderSyncEvents'
+    ).syncOrderMarketSaturation(result.player);
+  } catch (err) {
+    // Java 侧每 200 tick 也会兜底同步一次订单市场饱和度。
+  }
 }
 
 function flushOrderSettlementSummaries(summaries) {
@@ -417,7 +424,9 @@ function flushOrderSettlementSummaries(summaries) {
 function settleOrderSegment(level, pos, direction, start, end, orderStack, packages, summaries) {
   if (orderStack == null) return false;
 
-  let orderInfo = orderStack.nbt.createdelightOrderInfo;
+  let orderData = orderStack.getCustomData();
+  if (!orderData.contains('createdelightOrderInfo')) return false;
+  let orderInfo = orderData.getCompound('createdelightOrderInfo');
   let nums = global.Order.checkAllPackages([orderInfo], packages);
   let qualityScore = nums[0];
   if (qualityScore <= 0) return false;
@@ -530,7 +539,7 @@ MBDMachineEvents.onTick('createdelightcore:order_deliverer', (e) => {
 });
 BlockEvents.rightClicked('create:white_table_cloth', (e) => {
   const { player, block, item } = e;
-  if (player.mainHandItem.is('createdelightcore:order_deliverer_item')) {
+  if (String(player.mainHandItem.id) == 'createdelightcore:order_deliverer_item') {
     block.set('createdelightcore:order_deliverer');
     if (!player.isCreative()) {
       item.count--;

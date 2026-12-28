@@ -27,5 +27,6 @@
     "items": [
       "more_mod_tetra:radiation_absorption_core"
     ]
-  }
+  },
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"alexscaves"}]
 }

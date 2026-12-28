@@ -45,7 +45,7 @@
   "display": {
     "announce_to_chat": true,
     "description": {
-      "translate": "advancements.youkaishomecoming.advancements.main.tea_master.description"
+      "translate": "advancements.youkaishomecoming.main.tea_master.description"
     },
     "frame": "goal",
     "hidden": false,
@@ -54,7 +54,7 @@
     },
     "show_toast": true,
     "title": {
-      "translate": "advancements.youkaishomecoming.advancements.main.tea_master.title"
+      "translate": "advancements.youkaishomecoming.main.tea_master.title"
     }
   },
   "requirements": [

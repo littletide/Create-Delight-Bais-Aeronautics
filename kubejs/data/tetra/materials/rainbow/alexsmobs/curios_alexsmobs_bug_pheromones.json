@@ -20,7 +20,8 @@
   },
   "material": {
     "items": [
-      "alexsmobsup:cockroach_wing"
+      "alexsmobs:cockroach_wing"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"alexsmobs"}]
 }

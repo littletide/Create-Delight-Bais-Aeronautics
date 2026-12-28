@@ -33,5 +33,6 @@
     "items": [
       "more_mod_tetra:fire_dragonsteel_core"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"iceandfire"}]
 }

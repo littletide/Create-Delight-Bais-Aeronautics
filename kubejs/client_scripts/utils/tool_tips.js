@@ -102,7 +102,9 @@ function addAir(items) {
     if (!items.includes(id)) return;
     let air = 0;
     try {
-      air = parseInt(String(item.nbt?.Air));
+      // 1.21.1：背罐/喷气背包空气量在 create 的 BACKTANK_AIR 数据组件中
+      let backtankUtil = global.CDClientJavaClasses.$BacktankUtil;
+      if (backtankUtil != null) air = Number(backtankUtil.getAir(item));
       if (isNaN(air)) air = 0;
     } catch (err) {
       air = 0;

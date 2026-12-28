@@ -21,6 +21,6 @@
     "textures": ["default"],
     "experienceCost": 20,
     "material": {
-        "items": ["alexscavesup:pure_darkness"]
+        "items": ["alexscaves:pure_darkness"]
     }
 }

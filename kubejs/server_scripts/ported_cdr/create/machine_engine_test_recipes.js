@@ -10,33 +10,24 @@ ServerEvents.recipes((e) => {
     logic: 'createdelightcore:logic_component',
   };
 
-  const readTomlBool = (key, fallback) => {
-    try {
-      const Files = Java.loadClass('java.nio.file.Files');
-      const Paths = Java.loadClass('java.nio.file.Paths');
-      const lines = Files.readAllLines(Paths.get('config/fluidlogistics-common.toml'));
-      for (let i = 0; i < lines.size(); i++) {
-        const line = String(lines.get(i)).trim();
-        if (line.startsWith(`${key} =`)) {
-          return line.split('=')[1].trim() == 'true';
-        }
-      }
-    } catch (ignored) {}
-    return fallback;
-  };
-
+  // [K2] 7.x 里 Java.loadClass('java.nio.file.Files') 与 KubeJS 的 Files 全局助手同名，
+  // 且 - java.nio 会被类过滤器拒绝 → 读 toml 必抛异常并退回 fallback（advancedLogisticsNetwork=false 与 toml 不符）。
+  // 核对 config/fluidlogistics-common.toml 与 fallback 一致：9 个 true + advancedLogisticsNetwork 保持 false。
   const FL = {
-    fluidPump: readTomlBool('fluidPumpEnabled', true),
-    faucet: readTomlBool('faucetEnabled', true),
-    smartFaucet: readTomlBool('smartFaucetEnabled', true),
-    smartHopper: readTomlBool('smartHopperEnabled', true),
-    mechanicalFluidGun: readTomlBool('mechanicalFluidGunEnabled', true),
-    fluidTransporter: readTomlBool('fluidTransporterEnabled', true),
-    multiFluidAccessPort: readTomlBool('multiFluidAccessPortEnabled', true),
-    multiFluidTank: readTomlBool('multiFluidTankEnabled', true),
-    horizontalMultiFluidTank: readTomlBool('horizontalMultiFluidTankEnabled', true),
-    advancedLogisticsNetwork: readTomlBool('advancedLogisticsNetworkEnabled', false),
+    fluidPump: true,
+    faucet: true,
+    smartFaucet: true,
+    smartHopper: true,
+    mechanicalFluidGun: true,
+    fluidTransporter: true,
+    multiFluidAccessPort: true,
+    multiFluidTank: true,
+    horizontalMultiFluidTank: true,
+    advancedLogisticsNetwork: false,
   };
+  console.info(
+    '[machine_engine_test_recipes] fluidlogistics toggles pinned (config read unavailable in KubeJS script class-filter)'
+  );
 
   const componentSmithing = (result, template, base, addition, name) => {
     minecraft
@@ -66,19 +57,11 @@ ServerEvents.recipes((e) => {
 
   // Component sources: shapeless recipes also receive auto-generated mixing routes.
   e.recipes.kubejs
-    .shapeless(`2x ${C.andesite}`, [
-      'create:andesite_alloy',
-      'create:shaft',
-      '#minecraft:planks',
-    ])
+    .shapeless(`2x ${C.andesite}`, ['create:andesite_alloy', 'create:shaft', '#minecraft:planks'])
     .id('createdelightcore:test/component/andesite_structure');
 
   e.recipes.kubejs
-    .shapeless(`2x ${C.copper}`, [
-      '#c:ingots/copper',
-      'minecraft:dried_kelp',
-      '#c:ingots/iron',
-    ])
+    .shapeless(`2x ${C.copper}`, ['#c:ingots/copper', 'minecraft:dried_kelp', '#c:ingots/iron'])
     .id('createdelightcore:test/component/copper_fluid');
 
   e.recipes.kubejs
@@ -286,7 +269,7 @@ ServerEvents.recipes((e) => {
     'vintageimprovements:curving_press',
     C.andesite,
     C.transmission,
-    'vintageimprovements:andesite_sheet',
+    'createdeco:andesite_sheet',
     'curving_press'
   );
   componentSmithing(
@@ -490,7 +473,7 @@ ServerEvents.recipes((e) => {
     '2x vintageimprovements:curving_press',
     C.andesite,
     C.transmission,
-    'vintageimprovements:andesite_sheet',
+    'createdeco:andesite_sheet',
     'curving_press'
   );
   componentAssembly(

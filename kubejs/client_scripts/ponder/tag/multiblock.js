@@ -1,6 +1,6 @@
 Ponder.tags((event) => {
   event.createTag(
-    'createdelightcore:multiblock',
+    'createdelight:multiblock',
     'createdelightcore:centrifuge_rotor',
     '多方块机器',
     '整合包自制的多方块机器',

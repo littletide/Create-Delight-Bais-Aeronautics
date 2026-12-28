@@ -12,10 +12,8 @@ global.CDPortTryLoad =
     }
   };
 
-global.CDServerJavaClasses = {
-  $ACEntityRegistry: global.CDPortTryLoad(
-    'com.github.alexmodguy.alexscaves.server.entity.ACEntityRegistry'
-  ),
+global.CDServerJavaClasses = Object.assign(global.CDServerJavaClasses || {}, {
+  $ACEntityRegistry: global.CDPortTryLoad('com.alexscaves.server.entity.ACEntityRegistry'),
   $AABB: global.CDPortTryLoad('net.minecraft.world.phys.AABB'),
   $AdventureConfig: global.CDPortTryLoad('dev.shadowsoffire.apotheosis.AdventureConfig'),
   $ArrayList: global.CDPortTryLoad('java.util.ArrayList'),
@@ -197,5 +195,21 @@ global.CDServerJavaClasses = {
   $TraderDataCache: global.CDPortTryLoad(
     'io.github.lightman314.lightmanscurrency.common.data.types.TraderDataCache'
   ),
+  $CreateOreExcavation: global.CDPortTryLoad('com.tom.createores.CreateOreExcavation'),
+  $OrderDraftHelper: global.CDPortTryLoad('io.github.jasonsimpart.content.order.OrderDraftHelper'),
+  $OrderReputationManager: global.CDPortTryLoad(
+    'io.github.jasonsimpart.content.order.OrderReputationManager'
+  ),
+  $QFComponents: global.CDPortTryLoad('de.cadentem.quality_food.registry.QFComponents'),
   $UUID: global.CDPortTryLoad('java.util.UUID'),
-};
+});
+
+// 1.21.1 quality_food 的品质保存在物品数据组件里（没有 removeQuality 方法）：移除组件即剥离品质
+global.cdStripQuality =
+  global.cdStripQuality ||
+  function (item) {
+    if (item == null || item.isEmpty()) return;
+    let qf = global.CDServerJavaClasses.$QFComponents;
+    if (qf == null || qf.QUALITY_DATA_COMPONENT == null) return;
+    item.remove(qf.QUALITY_DATA_COMPONENT.get());
+  };

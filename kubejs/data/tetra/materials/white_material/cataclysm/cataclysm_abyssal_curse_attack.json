@@ -22,5 +22,6 @@
     "items": [
       "more_mod_tetra:abyssal_ingot"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"cataclysm"}]
 }

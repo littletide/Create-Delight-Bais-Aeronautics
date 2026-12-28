@@ -1,8 +1,8 @@
 Ponder.registry((e) => {
   e.create(['ae2:quantum_ring', 'ae2:quantum_link']).scene(
-    'createdelightcore:quantum_network_bridge',
+    'createdelight:quantum_network_bridge',
     '使用量子网桥将网络传递到远端',
-    'createdelightcore:ponder_quantum_network_bridge',
+    'createdelight:ponder_quantum_network_bridge',
 
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

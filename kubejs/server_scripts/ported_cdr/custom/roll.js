@@ -121,7 +121,7 @@ ServerEvents.recipes((e) => {
   cutting_roll('youkaishomecoming:salmon_futomaki', 'youkaishomecoming:salmon_futomaki_slice');
   cutting_roll('youkaishomecoming:egg_futomaki', 'youkaishomecoming:egg_futomaki_slice');
   cutting_roll('youkaishomecoming:rainbow_futomaki', 'youkaishomecoming:rainbow_futomaki_slice');
-  cutting_roll('alexscavesup:deep_sea_sushi_roll', 'createdelightcore:deep_sea_sushi_roll_slice');
+  cutting_roll('alexscaves:deep_sea_sushi_roll', 'createdelightcore:deep_sea_sushi_roll_slice');
   cutting_roll('youkaishomecoming:california_roll', 'youkaishomecoming:california_roll_slice');
   cutting_roll('youkaishomecoming:volcano_roll', 'youkaishomecoming:volcano_roll_slice');
   cutting_roll(
@@ -216,12 +216,12 @@ ServerEvents.recipes((e) => {
   );
   futomaki(
     [
-      'alexscavesup:tripodfish',
-      'alexscavesup:sea_pig',
-      'alexscavesup:lanternfish',
+      'alexscaves:tripodfish',
+      'alexscaves:sea_pig',
+      'alexscaves:lanternfish',
       'youkaishomecoming:cucumber_slice',
     ],
-    'alexscavesup:deep_sea_sushi_roll'
+    'alexscaves:deep_sea_sushi_roll'
   );
   {
     let iner = 'createdelightcore:incomplete_california';

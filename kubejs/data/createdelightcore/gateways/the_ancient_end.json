@@ -6,7 +6,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:vallumraptor",
+          "entity": "alexscaves:vallumraptor",
           "count": 12
         }
       ],
@@ -37,28 +37,28 @@
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:dinosaur_nugget"
+            "id": "alexscaves:dinosaur_nugget"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:serene_salad"
+            "id": "alexscaves:serene_salad"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:seething_stew"
+            "id": "alexscaves:seething_stew"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:vallumraptor_egg"
+            "id": "alexscaves:vallumraptor_egg"
           }
         }
       ],
@@ -68,7 +68,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:subterranodon",
+          "entity": "alexscaves:subterranodon",
           "count": 8
         }
       ],
@@ -106,21 +106,21 @@
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:trilocaris_tail"
+            "id": "alexscaves:trilocaris_tail"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:primordial_soup"
+            "id": "alexscaves:primordial_soup"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:subterranodon_egg"
+            "id": "alexscaves:subterranodon_egg"
           }
         }
       ],
@@ -130,7 +130,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:relicheirus",
+          "entity": "alexscaves:relicheirus",
           "count": 4
         }
       ],
@@ -159,28 +159,28 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:relicheirus",
+          "entity": "alexscaves:relicheirus",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:cooked_dinosaur_chop"
+            "id": "alexscaves:cooked_dinosaur_chop"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:primitive_club"
+            "id": "alexscaves:primitive_club"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:relicheirus_egg"
+            "id": "alexscaves:relicheirus_egg"
           }
         }
       ],
@@ -190,7 +190,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:grottoceratops",
+          "entity": "alexscaves:grottoceratops",
           "count": 4
         }
       ],
@@ -219,28 +219,28 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:grottoceratops",
+          "entity": "alexscaves:grottoceratops",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:primordial_tunic"
+            "id": "alexscaves:primordial_tunic"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:fern_thatch"
+            "id": "alexscaves:fern_thatch"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:grottoceratops_egg"
+            "id": "alexscaves:grottoceratops_egg"
           }
         }
       ],
@@ -250,7 +250,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:tremorsaurus",
+          "entity": "alexscaves:tremorsaurus",
           "count": 4
         }
       ],
@@ -279,28 +279,28 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:tremorsaurus",
+          "entity": "alexscaves:tremorsaurus",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:primordial_helmet"
+            "id": "alexscaves:primordial_helmet"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:limestone_spear"
+            "id": "alexscaves:limestone_spear"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:tremorsaurus_egg"
+            "id": "alexscaves:tremorsaurus_egg"
           }
         }
       ],
@@ -310,7 +310,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:atlatitan",
+          "entity": "alexscaves:atlatitan",
           "count": 2
         }
       ],
@@ -339,35 +339,35 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:atlatitan",
+          "entity": "alexscaves:atlatitan",
           "rolls": 12
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 12,
-            "id": "alexscavesup:tree_star"
+            "id": "alexscaves:tree_star"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:amber_curiosity"
+            "id": "alexscaves:amber_curiosity"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:primordial_pants"
+            "id": "alexscaves:primordial_pants"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:atlatitan_egg"
+            "id": "alexscaves:atlatitan_egg"
           }
         }
       ],
@@ -377,7 +377,7 @@
     {
       "entities": [
         {
-          "entity": "alexscavesup:luxtructosaurus",
+          "entity": "alexscaves:luxtructosaurus",
           "count": 1
         }
       ],
@@ -416,14 +416,14 @@
       "rewards": [
         {
           "type": "gateways:entity_loot",
-          "entity": "alexscavesup:luxtructosaurus",
+          "entity": "alexscaves:luxtructosaurus",
           "rolls": 8
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 4,
-            "id": "alexscavesup:amber_monolith"
+            "id": "alexscaves:amber_monolith"
           }
         },
         {
@@ -440,14 +440,14 @@
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:extinction_spear"
+            "id": "alexscaves:extinction_spear"
           }
         },
         {
           "type": "gateways:stack",
           "stack": {
             "count": 1,
-            "id": "alexscavesup:volcanic_core"
+            "id": "alexscaves:volcanic_core"
           }
         }
       ],

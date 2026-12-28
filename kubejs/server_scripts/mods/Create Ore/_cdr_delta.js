@@ -525,7 +525,7 @@ ServerEvents.tags('item', (e) => {
       console.warn('[CDR标签跳过] ' + err);
     }
   };
-  add('createdelightcore:has_cocoa_liquor', ['alexscavesup:candy_cavity']);
+  add('createdelightcore:has_cocoa_liquor', ['alexscaves:candy_cavity']);
   add('createdelightcore:has_honey', [
     'the_bumblezone:crystal_canyon',
     'the_bumblezone:floral_meadow',

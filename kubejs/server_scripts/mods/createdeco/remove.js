@@ -27,17 +27,13 @@ if (global.hasAllMods(['createdeco', 'create', 'createaddition', 'vintageimprove
       event.remove({ output: output });
     });
 
-    event.replaceInput({}, '#createdeco:internal/plates/zinc_plates', 'createaddition:zinc_sheet');
-    event.replaceInput(
-      {},
-      '#createdeco:internal/plates/andesite_plates',
-      'vintageimprovements:andesite_sheet'
-    );
-    event.replaceInput(
-      {},
-      '#createdeco:internal/plates/netherite_plates',
-      'vintageimprovements:netherite_sheet'
-    );
+    // 1.21.1 createdeco 2.1.3 已无 #createdeco:internal/plates/* 标签（对应 c:plates/*，OEI 标签丢弃/镜像已处理），
+    // 原三条 replaceInput 为空转，删除。
+    // 冗余压片配方对齐 CDR（Create Deco\remove.js 删 createdeco:pressing/andesite_sheet、zinc_sheet）：
+    // 安山板压片保留 vintageimprovements 那条（输出经 OEI 变为 createdeco:andesite_sheet），锌板保留 createaddition/vintage 压片。
+    ['createdeco:pressing/andesite_sheet', 'createdeco:pressing/zinc_sheet'].forEach((id) => {
+      event.remove({ id: id });
+    });
 
     event.recipes.create
       .compacting('createdeco:industrial_iron_ingot', 'minecraft:iron_ingot')

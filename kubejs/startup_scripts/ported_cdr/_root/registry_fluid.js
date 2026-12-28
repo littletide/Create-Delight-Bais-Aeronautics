@@ -9,17 +9,19 @@ StartupEvents.registry('fluid', (e) => {
    * @returns
    */
   // CDC 2.0.0.7 已自带同名流体时直接跳过，避免 "Adding duplicate key" 崩档
+  // 1.21.1 / KubeJS 2101：stub 只保留 FluidBuilder 上真实存在、可能被链式调用的方法。
+  let CD_RES = function (s) {
+    return global.CDClientJavaClasses.$ResourceLocation.parse(s);
+  };
   let cdEmptyFluid = function () {
     let stub = {};
     let noop = function () {
       return stub;
     };
     [
-      'thinTexture',
-      'thickTexture',
       'noBlock',
       'noBucket',
-      'bucketColor',
+      'tint',
       'translationKey',
       'flowingTexture',
       'stillTexture',
@@ -28,8 +30,6 @@ StartupEvents.registry('fluid', (e) => {
       'temperature',
       'viscosity',
       'rarity',
-      'color',
-      'bucketTexture',
     ].forEach(function (name) {
       stub[name] = noop;
     });
@@ -44,18 +44,24 @@ StartupEvents.registry('fluid', (e) => {
     hasBucket = hasBucket == null ? true : hasBucket;
 
     try {
-      if (isThin) ret.thinTexture(color);
-      else ret.thickTexture(color);
+      // 1.21.1 KubeJS 7 无 thinTexture/thickTexture：改为「模板贴图 + tint」，
+      // FluidBuilder.generateAssets 会读取模板并由 tint 生成
+      // createdelightcore:block/generated/<name>_still|_flow（FluidType 客户端扩展实际引用路径）。
+      ret.tint(Color.rgba((color >> 16) & 0xff, (color >> 8) & 0xff, color & 0xff, 255));
+      if (isThin) {
+        ret.stillTexture(CD_RES('createdelightcore:block/fluid_template/thin_still'));
+        ret.flowingTexture(CD_RES('createdelightcore:block/fluid_template/thin_flow'));
+      } else {
+        ret.stillTexture(CD_RES('createdelightcore:block/fluid_template/thick_still'));
+        ret.flowingTexture(CD_RES('createdelightcore:block/fluid_template/thick_flow'));
+      }
     } catch (err) {
-      console.warn('[CDPort] fluid texture skip: ' + id);
+      console.warn('[CDPort] fluid texture skip: ' + id + ' :: ' + err);
     }
     if (!hasBlock) ret.noBlock();
     else ret.translationKey('block.createdelight.' + id.split(':')[1]);
     if (!hasBucket) ret.noBucket();
     else {
-      try {
-        ret.bucketColor(color);
-      } catch (err) {}
       ret.translationKey('item.createdelight.' + id.split(':')[1] + '_bucket');
     }
     ret.translationKey('fluid.createdelight.' + id.split(':')[1]);
@@ -79,15 +85,31 @@ StartupEvents.registry('fluid', (e) => {
 
     if (!hasBlock) ret.noBlock();
     else ret.translationKey('block.createdelight.' + id.split(':')[1]);
-    ret.flowingTexture(resourcelocation + '/flowing');
+    ret.flowingTexture(CD_RES(resourcelocation + '/flowing'));
     if (!hasBucket) ret.noBucket();
     else {
       ret.translationKey('item.createdelight.' + id.split(':')[1] + '_bucket');
     }
     ret.translationKey('fluid.createdelight.' + id.split(':')[1]);
-    ret.stillTexture(resourcelocation + '/still');
+    ret.stillTexture(CD_RES(resourcelocation + '/still'));
     return ret;
   };
+
+  // 3B 酒类：带 color 的酒液为纯流体，不生成方块或桶；酒醪保留标准桶。
+  if (global.CDAlcoholDrinks)
+    global.CDAlcoholDrinks.forEach((drink) => {
+      if (
+        drink.color !== undefined &&
+        drink.fluid &&
+        drink.fluid.indexOf('createdelightcore:') === 0
+      ) {
+        simpleFluid(drink.fluid, drink.color, true, false, false);
+      }
+    });
+  if (global.CDAlcoholWorts)
+    global.CDAlcoholWorts.forEach((wort) => {
+      simpleFluid(wort.fluid, wort.color, true, false, true);
+    });
 
   simpleFluid('createdelightcore:fuel_mixtures', 0x8470ff);
   simpleFluid('createdelightcore:light_crude_oil', 0x8b7e66);
@@ -120,6 +142,8 @@ StartupEvents.registry('fluid', (e) => {
   simpleFluid('createdelightcore:spring_soda', 0x7fe3b3, true, false, false);
   simpleFluid('createdelightcore:summer_cordial', 0xf4b12e, true, false, false);
   simpleFluid('createdelightcore:autumn_tea', 0xf46d44, true, false, false);
+  simpleFluid('createdelightcore:cola', 0x2b160c, true, false, false);
+  simpleFluid('createdelightcore:tonic_water', 0xe8f6fc, true, false, false);
   simpleFluid('createdelightcore:winter_glogg', 0xa9275e, true, false, false);
   simpleFluid('createdelightcore:chorus_sauce', 0xc357c2, false, false, false);
   simpleFluid('createdelightcore:cryo_fuel', 0x87cefa);

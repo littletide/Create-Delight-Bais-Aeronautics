@@ -124,7 +124,7 @@ ServerEvents.recipes((e) => {
       '#c:salad_ingredients',
       'minecraft:carrot',
     ],
-    'alexsmobsup:kangaroo_burger',
+    'alexsmobs:kangaroo_burger',
     1
   );
   combination(
@@ -177,7 +177,7 @@ ServerEvents.recipes((e) => {
   );
   combination(
     e,
-    ['minecraft:bread', 'alexscavesup:tectonic_shard', '#c:salad_ingredients', '#c:ham'],
+    ['minecraft:bread', 'alexscaves:tectonic_shard', '#c:salad_ingredients', '#c:ham'],
     'cavesdelight:lux_and_ham_sandwich',
     1
   );
@@ -185,10 +185,10 @@ ServerEvents.recipes((e) => {
     e,
     [
       'minecraft:bread',
-      'alexscavesup:pine_nuts',
-      'alexscavesup:pine_nuts',
-      'alexscavesup:pine_nuts',
-      'alexscavesup:pewen_sap',
+      'alexscaves:pine_nuts',
+      'alexscaves:pine_nuts',
+      'alexscaves:pine_nuts',
+      'alexscaves:pewen_sap',
     ],
     'cavesdelight:pine_and_sap_sandwich',
     1

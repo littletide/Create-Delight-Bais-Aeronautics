@@ -100,12 +100,16 @@ function logSkippedItem(item, source, error) {
     let value = 'n/a';
     try {
       value = String(item);
-    } catch (ignored) {}
+    } catch (ignored) {
+      /* item.toString() 本身抛错时保持 value='n/a'，属预期兜底（真正原因由外层 error 打印） */
+    }
     let errMsg = error && error.message ? error.message : String(error);
     console.warn(
       '[OneEnoughValue] Skipped in ' + source + ': ' + info + ' | ' + value + ' | ' + errMsg
     );
-  } catch (e) {}
+  } catch (e) {
+    console.warn('[OneEnoughValue] logSkippedItem 格式化失败: ' + e);
+  }
 }
 
 function calculateValueDistribution(items, itemCountMap, totalUnpricedCnt, consumedValue) {

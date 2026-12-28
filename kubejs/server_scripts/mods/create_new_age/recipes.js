@@ -43,6 +43,7 @@ if (
       'create_new_age:advanced_motor',
       'create_new_age:reinforced_motor',
     ]);
+    remove_recipes_id(event, ['create_new_age:cutting/copper_wire']);
 
     event.forEachRecipe({ type: 'createaddition:charging', mod: 'createaddition' }, (recipe) => {
       const energy = recipe.json.get('energy').asInt;
@@ -90,7 +91,7 @@ if (
           ]),
           cd_deploy('create_new_age:advanced_energiser', [
             'create_new_age:advanced_energiser',
-            'alexscavesup:tesla_bulb',
+            'alexscaves:tesla_bulb',
           ]),
         ]
       )
@@ -101,14 +102,14 @@ if (
     vintageimprovements
       .pressurizing('create_new_age:magnetite_block', [
         'minecraft:iron_block',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
-        'alexscavesup:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
+        'alexscaves:energized_galena_neutral',
       ])
       .heated()
       .id(id('pressurizing/magnetite_block'));
@@ -138,7 +139,7 @@ if (
 
     vintageimprovements
       .pressurizing('create_new_age:fluxuated_magnetite', [
-        Fluid.of('alexscavesup:acid', 250),
+        Fluid.of('alexscaves:acid', 250),
         'create_new_age:overcharged_diamond',
         'create_new_age:overcharged_diamond',
         'create_new_age:layered_magnet',
@@ -322,7 +323,7 @@ if (
     'create_new_age',
     'create',
     'northstar',
-    'alexscavesup',
+    'alexscaves',
     'createmetallurgy',
     'vintageimprovements',
   ])
@@ -344,7 +345,7 @@ if (
         ]),
         cd_deploy('create_new_age:incomplete_reactor_casing', [
           'create_new_age:incomplete_reactor_casing',
-          'alexscavesup:polymer_plate',
+          'alexscaves:polymer_plate',
         ]),
         create.pressing(
           'create_new_age:incomplete_reactor_casing',
@@ -380,7 +381,7 @@ if (
       .id(id('pressurizing/radioactive_thorium'));
 
     vintageimprovements
-      .vacuumizing('alexscavesup:unrefined_waste', Fluid.of('createdelightcore:nuclear_waste', 500))
+      .vacuumizing('alexscaves:unrefined_waste', Fluid.of('createdelightcore:nuclear_waste', 500))
       .superheated()
       .id(id('vacuumizing/unrefined_waste'));
   });

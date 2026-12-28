@@ -12,16 +12,22 @@
         "textureX": 72,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:sword/echo_fuller"
+    },
     "outcomes": [
         {
-            "materials": [
-                "tetra:misc/echo_shard"
-            ],
             "requiredTools": {
                 "hammer_dig": "minecraft:iron"
             },
             "moduleKey": "sword/echo_fuller",
-            "moduleVariant": "echo_fuller/echo_fuller"
+            "moduleVariant": "echo_fuller/echo_fuller",
+            "material": {
+                "items": [
+                    "minecraft:echo_shard"
+                ]
+            }
         }
     ],
     "translation": {

@@ -1,0 +1,16 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "rusticdelight:calamari_slice"
+    }
+  ],
+  "result": {
+    "id": "rusticdelight:cooked_calamari_slice"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

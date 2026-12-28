@@ -6,8 +6,7 @@ EntityEvents.drops((event) => {
     }
     let quality = global.CDServerJavaClasses.$QualityUtils.getQuality(item);
     if (quality.level() > 0) {
-      item.nbt.remove(global.CDServerJavaClasses.$QualityUtils.QUALITY_TAG);
-      if (item.nbt.empty) item.removeTag();
+      global.cdStripQuality(item);
     }
   });
 });

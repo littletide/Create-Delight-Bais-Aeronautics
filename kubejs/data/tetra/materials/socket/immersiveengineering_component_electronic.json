@@ -27,5 +27,6 @@
     "items": [
       "immersiveengineering:component_electronic"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"immersiveengineering"}]
 }

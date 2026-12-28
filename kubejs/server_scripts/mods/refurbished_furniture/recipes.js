@@ -70,7 +70,7 @@ if (global.hasMod('refurbished_furniture')) {
         'farmersdelight:hamburger',
         'silentsdelight:heartburger',
         'collectorsreap:portobello_burger',
-        'alexsmobsup:kangaroo_burger',
+        'alexsmobs:kangaroo_burger',
         'alexsdelight:bunfungus_sandwich',
         'culturaldelights:mutton_sandwich',
         'farmersdelight:egg_sandwich',
@@ -158,7 +158,7 @@ if (global.hasMod('refurbished_furniture')) {
       'farmersdelight:onion',
     ]);
 
-    cuttingBoardCombining('alexsmobsup:kangaroo_burger', [
+    cuttingBoardCombining('alexsmobs:kangaroo_burger', [
       'minecraft:bread',
       '#alexsdelight:cooked_kangaroo',
       '#alexsdelight:cooked_kangaroo',

@@ -1,15 +1,15 @@
 name = "Alex's Mobs Up"
-filename = "alexsmobsup-0.2.8.jar"
+filename = "alexsmobs-up-0.3.4.jar"
 side = "both"
 
 pin = true
 
 [download]
 hash-format = "sha1"
-hash = "a58f3f35c985aab68b9ac4b30433ac804b4cd0d4"
+hash = "f15c6fbbbd6260b7386cbf54ab7720246f14618f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8548084
+file-id = 10418510
 project-id = 1539192

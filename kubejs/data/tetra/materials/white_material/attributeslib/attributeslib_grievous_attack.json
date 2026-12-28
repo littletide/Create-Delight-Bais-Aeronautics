@@ -22,5 +22,6 @@
     "items": [
       "minecraft:rotten_flesh"
     ]
-  }
+  },
+  "conditions": [{"type":"neoforge:mod_loaded","modid":"apothic_attributes"}]
 }

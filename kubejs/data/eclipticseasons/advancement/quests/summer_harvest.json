@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:melon"
-            ]
+            "items": "minecraft:melon"
           }
         ]
       },
@@ -21,19 +19,20 @@
     }
   },
   "display": {
-    "announce_to_chat": true,
     "description": {
       "translate": "advancement.eclipticseasons.summer_harvest.desc"
     },
-    "frame": "task",
-    "hidden": false,
     "icon": {
-      "item": "minecraft:melon"
+      "count": 1,
+      "id": "minecraft:melon"
     },
     "show_toast": false,
     "title": {
       "translate": "advancement.eclipticseasons.summer_harvest"
-    }
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "hidden": false
   },
   "requirements": [
     [
@@ -43,10 +42,10 @@
       "core_require"
     ]
   ],
+  "sends_telemetry_event": true,
   "rewards": {
     "loot": [
       "eclipticseasons:gifts/summer_greenhouse_essence"
     ]
-  },
-  "sends_telemetry_event": true
+  }
 }

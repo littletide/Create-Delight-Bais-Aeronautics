@@ -9,7 +9,7 @@ if (
     'vintageimprovements',
     'createdieselgenerators',
     'ae2',
-    'alexscavesup',
+    'alexscaves',
     'vintagedelight',
   ])
 ) {
@@ -247,7 +247,7 @@ if (
 
     circuitAssembly(
       'northstar:circuit',
-      'alexscavesup:polymer_plate',
+      'alexscaves:polymer_plate',
       'northstar:unfinished_circuit',
       (incomplete) => [
         cd_deploy(incomplete, [incomplete, 'northstar:polished_amethyst']),

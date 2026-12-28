@@ -2,9 +2,9 @@ Ponder.registry((event) => {
   event
     .create(['ae2:pattern_provider', 'ae2:cable_pattern_provider'])
     .scene(
-      'createdelightcore:pattern_provider',
+      'createdelight:pattern_provider',
       '样板供应器的使用',
-      'createdelightcore:ponder_pattern_provider',
+      'createdelight:ponder_pattern_provider',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
@@ -61,9 +61,9 @@ Ponder.registry((event) => {
       }
     )
     .scene(
-      'createdelightcore:ae_crafting_parallel',
+      'createdelight:ae_crafting_parallel',
       '自动合成的并行',
-      'createdelightcore:ponder_ae_crafting_parallel',
+      'createdelight:ponder_ae_crafting_parallel',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
@@ -130,9 +130,9 @@ Ponder.registry((event) => {
       'ae2:cable_interface',
     ])
     .scene(
-      'createdelightcore:pattern_provider_interaction',
+      'createdelight:pattern_provider_interaction',
       '样板供应器与ME接口的联动',
-      'createdelightcore:ponder_pattern_provider_interaction',
+      'createdelight:ponder_pattern_provider_interaction',
 
       (builder, util) => {
         let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);

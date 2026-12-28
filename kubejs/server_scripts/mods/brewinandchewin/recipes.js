@@ -66,7 +66,7 @@ if (global.hasMod('brewinandchewin')) {
       create
         .filling('brewinandchewin:unripe_flaxen_cheese_wheel', [
           'minecraft:honeycomb',
-          Fluid.of('create_bic_bit:curdled_milk', 1000),
+          Fluid.of('brewinandchewin:flaxen_cheese', 1000),
         ])
         .id(id('filling/unripe_flaxen_cheese_wheel'));
     }

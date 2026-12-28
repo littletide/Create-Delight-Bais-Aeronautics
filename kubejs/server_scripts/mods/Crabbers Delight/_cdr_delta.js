@@ -12,7 +12,9 @@ ServerEvents.recipes((event) => {
   };
   run(['farmersdelight:rice', 'crabbersdelight:seafood_gumbo'], () => {
     e.recipes.farmersdelight
-      .cooking('meals', [
+      .cooking(
+        'meals',
+        [
           '#crabbersdelight:lobster',
           '#crabbersdelight:shrimps',
           'farmersdelight:onion',
@@ -26,9 +28,9 @@ ServerEvents.recipes((event) => {
       )
       .id('createdelightcore:cooking/seafood_gumbo');
   });
-  run(['alexsmobsup:lobster_tail', 'alexsmobsup:cooked_lobster_tail'], () => {
+  run(['alexsmobs:lobster_tail', 'alexsmobs:cooked_lobster_tail'], () => {
     e.recipes.farmersdelight
-      .cooking('alexsmobsup:lobster_tail', 'alexsmobsup:cooked_lobster_tail', 1.0, 200)
+      .cooking('alexsmobs:lobster_tail', 'alexsmobs:cooked_lobster_tail', 1.0, 200)
       .id('createdelightcore:cooked_lobster_tail');
   });
 });
@@ -44,19 +46,19 @@ ServerEvents.tags('item', (e) => {
     }
   };
   add('crabbersdelight:cooked_seafood', [
-    'alexsmobsup:cooked_lobster_tail',
+    'alexsmobs:cooked_lobster_tail',
     'oceanic_delight:shrimp_slices',
   ]);
-  add('crabbersdelight:raw_seafood', ['alexsmobsup:lobster_tail']);
+  add('crabbersdelight:raw_seafood', ['alexsmobs:lobster_tail']);
   add('crabbersdelight:lobster', [
     'crabbersdelight:clawster',
     'crabbersdelight:cooked_clawster',
-    'alexsmobsup:lobster_tail',
-    'alexsmobsup:cooked_lobster_tail',
-    'alexscavesup:trilocaris_tail',
-    'alexscavesup:cooked_trilocaris_tail',
+    'alexsmobs:lobster_tail',
+    'alexsmobs:cooked_lobster_tail',
+    'alexscaves:trilocaris_tail',
+    'alexscaves:cooked_trilocaris_tail',
   ]);
-  add('alexsmobsup:seal_foodstuffs', [
+  add('alexsmobs:seal_foodstuffs', [
     'crabbersdelight:clawster',
     'crabbersdelight:cooked_crab',
     'crabbersdelight:crab',

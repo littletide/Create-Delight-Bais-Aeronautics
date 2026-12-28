@@ -3,7 +3,18 @@
 try {
   // 物品栏分类
   StartupEvents.modifyCreativeTab('createdelightcore:food', (e) => {
-    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
+    const add = (arr) =>
+      global.cdTabAdd(
+        e,
+        arr.filter((i) => global.itemStackExists(i))
+      );
+    // 原主线 4e7c534 REMOVALS['createdelightcore:food'] → fruitsdelight:fruits_delight（我方无 fruitsdelight 标签页脚本，仅移除）
+    global.cdTabRemove(e, [
+      'createdelightcore:lush_confiture_jelly_bottle',
+      'createdelightcore:lush_confiture_jelly',
+      'createdelightcore:lush_confiture_jello',
+      'createdelightcore:lush_confiture_jello_item',
+    ]);
     //食物
     add([
       // 原材料
@@ -84,10 +95,15 @@ try {
       'createdelightcore:enchanted_golden_lantern_fruit',
       'createdelightcore:enchanted_golden_carrot',
       'createdelightcore:enchanted_golden_lucuma',
+      'createdelightcore:sushi_unrolledroll',
     ]);
   });
   StartupEvents.modifyCreativeTab('createdelightcore:misc', (e) => {
-    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
+    const add = (arr) =>
+      global.cdTabAdd(
+        e,
+        arr.filter((i) => global.itemStackExists(i))
+      );
     add([
       // 矿物
       'createdelightcore:enriched_sky_stone_block',
@@ -152,8 +168,12 @@ try {
       'createdelightcore:air_boots',
     ]);
   });
-  StartupEvents.modifyCreativeTab('createdelightcore:fluid', (e) => {
-    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
+  StartupEvents.modifyCreativeTab('createdelightcore:fluids', (e) => {
+    const add = (arr) =>
+      global.cdTabAdd(
+        e,
+        arr.filter((i) => global.itemStackExists(i))
+      );
     add([
       // 熔融液体
       'createdelightcore:fire_dragon_blood_bucket',
@@ -212,6 +232,8 @@ try {
         'createdelightcore:unopened_order',
         'createdelightcore:order_seal',
         'createdelightcore:order_clause',
+        'createdelightcore:orbital_telemetry_scanner',
+        'createdelightcore:sigma_man_sword',
       ]);
   });
 } catch (err) {

@@ -559,15 +559,22 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       ])
       .id(id('filling/soak_coffee_cut_cake_base'));
 
-    if (global.hasMod('cosmopolitan')) {
+    if (global.hasMod('cosmopolitan') && global.hasMod('collectorsreap')) {
       create
         .compacting('bakeries:foamed_cream', [Fluid.of('cosmopolitan:cream', 250)])
         .heated()
         .id(id('compacting/foamed_cream'));
+      // 奶油 + 醇厚芝士 → 奶油奶酪流体 → 压缩成奶油奶酪（不走原版 foamed_cream + 奶酪标签）
+      create
+        .mixing(Fluid.of('collectorsreap:cream_cheese', 500), [
+          Fluid.of('cosmopolitan:cream', 250),
+          Fluid.of('brewinandchewin:flaxen_cheese', 250),
+        ])
+        .id(id('mixing/cheese_cream'));
+      create
+        .compacting('bakeries:cheese_cream', Fluid.of('collectorsreap:cream_cheese', 250))
+        .id(id('compacting/cheese_cream'));
     }
-    create
-      .mixing('2x bakeries:cheese_cream', ['bakeries:foamed_cream', Ingredient.of('#c:cheese')])
-      .id(id('mixing/cheese_cream'));
 
     create
       .sequenced_assembly('bakeries:mould_pound_cake_paste', 'bakeries:mould', [

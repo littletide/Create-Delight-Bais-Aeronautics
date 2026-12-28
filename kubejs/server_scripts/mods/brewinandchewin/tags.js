@@ -11,3 +11,10 @@ if (global.hasMod('brewinandchewin')) {
     event.add('brewinandchewin:freeze_sources', freezeSources);
   });
 }
+
+// 酿酒酒杯在传送带上直立（CDR b18172b3）
+ServerEvents.tags('item', (event) => {
+  if (global.cdrHasItem('brewinandchewin:tankard')) {
+    event.add('create:upright_on_belt', ['brewinandchewin:tankard']);
+  }
+});

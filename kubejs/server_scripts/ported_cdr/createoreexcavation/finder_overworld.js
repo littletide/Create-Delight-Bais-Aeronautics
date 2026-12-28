@@ -6,12 +6,14 @@ ItemEvents.rightClicked('createdelightcore:prospector', (e) => {
 
   let excludedVein = [];
   player.inventory.allItems.forEach((item) => {
-    if (item.id == 'createoreexcavation:vein_atlas' && item.nbt != null) {
-      let exclude = item.nbt[global.CDServerJavaClasses.$OreVeinAtlasItem.EXCLUDE];
-      // console.log(exclude)
-      exclude.forEach((tag) => {
-        excludedVein.push(tag.getAsString());
-      });
+    if (String(item.id) != 'createoreexcavation:vein_atlas') return;
+    let coe = global.CDServerJavaClasses.$CreateOreExcavation;
+    if (coe == null || coe.ORE_VEIN_ATLAS_DATA_COMPONENT == null) return;
+    let atlas = item.get(coe.ORE_VEIN_ATLAS_DATA_COMPONENT.get());
+    if (atlas == null) return;
+    let exclude = atlas.exclude();
+    for (let i = 0; i < exclude.size(); i++) {
+      excludedVein.push(String(exclude.get(i)));
     }
   });
   // console.log(excludedVein.toLocaleString())

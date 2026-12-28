@@ -20,8 +20,8 @@ function vinery_juice_fluid_id(juiceType) {
 }
 
 function vinery_fluid_ingredient(item) {
-  if (item.is('minecraft:honey_bottle')) return Fluid.of('create:honey', 250);
-  if (item.is('minecraft:lava_bucket')) return Fluid.lava(1000);
+  if (String(item.id) == 'minecraft:honey_bottle') return Fluid.of('create:honey', 250);
+  if (String(item.id) == 'minecraft:lava_bucket') return Fluid.lava(1000);
 
   const fluid = Fluid.of(`createdelightcore:${id_path(item.id)}`, 250);
   return fluid.empty ? Ingredient.of(item) : fluid;
@@ -66,7 +66,7 @@ ServerEvents.recipes((e) => {
       `createdelightcore:fermenting/${resPath}`
     );
     r.remove();
-    if (VINERY_SKIP_BASIN_FERMENTING.some((id) => res.is(id))) return;
+    if (VINERY_SKIP_BASIN_FERMENTING.some((id) => String(res.id) == id)) return;
     fermenting(e, resFluid, ingrs);
     // console.log(`res: ${recipe.getResultItem(null).id}`)
     // console.log(`ingr: ${recipe.ingredients.get(0).stacks.toString()}`)

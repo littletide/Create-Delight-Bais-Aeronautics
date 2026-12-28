@@ -284,13 +284,13 @@
         "if_true": {
           "type": "minecraft:biome",
           "biome_is": [
-            "alexscavesup:toxic_caves"
+            "alexscaves:toxic_caves"
           ]
         },
         "then_run": {
           "type": "minecraft:block",
           "result_state": {
-            "Name": "alexscavesup:radrock"
+            "Name": "alexscaves:radrock"
           }
         }
       },

@@ -2,7 +2,7 @@
   "parent": "integrated_villages:integrated_villages_root",
   "display": {
     "icon": {
-      "item": "minecraft:mud_bricks"
+      "id": "minecraft:mud_bricks"
     },
     "title": {
       "translate": "integrated_villages.advancements.swamp_village.title"
@@ -27,7 +27,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "integrated_villages:sunken_village"
+                "structures": "integrated_villages:sunken_village"
               }
             }
           }

@@ -3,7 +3,7 @@
     "enabled": true,
     "values": {
       "musicSource": 0,
-      "volume": 0.2,
+      "volume": 0.26,
       "language": 1,
       "shuffle": false,
       "repeatOne": false,
@@ -28,7 +28,7 @@
       "worldMode": true,
       "nowPlaying": false,
       "showCover": true,
-      "scale": 1.0,
+      "scale": 1.4,
       "distance": 10.0,
       "glow": true,
       "glowNightOnly": false,

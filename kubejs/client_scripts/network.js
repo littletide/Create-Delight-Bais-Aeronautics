@@ -14,52 +14,6 @@ NetworkEvents.dataReceived('openholo', (e) => {
   gui.onShow();
 });
 
-// 发送玩家是否按下了Alt键并显示状态文本提示，用于 批量套壳 server_scripts/Custom/encase.js
-let isAltDown = false;
-let wasAltDown = false;
-const Encasable = ['create:shaft', 'create:belt'];
-const Uncasingable = [
-  'create:brass_encased_shaft',
-  'create:andesite_encased_shaft',
-  'create:shaft',
-  'create:belt',
-];
-const beltCasing = ['create:brass_casing', 'create:andesite_casing'];
-PlayerEvents.tick((event) => {
-  isAltDown = Client.isAltDown();
-  if (isAltDown != wasAltDown) {
-    event.player.sendData('isPlayerAltDown', { Alt: isAltDown });
-    wasAltDown = isAltDown;
-  }
-
-  if (event.level.time % 10 != 0) {
-    return;
-  }
-  let viewBlock = event.player.rayTrace(
-    event.player.getAttributeValue('c:block_reach') + 1,
-    true
-  ).block;
-  let Item = event.player.mainHandItem;
-  let isCasing = false;
-  let isEncasable = false;
-  let isUncasingable = false;
-
-  if (Item != null) {
-    isCasing = beltCasing.some((i) => i == Item.id);
-  }
-  if (viewBlock != null) {
-    isEncasable = Encasable.some((i) => i == viewBlock.id);
-    isUncasingable = Uncasingable.some((i) => i == viewBlock.id);
-  }
-
-  if (!Client.isAltDown()) {
-    if (isCasing && isEncasable) {
-      event.player.setStatusMessage(Text.translate('message.kubejs.chainedcasing'));
-      return;
-    }
-    if ('create:wrench' == Item.id && isUncasingable) {
-      event.player.setStatusMessage(Text.translate('message.kubejs.chaineduncasing'));
-      return;
-    }
-  }
-});
+// Alt 连锁套壳/拆壳与按键提示已迁入 CDC Java，原先的 isPlayerAltDown 发包与每 10 tick rayTrace 提示段已删除：
+// - 客户端：client/ChainCasingInput.java（Alt 状态同步）、client/PackInputHints.java（连锁提示、BetterCombat 按键提示）
+// - 服务端：compat/create/BasicInteractions.java（连锁套壳/拆壳）、network/ChainCasingModifierPayload.java、network/MiningKeyHintPayload.java

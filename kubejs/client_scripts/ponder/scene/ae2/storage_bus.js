@@ -1,8 +1,8 @@
 Ponder.registry((event) => {
   event.create(['ae2:storage_bus']).scene(
-    'createdelightcore:storage_bus',
+    'createdelight:storage_bus',
     '存储总线的使用',
-    'createdelightcore:ponder_storage_bus',
+    'createdelight:ponder_storage_bus',
 
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
@@ -32,9 +32,9 @@ Ponder.registry((event) => {
     }
   );
   event.create(['ae2:storage_bus', 'ae2:interface', 'ae2:cable_interface']).scene(
-    'createdelightcore:storage_bus_interface_interaction',
+    'createdelight:storage_bus_interface_interaction',
     '存储总线与ME接口的互动',
-    'createdelightcore:ponder_storage_bus_interface_interaction',
+    'createdelight:ponder_storage_bus_interface_interaction',
 
     (builder, util) => {
       let scene = new global.CDClientJavaClasses.$CreateSceneBuilder(builder);
