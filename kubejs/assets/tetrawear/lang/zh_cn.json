@@ -1205,5 +1205,11 @@
   "tetra/schematic/armor/shared/dye.slot1": "染色",
   "tetra/schematic/armor/shared/undye.name": "洗去染色",
   "tetra/schematic/armor/shared/undye.description": "使用水桶洗去染料，使模块恢复原本的颜色。",
-  "tetra/schematic/armor/shared/undye.slot1": "水桶"
+  "tetra/schematic/armor/shared/undye.slot1": "水桶",
+  "effect.tetrawear.shadowstep.description": "提高隐匿度。",
+  "effect.tetrawear.charge_damage.description": "提高实体下一次攻击的伤害。",
+  "effect.tetrawear.charge_knockback.description": "提高实体下一次攻击的击退。",
+  "effect.tetrawear.evade.description": "回避接下来的若干次伤害。",
+  "effect.tetrawear.inertia.description": "提高移动速度。",
+  "effect.tetrawear.retreating_shot.description": "缩短下一次弓箭射击的拉弓耗时。"
 }
