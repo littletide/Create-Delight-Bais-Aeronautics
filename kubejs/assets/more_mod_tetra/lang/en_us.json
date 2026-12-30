@@ -4,5 +4,7 @@
   "tetra/schematic/shared/more_mod_tetra/titan/the_legend_scroll_of_trickery_titan_up.description": "Inherit the Coreflame of Trickery to gain luck and mobility.",
   "item.tetra.scroll.shared/the_legend_scroll_of_passage_titan.description": "The Gate of Infinity transfers slain enemies' loot to a bound container and improves mobility.",
   "tetra.improvement.the_legend_scroll_of_passage_titan_up.description": "Transfers loot to a bound container and improves movement and attack speed.",
-  "tetra/schematic/shared/more_mod_tetra/titan/the_legend_scroll_of_passage_titan_up.description": "Inherit the Coreflame of Passage to gain remote loot transfer and mobility."
+  "tetra/schematic/shared/more_mod_tetra/titan/the_legend_scroll_of_passage_titan_up.description": "Inherit the Coreflame of Passage to gain remote loot transfer and mobility.",
+  "effect.more_mod_tetra.enderference": "Enderference",
+  "effect.more_mod_tetra.enderference.description": "Prevents the target from teleporting while active."
 }

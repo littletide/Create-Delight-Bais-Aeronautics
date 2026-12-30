@@ -179,7 +179,7 @@
   "tetra.module.mmt_crown/crown_ring/king_crown.description": "[Astral Dominion Scroll] Grants small all-round percentage bonuses. Hardness favors damage and armor; density favors health and toughness but slows movement; toughness favors attack and movement speed.",
   "tetra.module.mmt_crown/crown_ring/wizard_crown.description": "[Lunar Arcane Scroll] Grants spell power, summon damage, mana, regeneration, resistance, cooldown and cast-time bonuses. Hardness favors offense, density favors mana and defense, and toughness favors spell cycling.",
   "tetra.module.mmt_crown/top/gem.description": "[Lunar Arcane Scroll] Crown-gem hardness and density both increase luck.",
-  "tetra.module.mmt_emblem/emblem_ring/base_ring.description": "[Default] The emblem\u0027s structural ring; hardness and density both increase luck.",
+  "tetra.module.mmt_emblem/emblem_ring/base_ring.description": "[Default] The emblem's structural ring; hardness and density both increase luck.",
   "tetra.module.mmt_emblem/emblem_type/avenger_emblem.description": "[Astral Dominion Scroll] Grants a lower multiplicative bonus to all damage. Density contributes most, followed by hardness and toughness.",
   "tetra.module.mmt_emblem/emblem_type/blank_emblem.description": "[Default] Grants no combat ability and serves as the base emblem before choosing a path.",
   "tetra.module.mmt_emblem/emblem_type/knight_emblem.description": "[Path Emblem Scroll] Grants damage reduction. Hardness contributes most, followed by density and toughness.",
@@ -203,7 +203,7 @@
   "tetra.module.mmt_necklace/pendant/heart.description": "[Hive Guard Scroll] Hardness, density and toughness all increase maximum health, with hardness and density contributing more.",
   "tetra.module.mmt_necklace/pendant/mystic_mirror.description": "[Default - Malum] Grants arcane resonance; density adds more resonance and strengthens effects triggered when collecting spirits.",
   "tetra.module.mmt_necklace/pendant/narrow_edge.description": "[Default - Malum] Grants scythe proficiency; hardness adds more scythe proficiency.",
-  "tetra.module.mmt_necklace/pendant/shield.description": "[Hive Guard Scroll] Hardness increases armor; density and toughness do not improve this module\u0027s armor.",
+  "tetra.module.mmt_necklace/pendant/shield.description": "[Hive Guard Scroll] Hardness increases armor; density and toughness do not improve this module's armor.",
   "tetra.module.mmt_ring/base_ring/critical_strike_ring.description": "[Storm Combat Scroll] Grants critical damage; material hardness increases critical chance.",
   "tetra.module.mmt_ring/base_ring/guard_ring.description": "[Hive Guard Scroll] Hardness increases armor, while density reduces attack speed.",
   "tetra.module.mmt_ring/base_ring/jank_ring.description": "[Magnetic Precision Scroll] Pulls nearby dropped items; hardness, density and toughness all increase magnetic range.",
@@ -459,5 +459,7 @@
   "tetra.variant.long_handle/prismarine": "Prismarine Long Handle",
   "tetra.variant.short_blade/prismarine": "Prismarine Shortblade",
   "tetra.variant.knife/cherry_iron_knife": "Cherry Iron Knife",
-  "tetra.variant.belt/sash": "Sash"
+  "tetra.variant.belt/sash": "Sash",
+  "effect.tetra.stun": "Stun",
+  "effect.tetra.stun.description": "Unable to act while stunned; attack damage, knockback resistance, and movement speed are greatly reduced."
 }

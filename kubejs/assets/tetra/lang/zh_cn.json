@@ -175,5 +175,7 @@
   "tetra.variant.long_handle/prismarine": "海晶长握把",
   "tetra.variant.short_blade/prismarine": "海晶短剑身",
   "tetra.variant.knife/cherry_iron_knife": "樱铁刀",
-  "tetra.variant.belt/sash": "腰带"
+  "tetra.variant.belt/sash": "腰带",
+  "effect.tetra.stun": "眩晕",
+  "effect.tetra.stun.description": "被眩晕时无法行动，攻击伤害、击退抗性与移动速度大幅降低。"
 }
