@@ -15,7 +15,7 @@
     {
       "materials": [
         "tetra:wood/",
-        "tetra:misc/stick",
+        "tetra:rod/stick",
         "tetra:metal/"
       ],
       "key": "dreadnought_stave/",
