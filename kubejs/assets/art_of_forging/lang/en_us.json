@@ -1,0 +1,7 @@
+{
+  "effect.art_of_forging.defuse_creeper.description": "A defused creeper that cannot explode.",
+  "effect.art_of_forging.devouring.description": "If you do not attack any entity for a period of time, your item will begin to consume your life force.",
+  "effect.art_of_forging.evoking_maw.description": "Summons several evoker fangs at once on hit.",
+  "effect.art_of_forging.mortal_wounds.description": "Suffering mortal wounds: healing received is reduced and damage continues.",
+  "effect.art_of_forging.targeted.description": "Marked as an attack target."
+}

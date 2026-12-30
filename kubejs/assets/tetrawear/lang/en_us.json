@@ -1,0 +1,14 @@
+{
+  "effect.tetrawear.shadowstep": "Shadowstep",
+  "effect.tetrawear.shadowstep.description": "Increases stealth.",
+  "effect.tetrawear.charge_damage": "Charge Damage",
+  "effect.tetrawear.charge_damage.description": "Increases the entity's next attack damage.",
+  "effect.tetrawear.charge_knockback": "Charge Knockback",
+  "effect.tetrawear.charge_knockback.description": "Increases the entity's next attack knockback.",
+  "effect.tetrawear.evade": "Evade",
+  "effect.tetrawear.evade.description": "Evades the next few instances of damage.",
+  "effect.tetrawear.inertia": "Inertia",
+  "effect.tetrawear.inertia.description": "Increases movement speed.",
+  "effect.tetrawear.retreating_shot": "Retreating Shot",
+  "effect.tetrawear.retreating_shot.description": "Shortens the draw time of the next bow shot."
+}
